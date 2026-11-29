@@ -1,40 +1,46 @@
 {
   "prompts": [
     {
-      "prompt": "Using the man in the reference image: a film still scanned from a 1984 35mm print. Deep cobalt-blue monochrome, crushed blacks, film grain, wide anamorphic, silhouette at a night window \u2014 attach RH model refs for face if needed"
+      "prompt": "35mm anamorphic film still, deep cobalt night, silhouette at a rain window over a teal-lit city, crushed blacks, fine grain, teal-magenta grade, no text —ar 21:9 —stylize 180 —v 7 —style raw"
     },
     {
-      "prompt": "Regrade this photo like a 1985 anamorphic film frame: tungsten-and-neon pushed red/magenta, gobo blind shadows, ISO 800 grain, chromatic aberration, glowing halation \u2014 keep facial identity exact to refs"
+      "prompt": "high-fashion editorial, black tailored suit, hard teal key light, void backdrop, 105mm f/8, luxury campaign, no logos —ar 4:5 —stylize 220 —v 7 —style raw"
     },
     {
-      "prompt": "Point-and-shoot flash photography, 2003. Direct harsh flash, same environment, flash overexposing the face, background barely visible"
+      "prompt": "baroque oil on cracked canvas, chiaroscuro, hexagonal gold-leaf halo, thick impasto, museum lighting, no modern text —ar 3:4 —stylize 350 —v 7"
     },
     {
-      "prompt": "render the first image as if it were created by the artist of the second image"
+      "prompt": "1990s anime cel, teal neon Pulse highway night ride, screentone sky, film dust, clean lineart —ar 16:9 —stylize 200 —v 7"
     },
     {
-      "prompt": "in the corner behind the coffee cup, the character in the second image is standing back up against the wall painted in a way that camouflages them (entire body), whites of eyes visible"
+      "prompt": "cyberpunk megacity, wet asphalt mirrors, teal/magenta neon, soft hexagonal PULSE billboards far away, anamorphic flares, restraint not cartoon —ar 16:9 —stylize 250 —v 7 —style raw"
     },
     {
-      "prompt": "Attach RH model refs. Cinematic portrait of the man in the references: short wavy dirty-blonde hair, groomed goatee with light gray, fair skin with pink cheeks, teal rim light, deep black backdrop, 85mm, film grain \u2014 keep face locked to refs"
+      "prompt": "brutalist hexagonal concrete tower in fog, tiny figures at base, cold teal rim on wet concrete, Hasselblad look —ar 9:16 —stylize 150 —v 7 —style raw"
     },
     {
-      "prompt": "monumental typography poster, the word HEX filling the frame, teal and gold duotone, risograph grain, cyber-finance aesthetic, no empty space"
+      "prompt": "studio product shot, liquid teal chrome hex sculpture on matte black pedestal, softbox reflections, 100mm macro —ar 1:1 —stylize 120 —v 7 —style raw"
     },
     {
-      "prompt": "PulseChain neon city at night, teal and magenta signage, wet asphalt reflections, anamorphic lens flare, 1980s sci-fi still"
+      "prompt": "2003 point-and-shoot flash photo, harsh on-camera flash, teal neon behind subject, disposable color cast, imperfect framing —ar 4:5 —stylize 80 —v 7 —style raw"
     },
     {
-      "prompt": "hexagonal mosaic cathedral interior, pulse-teal stained glass, sacred geometry, colossal scale, incense haze, ARRI Alexa look"
+      "prompt": "ukiyo-e woodblock, teal wave around a hexagonal sun seal, washi texture, limited Edo pigments —ar 3:2 —stylize 400 —v 7"
     },
     {
-      "prompt": "style transfer: regrade this photo as a 1992 trading-floor broadcast still, CRT bloom, teal UI overlays reading PULSE, crushed blacks"
+      "prompt": "Swiss poster, giant HEX letters edge-to-edge, teal circuit lattice inside the type, black field outside, risograph grain —ar 3:4 —stylize 500 —v 7 —style raw"
     },
     {
-      "prompt": "Attach RH model refs. Concert stage of that exact man under teal spotlights, black shirt, crowd silhouettes, shallow DOF, stage haze \u2014 face locked to references, not the name"
+      "prompt": "dark fantasy cathedral, hexagonal rose window glowing pulse-teal, incense beams, desaturated except teal, tiny pilgrim —ar 9:16 —stylize 280 —v 7"
     },
     {
-      "prompt": "liquid teal chrome heart sculpture on black pedestal, studio lighting, product photography, subtle hex-lattice reflections"
+      "prompt": "1980s synthwave cover, chrome hex sun over neon grid ocean, VHS lines, CRT bloom, no artist text —ar 1:1 —stylize 320 —v 7"
+    },
+    {
+      "prompt": "Attach RH model refs. Cinematic portrait of the man in the references: short wavy dirty-blonde hair, groomed goatee with light gray, teal rim light, black backdrop, 85mm, film grain — face locked to refs"
+    },
+    {
+      "prompt": "[SUBJECT], [SETTING], [LIGHTING], [LENS], [MEDIUM CUES], [GRADE], [MOOD], avoid text/logos —ar [RATIO] —stylize [80-350] —v 7 —style raw"
     }
   ]
 }

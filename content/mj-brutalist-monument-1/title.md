@@ -1,0 +1,1 @@
+Brutalist monument — HEX tower

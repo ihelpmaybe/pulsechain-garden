@@ -1,0 +1,1 @@
+Swiss poster — HEX type
