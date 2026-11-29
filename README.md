@@ -14,7 +14,7 @@ npm run build
 npm run serve
 ```
 
-Opens at http://localhost:4173
+Opens at http://127.0.0.1:4173 (local preview serves the site shell, public JSON and raster images).
 
 ## Add a post
 
