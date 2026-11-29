@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-26T05:24:51.473Z",
+  "generated": "2026-11-29T07:38:54.972Z",
   "posts": [
     {
       "id": "custom-brick-phone-cutout-1",
@@ -4318,6 +4318,112 @@
       "content": "## Prompt\n\n```\nreplace the likeness of the man and woman with the man and woman in second and third images, keep scene the same, keep expressions of original image including lighting. update to be 3:4 image\n```\n\n## Notes\n\n- Base image made with Midjourney v8.1 no references prompt below\n\n```\nWide anamorphic two shot, slight low angle, dusty near abandoned 1880s frontier town main street. Two figures stride shoulder to shoulder toward camera mid stride. Left: Black woman, mid 20s, long dark hair, wide brim black cowboy hat, 3/4 face toward companion, cream rolled sleeve button down, deep cobalt blue bandana knotted at throat, tooled leather gun belt slung low, revolver holstered right hip, dark fitted denim, scuffed riding boots. Right: White man, mid 30s, full reddish brown beard, short tousled hair, black wide brim hat, 3/4 face front lit, gunmetal Oakley X Metal Juliet sunglasses with fire iridium red lenses catching lens flare, charcoal tailored suit jacket over dark dress shirt and patterned tie (deliberately anachronistic), right hand gripping a curved fixed blade knife. Background: sun bleached clapboard buildings, rutted dirt street, tumbleweeds, hitching post, distant church steeple. Editorial poster framing. Palette: bleached bone white sky, dusty ochre street, deep umber shadows, cobalt and fire red accents. 35mm film grain, faint halftone shadows, subtle CMYK registration offset on highlights for vintage litho poster feel. High noon stillness, suspended dust haze, sharp foreground, soft mid ground bokeh. --chaos 75 --ar 7:3 --raw --sref 2081446411 --profile ukmch4y mphr36g --stylize 1000 --hd\n```"
     },
     {
+      "id": "mj-anime-cel-1",
+      "title": "Anime cel — Pulse night ride",
+      "tags": [
+        "midjourney",
+        "anime",
+        "cel",
+        "illustration",
+        "cheat-sheet"
+      ],
+      "date": "2026-11-29",
+      "images": [],
+      "hero": "50% 50%",
+      "content": "## Prompt\n\n```\n1990s anime cel look, clean lineart, flat cel shading, night city highway with teal neon Pulse-style signage, character on a motorcycle, wind in coat, screentone sky, film-dust overlay, Studio Ghibli-adjacent restraint mixed with Akira energy, no watermarks, no logos --ar 16:9 --stylize 200 --v 7\n```\n\n## Notes\n\n- Name eras (“1990s anime cel”) beats vague “anime style.”\n- Screentone + dust = print authenticity.\n- Good for community GIFs / short video key art."
+    },
+    {
+      "id": "mj-brutalist-monument-1",
+      "title": "Brutalist monument — HEX tower",
+      "tags": [
+        "midjourney",
+        "brutalism",
+        "architecture",
+        "monument",
+        "cheat-sheet"
+      ],
+      "date": "2026-11-29",
+      "images": [],
+      "hero": "50% 50%",
+      "content": "## Prompt\n\n```\nmonumental brutalist concrete tower shaped like a honeycomb hexagon rising from fog, overcast sky, cold green-teal rim light on wet concrete, human scale tiny figures at base, Hasselblad medium-format look, high microcontrast, architectural photography, no signage --ar 9:16 --stylize 150 --v 7 --style raw\n```\n\n## Notes\n\n- Tiny figures = scale for free.\n- Overcast + wet concrete reads more premium than blue-sky CGI.\n- Portrait AR works as phone wallpapers / Stories."
+    },
+    {
+      "id": "mj-cinematic-anamorphic-1",
+      "title": "Cinematic anamorphic — night window",
+      "tags": [
+        "midjourney",
+        "cinematic",
+        "film",
+        "anamorphic",
+        "cheat-sheet"
+      ],
+      "date": "2026-11-29",
+      "images": [],
+      "hero": "50% 50%",
+      "content": "## Prompt\n\n```\n35mm anamorphic film still, 2.39:1 frame, deep cobalt night exterior, silhouette at a rain-streaked window looking over a teal-lit city, crushed blacks, heavy fine grain, subtle lens dirt, soft halation on highlights, teal and magenta grade, no text, no logos --ar 21:9 --stylize 180 --v 7 --style raw\n```\n\n## Notes\n\n- Teach the stack: aspect + grade + lens flaws + raw.\n- Swap the city for a PulseChain skyline or HEX billboard in the distance.\n- Attach a face `--cref` / img-ref if you need a specific person in the silhouette."
+    },
+    {
+      "id": "mj-comic-halftone-1",
+      "title": "Comic halftone — Pulse panel",
+      "tags": [
+        "midjourney",
+        "comic",
+        "halftone",
+        "graphic",
+        "cheat-sheet"
+      ],
+      "date": "2026-11-29",
+      "images": [],
+      "hero": "50% 50%",
+      "content": "## Prompt\n\n```\nvintage comic book panel, bold black ink outlines, CMYK halftone dots, teal speed lines, hero silhouette leaping across a hexagonal city skyline, Ben-Day dots, slight misregistration, 1970s newsprint texture, dynamic foreshortening, no speech balloons --ar 3:4 --stylize 260 --v 7\n```\n\n## Notes\n\n- Misregistration + newsprint = print authenticity.\n- Skip balloons unless you want gibberish letters.\n- Great for meme-adjacent posts that still look designed."
+    },
+    {
+      "id": "mj-cyber-pulse-city-1",
+      "title": "Cyber Pulse city — wet asphalt",
+      "tags": [
+        "midjourney",
+        "cyberpunk",
+        "city",
+        "neon",
+        "pulsechain",
+        "cheat-sheet"
+      ],
+      "date": "2026-11-29",
+      "images": [],
+      "hero": "50% 50%",
+      "content": "## Prompt\n\n```\ncyberpunk megacity at night, wet asphalt mirror reflections, towering teal and magenta neon, hexagonal LED billboards reading PULSE in the far distance, dense aerial traffic light trails, anamorphic blue flares, volumetric fog, Blade Runner restraint not cartoon, ultra detailed architecture, no readable small text --ar 16:9 --stylize 250 --v 7 --style raw\n```\n\n## Notes\n\n- “Restraint not cartoon” fights Midjourney neon soup.\n- Put brand words far / soft so they don’t become gibberish type.\n- Pair with mood-pulse-teal for a consistent grade across a set."
+    },
+    {
+      "id": "mj-dark-fantasy-1",
+      "title": "Dark fantasy — hex cathedral",
+      "tags": [
+        "midjourney",
+        "fantasy",
+        "cathedral",
+        "epic",
+        "cheat-sheet"
+      ],
+      "date": "2026-11-29",
+      "images": [],
+      "hero": "50% 50%",
+      "content": "## Prompt\n\n```\ndark fantasy cathedral interior, colossal hexagonal rose window glowing pulse-teal, incense haze beams, wet stone, distant hooded pilgrim, epic scale, volumetric god-rays, ARRI Alexa cinematic grade, desaturated except teal accents, no readable scripture --ar 9:16 --stylize 280 --v 7\n```\n\n## Notes\n\n- Desaturate everything except the brand accent — instant identity.\n- One tiny figure sells awe.\n- Great vertical for Reels / TikTok covers."
+    },
+    {
+      "id": "mj-editorial-fashion-1",
+      "title": "Editorial fashion — teal studio",
+      "tags": [
+        "midjourney",
+        "editorial",
+        "fashion",
+        "studio",
+        "cheat-sheet"
+      ],
+      "date": "2026-11-29",
+      "images": [],
+      "hero": "50% 50%",
+      "content": "## Prompt\n\n```\nhigh-fashion editorial studio portrait, sculptural black tailored suit, single hard teal key from camera-left, deep void backdrop, razor catchlights, fashion-magazine crop, 105mm, f/8, clinical sharpness, subtle film grain, luxury campaign energy, no logos, no text --ar 4:5 --stylize 220 --v 7 --style raw\n```\n\n## Notes\n\n- Hard single-source light + void = instant “campaign” look.\n- Lock face with references if casting RH / a specific model.\n- Try swapping teal for gold for a HEX-forward grade."
+    },
+    {
       "id": "mj-hex-poster-1",
       "title": "HEX monumental type poster",
       "tags": [
@@ -4330,6 +4436,35 @@
       "images": [],
       "hero": "50% 50%",
       "content": "## Prompt\n\n```\nhuge letters \"HEX\" fill the entire composition top to bottom and across, no empty space, black outside the letters, only within the letters is a glowing teal pulse lattice and gold filament light, heavy risograph grain, cyber-finance poster, sacred geometry --chaos 40 --ar 3:1 --raw --stylize 900 --v 7\n```\n\n## Notes\n\n- Works as a banner / header asset.\n- Try `PULSE` or `PLS` as alternate letter stacks."
+    },
+    {
+      "id": "mj-howto-stack-1",
+      "title": "How to stack a Midjourney prompt",
+      "tags": [
+        "midjourney",
+        "howto",
+        "cheat-sheet",
+        "beginner"
+      ],
+      "date": "2026-11-29",
+      "images": [],
+      "hero": "50% 50%",
+      "content": "## Prompt\n\n```\n[SUBJECT + action], [SETTING], [LIGHTING], [LENS / CAMERA], [FILM / MEDIUM CUES], [COLOR GRADE], [MOOD], [AVOID: text, logos, watermark] --ar [RATIO] --stylize [80-350] --v 7 --style raw\n```\n\n## Notes\n\n- This is the cheat sheet order — fill brackets, don’t dump adjectives.\n- Photo looks: stylize 80–180 + `--style raw`. Illustrated looks: 250–500.\n- Always say what to avoid (text/logos) — MJ loves inventing trash type.\n- PulseGarden tip: pick ONE accent color (teal or gold) and desaturate the rest."
+    },
+    {
+      "id": "mj-macro-teal-crystal-1",
+      "title": "Macro crystal — teal lattice",
+      "tags": [
+        "midjourney",
+        "macro",
+        "abstract",
+        "crystal",
+        "cheat-sheet"
+      ],
+      "date": "2026-11-29",
+      "images": [],
+      "hero": "50% 50%",
+      "content": "## Prompt\n\n```\nextreme macro photograph of a teal crystal lattice, hexagonal facets catching rim light, shallow depth of field, black void background, scientific beauty, focus stacking look, microscopic jewelry energy, no text --ar 1:1 --stylize 100 --v 7 --style raw\n```\n\n## Notes\n\n- Abstract macros make great “brand textures” and backgrounds.\n- Low stylize keeps it photographic.\n- Use as style-ref plates for other scenes."
     },
     {
       "id": "mj-misc-1",
@@ -4360,6 +4495,21 @@
       "content": "## Prompt\n\n```\ncinematic 1980s buddy-cop action movie poster, two male detectives standing back to back in dramatic poses, one younger with wild long mullet hair and piercing blue eyes in a worn leather jacket, the other an older distinguished Black man with a graying mustache in a rumpled suit and loosened tie looking like he's too old for this, fiery explosion and cityscape silhouette behind them, dramatic orange and teal split lighting, the text \"DEFCON 3\" stylishly integrated into the composition in bold chrome metallic lettering with light reflections, cinematic typography woven into the smoke and light, anamorphic lens flares, high detail --chaos 20 --ar 3:4 --raw --profile canaos2 --stylize 1000 --v 8.0\n```"
     },
     {
+      "id": "mj-oil-baroque-1",
+      "title": "Baroque oil — hexagonal halo",
+      "tags": [
+        "midjourney",
+        "oil-painting",
+        "baroque",
+        "classical",
+        "cheat-sheet"
+      ],
+      "date": "2026-11-29",
+      "images": [],
+      "hero": "50% 50%",
+      "content": "## Prompt\n\n```\nbaroque oil painting on cracked canvas, chiaroscuro like Caravaggio, figure lit by a warm candle against black, hexagonal gold-leaf halo motif in the background, thick impasto brushwork, varnish bloom, museum gallery lighting, historical masterpiece energy, no modern text --ar 3:4 --stylize 350 --v 7\n```\n\n## Notes\n\n- Impasto + cracked varnish sells “real painting,” not a filter.\n- Hex halo is the Pulse/HEX wink without screaming crypto.\n- Lower `--stylize` if faces get too painterly-generic."
+    },
+    {
       "id": "mj-poster-1",
       "title": "Soprano MJ poster",
       "tags": [
@@ -4372,6 +4522,22 @@
       "images": [],
       "hero": "50% 50%",
       "content": "## Prompt\n\n```\nhuge letters \"PULSE\" fill the entire composition top to bottom and across, no empty space, black outside of the letters, only within the letters is the scene: tony soprano sitting next to pool --chaos 40 --ar 3:1 --raw --profile 31nnrs9 --stylize 1000 --preview --v 8.1\n```\n\n`--preview --v 8.1` on [alpha.midjourney.com](https://alpha.midjourney.com/) to access `--v 8.2`"
+    },
+    {
+      "id": "mj-product-hex-chrome-1",
+      "title": "Product chrome — liquid HEX",
+      "tags": [
+        "midjourney",
+        "product",
+        "chrome",
+        "still-life",
+        "hex",
+        "cheat-sheet"
+      ],
+      "date": "2026-11-29",
+      "images": [],
+      "hero": "50% 50%",
+      "content": "## Prompt\n\n```\nstudio product photography, liquid teal chrome hexagonal sculpture on a matte black pedestal, softbox reflections, subtle hex-lattice caustics on the floor, commercial still life, 100mm macro, f/11, razor focus, luxury tech object, no text, no logos --ar 1:1 --stylize 120 --v 7 --style raw\n```\n\n## Notes\n\n- Low stylize keeps materials believable.\n- Square crop = perfect avatar / profile / OpenGraph tile.\n- Iterate with gold chrome for HEX-max energy."
     },
     {
       "id": "mj-rh-portrait-1",
@@ -4408,6 +4574,21 @@
         ]
       },
       "content": "## Prompt\n\n```\ncinematic portrait of the man in the attached reference photos, middle-aged Caucasian matching refs exactly: short wavy dirty-blonde hair, groomed goatee with light gray, fair skin with pink cheeks, confident expression, teal rim light from camera-right, deep black studio backdrop, subtle teal accent glow on cheek edge, shot on 85mm f/1.8, shallow depth of field, fine film grain, high contrast, no text, no logos --ar 3:4 --stylize 250 --v 7\n```\n\n## Notes\n\n- **Attach the img-ref plates** (image prompts / `--cref`). Models do not know him by name.\n- Face-lock block lives on **RH model kit** if you need the reusable snippet.\n- Swap teal for gold if you want a HEX-forward grade."
+    },
+    {
+      "id": "mj-street-flash-1",
+      "title": "Street flash — 2003 point-and-shoot",
+      "tags": [
+        "midjourney",
+        "street",
+        "flash",
+        "documentary",
+        "cheat-sheet"
+      ],
+      "date": "2026-11-29",
+      "images": [],
+      "hero": "50% 50%",
+      "content": "## Prompt\n\n```\n2003 point-and-shoot flash photograph, harsh direct on-camera flash, night sidewalk, teal storefront neon behind the subject, slight red-eye risk, disposable-camera color cast, imperfect framing, candid documentary energy, ISO noise, no filters look, no text --ar 4:5 --stylize 80 --v 7 --style raw\n```\n\n## Notes\n\n- Low stylize + era cue = the “real phone dump” aesthetic influencers chase.\n- Imperfect framing is a feature — say it.\n- Attach refs if you need a real face under the flash."
     },
     {
       "id": "mj-surreal-1",
@@ -4491,6 +4672,38 @@
       "content": "## Prompt\n\n```\nModern Gothic text \"PULSE\" takes up the entire frame within the text: full-shot, halation, Y2K, sharp details, frog humanoids, elegant and clean, retro-futuristic --chaos 50 --ar 2:1 --exp 50 --raw --sref 2120436945 --profile 8mjogxz --stylize 800 --hd --preview --v 8.1\n```\n\n- No references\n`--preview --v 8.1` on [alpha.midjourney.com](https://alpha.midjourney.com/) to access `--v 8.2`"
     },
     {
+      "id": "mj-swiss-poster-hex-1",
+      "title": "Swiss poster — HEX type",
+      "tags": [
+        "midjourney",
+        "swiss",
+        "poster",
+        "typography",
+        "hex",
+        "cheat-sheet"
+      ],
+      "date": "2026-11-29",
+      "images": [],
+      "hero": "50% 50%",
+      "content": "## Prompt\n\n```\nInternational Typographic Style poster, massive geometric sans letters spelling HEX filling the frame edge to edge, black field outside the letterforms, inside the letters a teal circuit lattice and gold filaments, strict grid, generous negative space outside the type only, risograph grain, modern finance sacral aesthetic, no extra text --ar 3:4 --stylize 500 --v 7 --style raw\n```\n\n## Notes\n\n- Letter-as-window is a Groyper-Garden classic — teach it here for Pulse.\n- Try PULSE / PLS / STAKE as alternate stacks.\n- Works as banners, thumbnails, X headers."
+    },
+    {
+      "id": "mj-synthwave-pulse-1",
+      "title": "Synthwave — Pulse sunset grid",
+      "tags": [
+        "midjourney",
+        "synthwave",
+        "retro",
+        "80s",
+        "pulsechain",
+        "cheat-sheet"
+      ],
+      "date": "2026-11-29",
+      "images": [],
+      "hero": "50% 50%",
+      "content": "## Prompt\n\n```\n1980s synthwave album cover, chrome hexagonal sun setting over a neon grid ocean, teal and magenta sky bands, VHS tracking lines, soft CRT bloom, Outrun energy, clean centered composition, subtle film grain, no artist name text --ar 1:1 --stylize 320 --v 7\n```\n\n## Notes\n\n- Album-cover framing = usable profile art.\n- VHS + CRT cues beat generic “retro.”\n- Square crop for playlists / community avatars."
+    },
+    {
       "id": "mj-text-1",
       "title": "AF Text MJ",
       "tags": [
@@ -4503,9 +4716,84 @@
       "images": [],
       "hero": "50% 50%",
       "content": "## Prompt\n\n```\ntext: \"AF\", realistic dark distented liquid metal typography medium weight, soft RGB spectrum reflections on chrome, serif, centered composition, sharp details, elegant, clean, retro-futuristic, background is extremely intricate crashing black waves, slight reflection of red moon --chaos 40 --ar 4:3 --exp 32 --raw --profile etymmj8 sjcj9wq --stylize 1000 --v 8.0\n```"
+    },
+    {
+      "id": "mj-ukiyo-e-pulse-1",
+      "title": "Ukiyo-e — teal wave Pulse",
+      "tags": [
+        "midjourney",
+        "ukiyo-e",
+        "woodblock",
+        "illustration",
+        "cheat-sheet"
+      ],
+      "date": "2026-11-29",
+      "images": [],
+      "hero": "50% 50%",
+      "content": "## Prompt\n\n```\nJapanese ukiyo-e woodblock print, great teal wave cresting around a hexagonal sun seal, Edo-period pigment limited palette, visible woodgrain, handmade washi texture, Hokusai-adjacent composition, traditional flat perspective, no modern logos, no English text --ar 3:2 --stylize 400 --v 7\n```\n\n## Notes\n\n- Limited palette + washi texture sells the print medium.\n- Hex sun seal = Pulse/HEX without crypto clichés.\n- High stylize works better for historical media than for photos."
+    },
+    {
+      "id": "mj-watercolor-ink-1",
+      "title": "Watercolor ink — Pulse sketch",
+      "tags": [
+        "midjourney",
+        "watercolor",
+        "ink",
+        "sketch",
+        "cheat-sheet"
+      ],
+      "date": "2026-11-29",
+      "images": [],
+      "hero": "50% 50%",
+      "content": "## Prompt\n\n```\nloose watercolor and ink sketch on cold-press paper, teal washes blooming into soft edges, ink contour of a hexagonal heart motif, visible paper tooth, paint blooms and granulation, travel-journal aesthetic, unfinished elegant, no digital UI --ar 4:5 --stylize 300 --v 7\n```\n\n## Notes\n\n- Name the paper (“cold-press”) — models respond to medium cues.\n- “Unfinished elegant” stops over-rendering.\n- Soft aesthetic for gentler community posts."
     }
   ],
   "styles": [
+    {
+      "id": "mood-gold-hex-1",
+      "type": "mood",
+      "title": "Gold HEX grade",
+      "code": "warm gold key light, deep black negative fill, subtle hex-lattice bokeh, fine film grain, desaturated midtones, luxury finance grade, no cyan cast",
+      "tags": [
+        "mood",
+        "hex",
+        "gold",
+        "grade"
+      ],
+      "date": "2026-11-29",
+      "images": [],
+      "notes": "Swap teal for HEX-forward gold. Pair with product or portrait prompts."
+    },
+    {
+      "id": "mood-museum-oil-1",
+      "type": "mood",
+      "title": "Museum oil grade",
+      "code": "cracked varnish, warm gallery spot, cool shadow falloff, visible canvas weave, antique glaze, Old Master museum lighting",
+      "tags": [
+        "mood",
+        "oil",
+        "museum",
+        "classical"
+      ],
+      "date": "2026-11-29",
+      "images": [],
+      "notes": "Append to any figurative prompt to force painting medium."
+    },
+    {
+      "id": "mood-vhs-night-1",
+      "type": "mood",
+      "title": "VHS night grade",
+      "code": "VHS tracking lines, soft CRT bloom, crushed blacks, teal-magenta push, slight chromatic aberration, 1980s night camcorder energy",
+      "tags": [
+        "mood",
+        "vhs",
+        "night",
+        "retro"
+      ],
+      "date": "2026-11-29",
+      "images": [],
+      "notes": "Drop into synthwave / street / city prompts for instant era lock."
+    },
     {
       "id": "mood-pulse-teal-1",
       "type": "mood",

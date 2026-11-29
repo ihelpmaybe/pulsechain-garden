@@ -1,0 +1,1 @@
+Baroque oil — hexagonal halo
