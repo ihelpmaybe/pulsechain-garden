@@ -1,40 +1,137 @@
-/**
- * Minimal static file server for local development (no dependencies).
- * Usage: npm run serve   → http://localhost:4173
- */
-
+/** Serve the static Garden on IPv4 loopback. Usage: node scripts/serve.mjs */
 import { createServer } from 'node:http';
-import { readFile } from 'node:fs/promises';
+import { constants, realpath } from 'node:fs';
+import { lstat, open } from 'node:fs/promises';
 import path from 'node:path';
+import { pipeline } from 'node:stream/promises';
+import { promisify } from 'node:util';
 
-const ROOT = path.resolve(import.meta.dirname, '..');
-const PORT = process.env.PORT || 4173;
+const canonicalPath = promisify(realpath.native);
+const root = await canonicalPath(path.resolve(import.meta.dirname, '..'));
+const host = '127.0.0.1';
+const entries = new Map([
+  ['index.html', 'text/html; charset=utf-8'],
+  ['404.html', 'text/html; charset=utf-8'],
+  ['styles.css', 'text/css; charset=utf-8'],
+  ['app.js', 'text/javascript; charset=utf-8'],
+  ['content/manifest.json', 'application/json; charset=utf-8'],
+  ['content/prompt-of-day.json', 'application/json; charset=utf-8'],
+  ['content/links.json', 'application/json; charset=utf-8'],
+]);
+const imageDirs = new Set(['content', 'data', 'styles']);
+const images = new Map([
+  ['.webp', 'image/webp'], ['.png', 'image/png'], ['.jpg', 'image/jpeg'],
+  ['.jpeg', 'image/jpeg'], ['.gif', 'image/gif'], ['.avif', 'image/avif'],
+]);
 
-const MIME = {
-  '.html': 'text/html; charset=utf-8',
-  '.css': 'text/css; charset=utf-8',
-  '.js': 'text/javascript; charset=utf-8',
-  '.json': 'application/json; charset=utf-8',
-  '.md': 'text/markdown; charset=utf-8',
-  '.webp': 'image/webp',
-  '.png': 'image/png',
-  '.jpg': 'image/jpeg',
-  '.jpeg': 'image/jpeg',
-  '.gif': 'image/gif',
-  '.svg': 'image/svg+xml',
-  '.ico': 'image/x-icon',
-};
+// The only inline script is the fixed project-page home link in 404.html.
+const policy = [
+  "default-src 'none'",
+  "script-src 'self' 'sha256-XZfdydmsqfF2ZBBsfDnZ3rJ1ZIl0W9vOwkiP9K10gJQ='",
+  "style-src 'self' 'unsafe-inline'", "img-src 'self' data:", "connect-src 'self'",
+  "base-uri 'none'", "object-src 'none'", "form-action 'none'", "frame-ancestors 'none'",
+].join('; ');
 
-createServer(async (req, res) => {
+function publicFile(target) {
+  // Inspect the original segments before any URL or filesystem normalization.
+  const [raw] = target.split('?', 1);
+  if (!raw.startsWith('/') || raw.includes('#')) return null;
+  if (raw === '/') return { parts: ['index.html'], type: entries.get('index.html') };
+  let parts;
   try {
-    const url = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
-    let file = path.normalize(path.join(ROOT, url === '/' ? 'index.html' : url));
-    if (!file.startsWith(ROOT)) throw new Error('forbidden');
-    const data = await readFile(file);
-    res.writeHead(200, { 'Content-Type': MIME[path.extname(file).toLowerCase()] || 'application/octet-stream' });
-    res.end(data);
+    parts = raw.slice(1).split('/').map(decodeURIComponent);
   } catch {
-    res.writeHead(404, { 'Content-Type': 'text/plain' });
-    res.end('Not found');
+    return null;
   }
-}).listen(PORT, () => console.log(`Serving at http://localhost:${PORT}`));
+  // Reject hidden entries, decoded separators, device names, alternate streams
+  // and Win32's trailing-dot/space aliases, on every supported OS.
+  if (parts.some(part => !part || part.startsWith('.') || /[. ]$/.test(part) ||
+      /[\x00-\x1f\x7f/\\:<>"|?*]|%[0-9a-f]{2}/i.test(part) ||
+      /^(?:con|prn|aux|nul|conin\$|conout\$|com[0-9¹²³]|lpt[0-9¹²³]) *(?:\.|$)/i.test(part))) return null;
+
+  const name = parts.join('/');
+  const type = entries.get(name) ||
+    (imageDirs.has(parts[0]) && parts.length > 1 && images.get(path.extname(parts.at(-1)).toLowerCase()));
+  return type ? { parts, type } : null;
+}
+
+function reply(res, status, message) {
+  res.writeHead(status, { 'Content-Type': 'text/plain; charset=utf-8' });
+  res.end(message);
+}
+
+async function serve(req, res) {
+  res.setHeader('X-Content-Type-Options', 'nosniff');
+  res.setHeader('Referrer-Policy', 'no-referrer');
+  res.setHeader('Cross-Origin-Resource-Policy', 'same-origin');
+  res.setHeader('Content-Security-Policy', policy);
+  res.setHeader('Cache-Control', 'no-store');
+
+  const port = req.socket.localPort;
+  const authority = req.headers.host?.toLowerCase();
+  const names = [host, 'localhost'];
+  if (req.headersDistinct.host?.length !== 1 ||
+      !names.some(name => authority === name + ':' + port || (port === 80 && authority === name))) {
+    return reply(res, 403, 'Forbidden');
+  }
+  if (req.method !== 'GET' && req.method !== 'HEAD') {
+    res.setHeader('Allow', 'GET, HEAD');
+    return reply(res, 405, 'Method not allowed');
+  }
+  const asset = publicFile(req.url);
+  if (!asset) return reply(res, 404, 'Not found');
+
+  let handle;
+  try {
+    let file = root;
+    let expected;
+    for (const part of asset.parts) {
+      file = path.join(file, part);
+      expected = await lstat(file, { bigint: true });
+      if (expected.isSymbolicLink()) return reply(res, 404, 'Not found');
+    }
+    if (!expected.isFile() || expected.nlink !== 1n) return reply(res, 404, 'Not found');
+
+    // Compare the full canonical relative pathname, including its components.
+    // This also rejects aliases into another public or private part of the tree.
+    const actual = await canonicalPath(file);
+    if (path.relative(root, actual) !== asset.parts.join(path.sep)) return reply(res, 404, 'Not found');
+
+    handle = await open(file, constants.O_RDONLY | (constants.O_NOFOLLOW ?? 0) | (constants.O_NONBLOCK ?? 0));
+    const stat = await handle.stat({ bigint: true });
+    if (!stat.isFile() || stat.nlink !== 1n || stat.dev !== expected.dev || stat.ino !== expected.ino) {
+      return reply(res, 404, 'Not found');
+    }
+    res.writeHead(200, { 'Content-Type': asset.type, 'Content-Length': stat.size.toString() });
+    if (req.method === 'HEAD' || stat.size === 0n) return res.end();
+    await pipeline(handle.createReadStream(), res);
+  } catch (err) {
+    if (res.headersSent || res.destroyed) return res.destroy();
+    if (['ENOENT', 'ENOTDIR', 'ENAMETOOLONG', 'ELOOP', 'EACCES', 'EPERM'].includes(err.code)) {
+      return reply(res, 404, 'Not found');
+    }
+    reply(res, 500, 'Preview unavailable');
+  } finally {
+    await handle?.close();
+  }
+}
+
+const configuredPort = process.env.PORT ?? '4173';
+if (!/^\d{1,5}$/.test(configuredPort) || Number(configuredPort) > 65535) {
+  console.error('PORT must be an integer from 0 to 65535.');
+  process.exit(1);
+}
+const server = createServer((req, res) => {
+  serve(req, res).catch(() => res.destroy());
+});
+// Node routes CONNECT outside the normal request handler. Never open a tunnel.
+server.on('connect', (_req, socket) => {
+  socket.end('HTTP/1.1 405 Method Not Allowed\r\nAllow: GET, HEAD\r\nContent-Length: 0\r\nConnection: close\r\n\r\n');
+});
+server.on('error', () => {
+  console.error('Unable to start the loopback preview.');
+  process.exitCode = 1;
+});
+server.listen(Number(configuredPort), host, () => {
+  console.log('Serving at http://' + host + ':' + server.address().port);
+});
