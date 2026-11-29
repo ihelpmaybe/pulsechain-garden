@@ -38,3 +38,7 @@ Or manually create `content/<slug>/` with `title.md`, `tags.md`, `content.md` (p
 - Name: **PULSECHAIN GARDEN**
 - Accent: Pulse teal (`#00e5a8`)
 - Upstream groyper content removed — seed only RH/Pulse starters
+
+## Updates
+
+**No silent upgrades.** Exact npm pins + intentional PRs. See [UPDATES.md](./UPDATES.md).
