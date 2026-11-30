@@ -18,6 +18,7 @@
  * Run after adding or editing posts:  npm run manifest
  */
 
+import { createHash } from 'node:crypto';
 import { readdir, readFile, stat, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import sharp from 'sharp';
@@ -109,13 +110,14 @@ const folders = entries.filter((e) => e.isDirectory()).map((e) => e.name).sort()
 const posts = [];
 for (const folder of folders) {
   const dir = path.join(CONTENT_DIR, folder);
-  const [titleMd, tagsMd, contentMd, dateMd, heroMd, authorMd] = await Promise.all([
+  const [titleMd, tagsMd, contentMd, dateMd, heroMd, authorMd, pairMd] = await Promise.all([
     readIfExists(path.join(dir, 'title.md')),
     readIfExists(path.join(dir, 'tags.md')),
     readIfExists(path.join(dir, 'content.md')),
     readIfExists(path.join(dir, 'date.md')),
     readIfExists(path.join(dir, 'hero.md')),
     readIfExists(path.join(dir, 'author.md')),
+    readIfExists(path.join(dir, 'pair.md')),
   ]);
 
   if (contentMd === null && titleMd === null) {
@@ -141,9 +143,14 @@ for (const folder of folders) {
 
   // dimensions for every image this post references, keyed by relative path
   const dims = {};
+  const hashes = {};
   for (const f of images) {
-    const d = await imageDims(path.join(dir, f));
+    const full = path.join(dir, f);
+    const d = await imageDims(full);
     if (d) dims[f] = d;
+    try {
+      hashes[f] = createHash('sha256').update(await readFile(full)).digest('hex');
+    } catch { /* unreadable */ }
   }
   for (const [refDir, files] of Object.entries(refs)) {
     for (const f of files) {
@@ -154,6 +161,7 @@ for (const folder of folders) {
 
   const hero = parseHero(heroMd);
   const author = parseAuthor(authorMd);
+  const pair = (pairMd || '').split('\n').map((l) => l.trim()).find(Boolean) || '';
 
   posts.push({
     id: folder,
@@ -161,10 +169,12 @@ for (const folder of folders) {
     tags: parseTags(tagsMd),
     date: await parseDate(dir, dateMd),
     images,
+    ...(pair ? { pair } : {}),
     ...(hero ? { hero } : {}),
     ...(author ? { author } : {}),
     ...(Object.keys(refs).length ? { refs } : {}),
     ...(Object.keys(dims).length ? { dims } : {}),
+    ...(Object.keys(hashes).length ? { hashes } : {}),
     content: (contentMd || '').replace(/\r\n/g, '\n').trim(),
   });
 }
@@ -261,8 +271,12 @@ try {
 
   assets = [...grouped, ...misc];
   for (const a of assets) {
-    const d = await imageDims(path.join(dataDir, a.file));
+    const full = path.join(dataDir, a.file);
+    const d = await imageDims(full);
     if (d) assetDims[a.file] = d;
+    try {
+      a.hash = createHash('sha256').update(await readFile(full)).digest('hex');
+    } catch { /* unreadable */ }
   }
 } catch { /* no data folder */ }
 

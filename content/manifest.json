@@ -1,6 +1,30 @@
 {
-  "generated": "2026-11-29T07:38:54.972Z",
+  "generated": "2026-11-30T00:53:45.621Z",
   "posts": [
+    {
+      "id": "burberry-check-cap",
+      "title": "Burberry check cap",
+      "tags": [
+        "custom",
+        "fashion",
+        "burberry"
+      ],
+      "date": "2026-11-29",
+      "images": [
+        "img-01.webp"
+      ],
+      "hero": "50% 50%",
+      "dims": {
+        "img-01.webp": [
+          298,
+          312
+        ]
+      },
+      "hashes": {
+        "img-01.webp": "6c75f871138c9c6f30304c450bbdd6a85465a2bf137bf4d472f472f72add9cb8"
+      },
+      "content": "## Result\n\n**Burberry check cap** — beige nova check legionnaire cap, black ground, BURBERRY LONDON ENGLAND label. Product plate for fashion ref."
+    },
     {
       "id": "custom-brick-phone-cutout-1",
       "title": "Brick phone blonde — cutout",
@@ -26,6 +50,10 @@
           943
         ]
       },
+      "hashes": {
+        "fin-01.webp": "f933ec2e6721d6855324a6bdab4951dfe7d3d613ec75f04f2151232fb2c9c455",
+        "img-01.webp": "3b9bbc6b90b329dd941e0b3fffbd9a6189e21ef3a53c4e00ed374db685042a60"
+      },
       "content": "## Result\n\nBlonde with vintage brick phone cut out from blue background (transparent). Original kept as resource.\n\n## Notes\n\n- Soft hair edges — check against dark Pulse plates.\n- Good 80s/90s flex plate for HEX / RH comps."
     },
     {
@@ -45,6 +73,9 @@
           576,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "1d78a8c24adada8a33c37f9f8619c9f8772b7332a6e4835a99da9dab2aad2334"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -67,6 +98,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "fe5869e0fd1105b7c9d10c7347ef4b5e58de142639e47fc24d724df954c98442"
+      },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
     {
@@ -86,6 +120,9 @@
           1024,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "56fa2bdb4ed246009ff6095637272c0c70cf932e2ed99966658f6683aaab1fc4"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -107,6 +144,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "b2517dadcf18fe534da105c82d818ce7cb274e626aaa703e5b2d7651033ad924"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -126,6 +166,9 @@
           1024,
           682
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "06f494ab939c5f46ab0ff7826dd174f4398ebfd539058914a9f24e47976cc519"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -147,6 +190,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "5d78528c2a3a3e738b2efa9b1287ae36bee47c0144db65e6fcd1510503f0da06"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -166,6 +212,9 @@
           576,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "29c0e8b170da8ce87fcb4c45d7ab759dfaee859b98fd0f53ae4ad329061c23a5"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -187,6 +236,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "76a2b0ad1dde0ee661b9b560496250fca422260636c7032eb2fdfc87f3b8f971"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -206,6 +258,9 @@
           1024,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "72aec18f4fe2e48872dbd51629063cda5f933ef1a62967bc70d83a7dfe6e7285"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -227,6 +282,9 @@
           576
         ]
       },
+      "hashes": {
+        "fin-01.webp": "3823b0b69a2267809e341e49b639045b5d7d52c58a0d663f5a1767027e747f98"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -247,6 +305,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "2b4fb3a0ae7604b696fd98dfa0adfaa83d3508b8dd6ab7339328d9ebfb469ca0"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -259,19 +320,17 @@
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp",
-        "img-01.webp"
+        "fin-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1280,
           722
-        ],
-        "img-01.webp": [
-          1280,
-          722
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "108c58341ef417e21973ffcadf60d06d4512d3a737bf0ad0e6c6598c24875660"
       },
       "content": "## Result\n\nSubject cut out (transparent). Original kept as resource."
     },
@@ -293,6 +352,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "32d17f4b91a95bd9a0a11f3275f44f429706144765d362836682715419d09ffd"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -312,6 +374,9 @@
           819,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "7f2bc2d0a745d33d7decd53dd586e5c76570565dd3ab3f73d3a390adc6742c3f"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -333,6 +398,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "1dfddf3ac529d45890b4cad035273315acf0c1a00d0e4e202a9e085be3ee0e34"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -352,6 +420,9 @@
           808,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "604859d4c3f609426ee159ce4ed3dd046f225bcbff66b0571cbb77aa26f4b3e9"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -373,6 +444,9 @@
           602
         ]
       },
+      "hashes": {
+        "fin-01.webp": "52210db3a2cf267bddc04cc07f9960e709029e3dbe94149dee13a1e11c734026"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -392,6 +466,9 @@
           682,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "adbfe14388d736d7da6635c05aac7c8cf6ef1eb96927e30eb602b1bb7972d89a"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -413,6 +490,9 @@
           1024,
           682
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "47fc1e42cb5399d1e3132127f9e198843ee4aed73a78ff6905a8f65298c84345"
       },
       "content": "## Result\n\n**Lena** — Hexlena / Sailor Venus plate."
     },
@@ -436,6 +516,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "1f675328761f7731edea666ce5f1c5188b960e05bf2d0dab509f89e66855d343"
+      },
       "content": "## Result\n\n**Jimmy** with Sailor Venus — night city plate."
     },
     {
@@ -455,6 +538,9 @@
           1024,
           768
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "e6155b38753d43728cb4ef56ebf1f4900d6e6247e43f35a02c5362401be53b43"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -476,6 +562,9 @@
           577
         ]
       },
+      "hashes": {
+        "fin-01.webp": "24227b31602f5386f9f526ac6db8457a4c4a2606d0df0c9e449febeca1064103"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -495,6 +584,9 @@
           1024,
           576
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "303f49b92280189ecf97f1c117b9ffd848006d017166eb745c5c61cad81984b1"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -516,6 +608,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "849cfa716228c41a3d1b05a57fc27591a5f69696491bdf4b3d2a60de47afede8"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -536,6 +631,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "76a2cf01000ebb6300fe3d331d2376430a20c26e8de7f15abc244ef6fe38652c"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -555,6 +653,9 @@
           1024,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "e09a6e2e2b052ba3ce0ff90ea3b8570979c97139f36d8a035f6741bbd55c5406"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -577,6 +678,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "d52a62eca66a172ac3f91e586f08e396fe8d11b21cc8fbd7a623002219977c25"
+      },
       "content": "## Result\n\n**Lena** — Hexlena / Sailor Venus plate."
     },
     {
@@ -597,6 +701,9 @@
           900
         ]
       },
+      "hashes": {
+        "fin-01.webp": "1eddf2b7a1b9dd435c9f2c39133cdaf77a6c74db71345ca1bb9a74295f5b2cd5"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -616,6 +723,9 @@
           768,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "77da7004d774912f0fa07bf2819fbf3e94b24b50b79f84ad5e5f39606af35f68"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -643,6 +753,10 @@
           960
         ]
       },
+      "hashes": {
+        "fin-01.webp": "2b5409e81dd96dd3af4869b183160980c4f6c82ba315e132446bf8717d3f1d9a",
+        "img-01.webp": "848ce80541134eb42aaa30f8b1754bd3726a44681578a326f943c4fb89212ac5"
+      },
       "content": "## Result\n\nSubject cut out (transparent). Original kept as resource."
     },
     {
@@ -662,6 +776,9 @@
           1024,
           768
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "7add635c379ae0377bc2938f95bb82ec0ac05e8e87518c9af418ed73bcd995b1"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -683,6 +800,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "3375d4bf77fa6f1d0049619beab62f519b32036ca583cd0ce43e1fa0ebcd45f3"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -703,6 +823,9 @@
           819,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "92bb4d2d72522c1d6bb0a1b5c89fa1894f5a69d5c6be965b32614e6beb954cf4"
       },
       "content": "## Result\n\n**Lena** — Hexlena / Sailor Venus plate."
     },
@@ -728,6 +851,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "d192e69d02ac3aeb69c67378c54f83c63a7f99314ca14fa144891be98fa60b6d"
+      },
       "content": "## Result\n\n**Jimmy** on the red Bitcoin trainer bike — chase plate."
     },
     {
@@ -752,6 +878,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "85077857ad559b17c0a20867e8433a85b3411ced154a3146a036443424c0db6d"
+      },
       "content": "## Result\n\n**Jimmy** — Sparta kick plate."
     },
     {
@@ -774,6 +903,9 @@
           817,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "3a0d50adeac57e79c062a8bc3a50b6f1332c27d63c04910aef24cbb9f925fbc3"
       },
       "content": "## Result\n\n**Jimmy** — HEX frog mascot plate (luxury bomber + iced HEX pendant).\n\n## Notes\n\n- Character name: Jimmy.\n- Pair with RH model refs if you need a human face lock; Jimmy is the frog."
     },
@@ -798,6 +930,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "3177c38adca39e7af9576c86cb8e066c815a65ff43af8610ca991c04e4613ac9"
+      },
       "content": "## Result\n\n**Jimmy** — HEX frog mascot plate."
     },
     {
@@ -817,6 +952,9 @@
           1024,
           576
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "ed42f1cb2bfa20cdb648aeb67eca78e60d745adf28c31ef77709d6e5f15a9ecb"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -839,6 +977,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "4e33e6a91c8764f7a5225a9bc931e33809e6b2e9ad6b276b349a2ef572ac10fe"
+      },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
     {
@@ -858,6 +999,9 @@
           936,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "26eed233ff6bd14b55b31c888e454612c7a68ea0ebff8a943e2b36de83633ebb"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -879,6 +1023,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "2da59a5b867727b8e8df472e1f0264a900c14e911f0f531b0b15503d088d27ac"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -898,6 +1045,9 @@
           763,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "10b40adde14ccb4a59aa5f8d11210d431c4673cd1035f6c7ec294e2abc5a81d2"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -919,6 +1069,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "c995ed214d066844cef32244546e530721a25f56ac37e0783a4e2b3c57ac87dc"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -938,6 +1091,9 @@
           470,
           496
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "1758ebf9a12b90e07f6f59c72d4b93a8724d59dbdd6aedf10bc84efef544f928"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -959,6 +1115,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "82aab596803135040934be5be70d8fdc70b7dfff5c6539192aee08cf8c7b00ea"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -979,6 +1138,9 @@
           725
         ]
       },
+      "hashes": {
+        "fin-01.webp": "b0b7481e56cb3b49d579576312fffa606f6ee08ef0a128fab7cbd17cda6a2c89"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -998,6 +1160,9 @@
           1024,
           768
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "a85ba713e08f9b9e031130e8d667881cae307e40761ae27237adecf37df63484"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1025,6 +1190,10 @@
           1280
         ]
       },
+      "hashes": {
+        "fin-01.webp": "f8d41067f6223caa473787e36203c71df57071ee8df4ae57a76742b71314675f",
+        "img-01.webp": "d14b994b6e6ebed150c4cfe21eb4132fcc1b7f59ffd38a635c28f383bdf7d293"
+      },
       "content": "## Result\n\nSubject cut out (transparent). Original kept as resource."
     },
     {
@@ -1046,6 +1215,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "ce22ce1e99ecd0d08162eba7e8ad33763cca179eb9023f92a0330bbd3ee871a2"
+      },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
     {
@@ -1066,6 +1238,9 @@
           400
         ]
       },
+      "hashes": {
+        "fin-01.webp": "01d296101581c0670ad79a1eb05318c71c4e6f81f376076cfe839d911a2065d9"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -1085,6 +1260,9 @@
           768,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "1b4ecbe91ece3645e1aa27cd433b8fc2fc1b2a150446c035e6e035ab31469996"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1107,6 +1285,9 @@
           576
         ]
       },
+      "hashes": {
+        "fin-01.webp": "bc29d8b2d5a86fc279b3909ce7242e8b94638e801c5842ce9e743cc4fe9b0d29"
+      },
       "content": "## Result\n\n**Lena** — Hexlena / Sailor Venus plate."
     },
     {
@@ -1127,6 +1308,9 @@
           768,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "f48cb91f679e64f467e4aef78ed2377239fa601031fd84f902e00718cfbaa122"
       },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
@@ -1149,6 +1333,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "7eb7a146d45b6dc544760763738a2ea3d2653af1b8cccf696652edd81fb94195"
+      },
       "content": "## Result\n\n**Lena** — Hexlena / Sailor Venus plate."
     },
     {
@@ -1168,6 +1355,9 @@
           856,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "8b3ddac43c3ec27a0f3dc9528470070c1578837a4a8e4648e8332b09fc1619ba"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1189,6 +1379,9 @@
           400
         ]
       },
+      "hashes": {
+        "fin-01.webp": "b50bb5b73b586f482eb3e9b3b2a79bf68d5e5819a79ff476dc5d80bf976ef940"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -1208,6 +1401,9 @@
           857,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "4cccb3880de759dffecd7ae7754bf0cb3b016e81fb62fc883816529fb698719d"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1229,6 +1425,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "1e071b7db0c03b3e31255a5868736c216bc4a462b93ae79be0eaae550a263fc9"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -1249,6 +1448,9 @@
           819
         ]
       },
+      "hashes": {
+        "fin-01.webp": "1c10a0743fe63b94b6e05e0eeea3c9cc469dc23efce5362d710f22a29e63f7fe"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -1268,6 +1470,9 @@
           1024,
           819
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "8b93ce000581fcfa9b7afb06b17a92bef4066eb4d4e916f15310d724b14c704d"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1290,6 +1495,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "2a2ee33201d6f311efaab3c3fd521daf6690741f42501be28ecf1a408f7c46be"
+      },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
     {
@@ -1310,6 +1518,9 @@
           984
         ]
       },
+      "hashes": {
+        "fin-01.webp": "9dc7a27198588df04d5f644f5c25bb8dbf9cfdb301ef501056ad9044661ebf02"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -1329,6 +1540,9 @@
           806,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "50bd1d4856146d593a525dc8b57d99104392867c3d091d3dcc7245f9f42c9f2c"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1351,6 +1565,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "0dd23d0c923185d9a874afbc1693901a5030489b6ce5716993868a32bfffdf8c"
+      },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
     {
@@ -1372,6 +1589,9 @@
           640
         ]
       },
+      "hashes": {
+        "fin-01.webp": "4166d294d03edbf19893d338ebdfe1d425bd1a158befb4bdd9ff4377f5c6a3df"
+      },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
     {
@@ -1391,6 +1611,9 @@
           768,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "5509d50701a39e6e6fb49c086533243a39b1bb62447a8a737b8231186fac280b"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1413,6 +1636,9 @@
           576
         ]
       },
+      "hashes": {
+        "fin-01.webp": "b427fa8da1cad3a6cd9386f4ebe4ed9d930612264e0d901db02a4c446a312fd9"
+      },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
     {
@@ -1432,6 +1658,9 @@
           1024,
           599
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "ea4971b07d6ab5d3c6d1c586d920d83949170916e26d1d6683d0a2ccf0735f0e"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1454,6 +1683,9 @@
           577
         ]
       },
+      "hashes": {
+        "fin-01.webp": "f94952bfb9cb2140f192454d6414e36520e96eee09b907a4d01d0d620f82eb54"
+      },
       "content": "## Result\n\n**Lena** — Hexlena / Sailor Venus plate."
     },
     {
@@ -1474,6 +1706,9 @@
           1024,
           549
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "3d846d46b65eff2cf2df33ee3dacfdd7393adcc27b8a159c0fcfe789825b198c"
       },
       "content": "## Result\n\n**Lena** — Hexlena / Sailor Venus plate."
     },
@@ -1496,6 +1731,9 @@
           550
         ]
       },
+      "hashes": {
+        "fin-01.webp": "d8050a4c9c4436d82709afc4e9e583c41d4bf3620f1821325843c088bfcb93dc"
+      },
       "content": "## Result\n\n**Lena** — Hexlena / Sailor Venus plate."
     },
     {
@@ -1515,6 +1753,9 @@
           1024,
           651
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "b9494fbb0005c79caf4808dfc0c7be5579fa0ee9fe743c04e28a74f79670f8f1"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1537,6 +1778,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "e85a7a0ba7bbeebcda5165256412199aa9dd3c16ac880a5d5fb0a8ea801babe4"
+      },
       "content": "## Result\n\n**Lena** — Hexlena / Sailor Venus plate."
     },
     {
@@ -1556,6 +1800,9 @@
           1024,
           628
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "0d12050220c028b12e46b28383546ab9bb4fd9444c5d9c0388b3fde971479836"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1577,6 +1824,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "425724ae8d6712775549bd47918009a18c39dee202626585b399da792f1dc803"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -1596,6 +1846,9 @@
           1024,
           576
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "9f565fd8a2792cb17c5cfbf1d664b14101acb3be868aef7e3bbf9a0e48a3d59a"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1618,6 +1871,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "9487714929891d20b8229897cab6238802162a8f2f0f3db1ce8af130aed73857"
+      },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
     {
@@ -1638,6 +1894,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "4ad98062fcad8b4ea8b981adcd14e727ee97238a813edd515a5555942300da44"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -1657,6 +1916,9 @@
           1024,
           768
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "59df586e87a718c446c4d59dd5d4c723b57fd6cb37c0c73c24f85c6504b72501"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1679,6 +1941,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "fd782dd5e6ff83aa345e14ecf432ef2d72960984f226c11283c20f7e03018d71"
+      },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
     {
@@ -1699,6 +1964,9 @@
           1024,
           683
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "e45af427da904fcce6d2e6f66bac20727991ae18a5095dba360b48fe79173d60"
       },
       "content": "## Result\n\n**Lena** — Hexlena / Sailor Venus plate."
     },
@@ -1721,6 +1989,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "2144a4d1e0fd5fda58c352f06b4d46ff689533255eee824128ecd90efa168ed1"
+      },
       "content": "## Result\n\n**Lena** — Hexlena / Sailor Venus plate."
     },
     {
@@ -1740,6 +2011,9 @@
           1024,
           766
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "464df7b0c3ed27178e5ab8c17e20aaea72160571569540ac1d2a7487e57f24c5"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1762,6 +2036,9 @@
           678
         ]
       },
+      "hashes": {
+        "fin-01.webp": "8137f81de3cf4b790bab9dc4806dd45974246b5b549e7b103810a7df753328ca"
+      },
       "content": "## Result\n\n**Lena** — Hexlena / Sailor Venus plate."
     },
     {
@@ -1781,6 +2058,9 @@
           768,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "4a0bfc0b58818186b75d1e5781373354dc7878b042a909a06c3cde809e3819e1"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1802,6 +2082,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "a88025838ecef49e237140195fdacc3b7837260872d90bb11575928746649223"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -1821,6 +2104,9 @@
           768,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "b14db3f1731eed1365b5c8de836a466112e5f07599393ac65331f8082565c18a"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1842,6 +2128,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "e9475dd82adcffbd2a95c68ad0b8472c3aa4920a7c93c7eff873907114e7860c"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -1862,6 +2151,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "19c4526f2adb7b130e172181043295a0681745bd4a62283b1eb44175bc021858"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -1881,6 +2173,9 @@
           1024,
           577
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "390faf70b9619c678c0259667e8a904036d1b35db74acb698becbfca3222ee6f"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1903,6 +2198,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "e7a4828b82e5fd35556d75af28c73e14c146debf6d0560606c39830390d5b41f"
+      },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
     {
@@ -1923,6 +2221,9 @@
           660,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "6b79b52b9a4408595dbd89defd2f7f8f4a675b6fe0f8ac1984e9f547982866ca"
       },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
@@ -1945,6 +2246,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "e5e3c430c801828da8adf5dbbbcd8c8ea1ba1c05f6d499ee3b25bf0be9b43438"
+      },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
     {
@@ -1964,6 +2268,9 @@
           593,
           337
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "e50250ef0366c946ef603cb9c9f84b281b5d1df13fd34aa9e0a2f446a8ef7a09"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1986,6 +2293,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "3758959bc119a3db9a242a938682799ad81df149ad175d3a26aa11f4063fd69d"
+      },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
     {
@@ -2006,6 +2316,9 @@
           576,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "eeba228d1b4d97b9cac175ff98b69441750fa48777de239a70a1815e8bd98dfb"
       },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
@@ -2028,6 +2341,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "565af71ee3dbaaba02f0b408fed6cd445c88b6ec36ee6f109941ca39ac1a0865"
+      },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
     {
@@ -2047,6 +2363,9 @@
           1024,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "51018f2b24f4a60c9dcc8ef4c067b621bbb560efd648ef1948b3d31af71d31e6"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2069,6 +2388,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "14cb2a69e2a50b1d2bc9769ea96a0c444575f32c1bd5efe379a1158c9c2ae637"
+      },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
     {
@@ -2088,6 +2410,9 @@
           532,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "fe6a6910a81691c87fdc729b11718f231d2345a4d568e3ea91583d525e1e348d"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2109,6 +2434,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "a2b6eff11422ce3a954e5b5efead70b80d04e97f7c031a6057679aaac9f2e9b6"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -2128,6 +2456,9 @@
           768,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "128fd5016a8d5e2f1737f8af89a838204be88dba4e67566928dab4b93996c93d"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2149,6 +2480,9 @@
           831
         ]
       },
+      "hashes": {
+        "fin-01.webp": "9c735fdaf2896ff915697f72acf886bd6951163c98bceaeb0eda45fedcb08bca"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -2168,6 +2502,9 @@
           1024,
           768
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "7d74a57ae4b400a945263abe7925cbac99f4446d62b59e762ebe09718fa465d4"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2189,6 +2526,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "0452f42decc39db789bf509e27a8ae217213e574ad3346a83fa1b7f2cc566e21"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -2208,6 +2548,9 @@
           560,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "76059bd0eca17e1aa75ce22ce674469a225b3e45c3861bb3fa2385e68e5c68c2"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2229,6 +2572,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "7748ae69f10e5744edfcd70663ee9fc1f291a2daafcf218e389452b35e7086a4"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -2248,6 +2594,9 @@
           768,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "4af5bd80ab6838fa3408f519c7d7c71f06c421e20f048e4167fec675d6c05cfa"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2270,6 +2619,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "27ae52d3d225dc1279d4944bc3abae6db6575d033ce124f3bfb4d9e1b6464274"
+      },
       "content": "## Result\n\n**Lena** — Hexlena / Sailor Venus plate."
     },
     {
@@ -2289,6 +2641,9 @@
           819,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "18f3a97cfbcac195ca727208ae8e07b6a3dbfad1ccca7596950111f13d871d41"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2310,6 +2665,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "fbe455912e6285feb95dc3173c785de8c09d3672727d54af788b21379406a396"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -2329,6 +2687,9 @@
           619,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "f8b1e963aee00b0d4af1094b6a0fc1956ab3584522fe4fa4654f5266f27ccf58"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2350,6 +2711,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "7b2a8e7780ce5f31c8cd39ecbf4fc9e6927e4435ba6746ed5c9810d653fa6ee0"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -2369,6 +2733,9 @@
           1024,
           700
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "9a45ad3450a5813ee9f785f7d8d3b0373e5f0f265fc3a06aba951f16805e3794"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2390,6 +2757,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "c9ef06f89783be517669dffd473458ff63e348672b70ce22716eeff3add0506b"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -2409,6 +2779,9 @@
           1024,
           660
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "3b227f7a26bd6b7d3e1d9d225b595e88196c8519f18f3eba92a22a3b72a85dd9"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2431,6 +2804,9 @@
           685
         ]
       },
+      "hashes": {
+        "fin-01.webp": "a02b41980589db20f8afdbc97f25f83a66e54c6ec6794e3d7f9112ed6e0e707f"
+      },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
     {
@@ -2451,6 +2827,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "0c6336ec520fcb75ecd978fa143ae68dce4b59468f2c1e2cddfd3bfebbc10391"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -2470,6 +2849,9 @@
           1024,
           540
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "24576436daa7efd16ecf93106be471e67d5275c8ca031f326fd3b9da9bb8fe18"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2492,6 +2874,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "549e79af05ab073fe4eb264091cba66f929a435b270faf740189aa7e73c61d78"
+      },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
     {
@@ -2513,6 +2898,9 @@
           887
         ]
       },
+      "hashes": {
+        "fin-01.webp": "8c30408121fa07d0d4a33f88800e2e88dfbad0cd9a0ab0b8c08214810a0a9c33"
+      },
       "content": "## Result\n\n**Lena** — Hexlena / Sailor Venus plate."
     },
     {
@@ -2532,6 +2920,9 @@
           804,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "549841e184d279b4b906dc8cc034efeb8af4cb06ab1899a6a9dc18f6abb7cd55"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2553,6 +2944,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "762f707091cea8785fa9c53febc95455a4f2bbc648bcb2f2a766ce56867b47a2"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -2572,6 +2966,9 @@
           512,
           769
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "ff801a0c747ea182f7aaa78b75e5ec42280f5e38f36791a6e13c98c769932df0"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2593,6 +2990,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "9fca518e1d148668a5f63b7079627727ccc7f5c1054abb618ec789672e07a9f2"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -2612,6 +3012,9 @@
           460,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "30706ce098865936e32a6cb4274a1d8da57e3ab92d06923464ac2e3bbd9e3a1f"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2633,6 +3036,9 @@
           848
         ]
       },
+      "hashes": {
+        "fin-01.webp": "0f3bdfd176f3c12a9e2260355c2f01de1f34f141fecd61793080b829be0a1230"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -2652,6 +3058,9 @@
           1024,
           737
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "02021b188ba4a40c6fb8a41946a1a7f9fe5a4e86f79f708d4425f7381bb644ef"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2673,6 +3082,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "2db4b2b04ecc5aa7347bb97d3259331fe7307b4aa4277591a8b9a08cd382764e"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -2692,6 +3104,9 @@
           1024,
           433
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "0be2e92c01276b32191e09b3de2c6538e53e54773ca5f6a5d6f775caf408fe3e"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2713,6 +3128,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "1ee26233822a3d1fd0f7e002b36ecab5c6c8cf51ced1627e26e11e3e6e2d8f63"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -2732,6 +3150,9 @@
           452,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "fd9c06d960360c57ac06704c95dea7124c3f351352ccbfb25565e65b2adc4e39"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2754,6 +3175,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "d1d9b7fb98d869a156fd8db85e074ed55dd8593c12565bd56b0a5ad09d15b211"
+      },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
     {
@@ -2774,6 +3198,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "063ee73f8c19dbc9c07b9b356021c581a512f152c681318f4026e11fb2d617c6"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -2782,23 +3209,21 @@
       "tags": [
         "custom",
         "drop",
-        "cutout"
+        "meme"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp",
         "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
-        "fin-01.webp": [
-          1008,
-          1024
-        ],
         "img-01.webp": [
           1008,
           1024
         ]
+      },
+      "hashes": {
+        "img-01.webp": "dbfec3fcf77e9a4a5cb6372826c1a7cefa0ffb523380d48d3b2d76ca3529b263"
       },
       "content": "## Result\n\nSubject cut out (transparent). Original kept as resource."
     },
@@ -2821,6 +3246,9 @@
           445
         ]
       },
+      "hashes": {
+        "fin-01.webp": "bcf05247b76e869dfd8d1b892761989556ba47b753456c4a53f6af13926207e6"
+      },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
     {
@@ -2829,23 +3257,21 @@
       "tags": [
         "custom",
         "drop",
-        "cutout"
+        "meme"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp",
         "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
-        "fin-01.webp": [
-          864,
-          1200
-        ],
         "img-01.webp": [
           864,
           1200
         ]
+      },
+      "hashes": {
+        "img-01.webp": "c8e25dd1e11a9309c2e5771f65688f24ac03dcf47293ac1755ca9f748a2c8f81"
       },
       "content": "## Result\n\nSubject cut out (transparent). Original kept as resource."
     },
@@ -2868,6 +3294,9 @@
           932
         ]
       },
+      "hashes": {
+        "fin-01.webp": "d256874a320a83595c46e46085e01f7ec6e2aaa9b66aee25a29273955242a83b"
+      },
       "content": "## Result\n\n**Lena** — Hexlena / Sailor Venus plate."
     },
     {
@@ -2888,6 +3317,9 @@
           137,
           176
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "813ce61509fbd6316034b2038d7a26c16ed65d8cceda5ecd9904279c9112bf55"
       },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
@@ -2915,6 +3347,10 @@
           1280
         ]
       },
+      "hashes": {
+        "fin-01.webp": "f5fcc1d1fc936bbc7998680a895b83bd1f6ac54400239a6b58b5fea40956e03a",
+        "img-01.webp": "709c8b2253a9613a9be648a7b75dc280884ff1701d81021e517c0d4ce43760ae"
+      },
       "content": "## Result\n\nSubject cut out (transparent). Original kept as resource."
     },
     {
@@ -2923,23 +3359,21 @@
       "tags": [
         "custom",
         "drop",
-        "cutout"
+        "meme"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp",
         "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
-        "fin-01.webp": [
-          500,
-          356
-        ],
         "img-01.webp": [
           500,
           356
         ]
+      },
+      "hashes": {
+        "img-01.webp": "a947b72d93ef8bb310f32ef3a1f19a34eb0abe676ef23df9ff1f963f4806d230"
       },
       "content": "## Result\n\nSubject cut out (transparent). Original kept as resource."
     },
@@ -2961,6 +3395,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "2a4f8b4b1099ec92546e9a9e9a99fc4ea4af558816eb3c8dcaf869eead92e17d"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -2980,6 +3417,9 @@
           682,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "01dd53e1742af7d426085171661b65723a521c8f0cb8b9c13d9e4e6a5a362134"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3001,6 +3441,9 @@
           661
         ]
       },
+      "hashes": {
+        "fin-01.webp": "4ab6bef44b7159c25da0328f33427726079c3a92d48f7d3ea8d285319cad2cf5"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -3020,6 +3463,9 @@
           1024,
           976
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "10a1154f8ba8994efaeff5b7fa9c3f13fa5d90714c07c11c027a5a61e810d760"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3041,6 +3487,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "14325c1e145ac82fca404248df5b464276a6a720cb8d562d8ac0d69115c61465"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -3060,6 +3509,9 @@
           682,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "0bf3c83fc91ba534b84e168b4428ea8c02a7864f8dd1e11c36f110ff2bb7aa36"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3081,6 +3533,9 @@
           210
         ]
       },
+      "hashes": {
+        "fin-01.webp": "df19cd8ea622f77b558954f9e2a2a67c65f97fa5bf7657e0ee20b846b49844ce"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -3100,6 +3555,9 @@
           682,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "2d57f0d4e227c63a11e14b59b62466aa044d510963f01e9221a6de90f9e182a2"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3121,6 +3579,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "33ed6eda92247cd5d88ef3b7ec652717bfbf30d49f938b65849f3bad1629eb8a"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -3140,6 +3601,9 @@
           1024,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "b95d8ddf255effb04a37b5dc65c05a2b99395abe7bf1f10335ead2a036876155"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3167,6 +3631,10 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "0454487128878bb80e90b92efa9a65960b0777e6dfa9e6d70661a3eef394c4b0",
+        "img-01.webp": "8b9b6613b3223bede09e995d11edc5c3e8fa1ccafef63e46cf14a33ea2ec9404"
+      },
       "content": "## Result\n\nSubject cut out (transparent). Original kept as resource."
     },
     {
@@ -3186,6 +3654,9 @@
           700,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "921fb68245b85ac2ff46afa3a195740f80088318e85a2efd50f91c8eb8f1e253"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3207,6 +3678,9 @@
           988
         ]
       },
+      "hashes": {
+        "fin-01.webp": "9178e10a2be4b495134cfdc66dcd785892d0407f5ffd14a16890a845c85a0e40"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -3226,6 +3700,9 @@
           250,
           250
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "8a75eb64cd690ab0e3d688405af252e6e5c36d48a9f61a16af947e194004dec2"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3247,6 +3724,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "88fd49a5f6a7e5a081989e1376db023a60276b769dad2ae27fe16003c6000cb4"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -3266,6 +3746,9 @@
           687,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "5b3feaaa026b84a6e26da1df24c70eb4f492c49f23a2549c0fc36945aee34aed"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3287,6 +3770,9 @@
           438
         ]
       },
+      "hashes": {
+        "fin-01.webp": "9f8cf998307cc86b00ed2c3b41037373c11867d6d494f94a1faf6dbabe648f10"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -3306,6 +3792,9 @@
           682,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "b2f1610c98fee88bfedc24a3ae1755aac37aaa75960287a2df8ce0454e75c0f5"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3328,6 +3817,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "4e7a45ef4d94c8f3da1e752f43e538addc1ef3cccd6c9bdb879db0575ab2b246"
+      },
       "content": "## Result\n\n**Lena** — Hexlena / Sailor Venus plate."
     },
     {
@@ -3347,6 +3839,9 @@
           896,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "ba204a5551538361836cdfea52322d325b5926f270b8244037a339d815a2b4cd"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3368,6 +3863,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "f0d4d7409a66f7fbba5fa68afdad0322bd9e45f379e664783b2e89dce4406082"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -3387,6 +3885,9 @@
           905,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "6e389c7e9aa58e7ecbec3a7ebadaea7725029394a8dd1949eb6ed2f6132c18b4"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3408,6 +3909,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "3e82b56a2b3438e6d0d2e1bfa4f6d22446ff144684c750499b9875cda2ad1353"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -3427,6 +3931,9 @@
           737,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "93c7eda3b6cae7a93f0fc2c73b118c363225534203156dbeded6eb5acea4ba1c"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3448,6 +3955,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "8345eba3c93ec8d4d733a67775bdb37ff9e7a22fdae6ccd40043a20579f9f4d8"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -3467,6 +3977,9 @@
           500,
           356
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "271f74d105ad3c2e04f55f4551d259f40fef00ab6c961332c6ffeea957cfd3cd"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3488,6 +4001,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "f8fb5cd0c360895e751e1dcb98c89c850a9ae7446ea9b51ceb3c2e797e85ff38"
+      },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
     {
@@ -3502,12 +4018,16 @@
       "images": [
         "fin-01.webp"
       ],
+      "pair": "hex-nascar-55-cutout",
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           651
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "7a451ba0ad422f4a7e2fa87c085abe5d22c28d0185349dd1489089afc28eb6ff"
       },
       "content": "## Result\n\nBatch drop for PulseChain Garden."
     },
@@ -3537,6 +4057,10 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "c2b889c6cfa2b8b59cb36979014c9ddcef393bd4bb0f28d46d69ae80c035abd4",
+        "img-01.webp": "c457d4de0d45e0bd67f39e1390a7a2f29b890bcbfa95c593f97c57537003fefb"
+      },
       "content": "## Result\n\nIced HEX hexagon pendant on gold paperclip chain — cut out from black for compositing. Original kept as resource.\n\n## Prompt (recreate / variants)\n\n```\nmacro product photo of a large pave diamond HEX cryptocurrency hexagon pendant, yellow-to-pink-to-purple gemstone gradient, nested hex outlines in white diamonds, diamond bail, thick gold iced paperclip chain, black background, studio jewelry lighting, sparkle\n```\n\n## Notes\n\n- Transparent cutout for overlays on frog / RH plates.\n- Keep nested hex lines sharp — models smear them."
     },
     {
@@ -3564,7 +4088,24 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "21710c39a8ed76e749917edec9d30dc05a44b445b0f1d86dcade19000ed0a12c",
+        "img-01.webp": "6581703d8c79f0e481068c96dc6a4808ac90fa168fd3d9554afa8155c9590b14"
+      },
       "content": "## Result\n\nBatch drop for PulseChain Garden."
+    },
+    {
+      "id": "custom-image-class-1",
+      "title": "Make the picture — class",
+      "tags": [
+        "class",
+        "howto",
+        "cheat-sheet"
+      ],
+      "date": "2026-11-29",
+      "images": [],
+      "hero": "50% 50%",
+      "content": "## Slideshow\n\nPlaceholder. The talk is the 20-slide deck, same title as this page. This post is the copy you keep open while you work. Same four stops, same order. When the deck is hosted, the file replaces this note. Until then, follow the page.\n\n## 1. The photo\n\nA sharp fashion shot, or a moment people already know. Not a meme, not a drawing. This is the raw plate.\n\n## 2. The editor\n\nGPT-Image or Magnific. One change. Do not paste Midjourney flags into this box. Attach the photo and paste:\n\n```\nUsing the attached photo as the only reference, recreate this exact person at high resolution. Keep facial structure, proportions, age, asymmetry, pores, lines, hairline, expression, outfit, and pose locked to the photo. Increase sharpness and fine detail only. Do not beautify, do not smooth the skin, do not simplify, do not stylize, do not change the face. Photoreal, natural skin texture, no plastic skin, no airbrush. less detail is ok\n```\n\nThrow it out if the skin is wax, the jaw is new, the hairline is younger, or the clothes changed.\n\n## 3. The look\n\nPinterest is light, clothes, and crop. Not a face. Write what you see. One accent color.\n\nImg refs and cutouts on Assets are the plates you upload. Memes are not references.\n\n## 4. Midjourney\n\nImage 1 is the plate. Image 2, if you use one, is the scene. Paste the face block, then the scene, then the flags. Default model is V8.2. Likeness is an image prompt in the Edit model. `--sref` steals the look, not the person. Old `--oref` and `--v 7` lines are the previous editor.\n\n```\nman matching the attached reference photos exactly: middle-aged, short wavy dirty-blonde hair, groomed goatee with light gray, fair skin, confident expression, keep the identity and facial structure locked to the references, do not invent a different face\n```\n\n```\n--ar 4:5 --stylize 100 --raw --v 8.2\n```\n\nPhoto stylize stays near 100. 650–1000 is a poster and will restyle the face. Ban text on a still. On a poster, lock the word first and put the scene inside the letters.\n\n## After the still\n\nA second pass can regrade or put the plate’s face onto a figure. Video is last: one camera move, and do not describe the picture again.\n\nChange one thing at a time. File the winner here with the exact prompt and which plate you attached."
     },
     {
       "id": "custom-jesse-shitcoin-1",
@@ -3584,6 +4125,9 @@
           1024,
           766
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "2dbfdd9ea7d9657c1e3da6bd16dc88152ab0732ae5cb4c265d50ab820fc68e47"
       },
       "content": "## Result\n\nBatch drop for PulseChain Garden."
     },
@@ -3608,6 +4152,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "e135129abd18f72792afc1b743cc9f65417f77f791c709f682da1e840c1e425e"
+      },
       "content": "## Result\n\nSeed mascot for PulseChain Garden — Richard Heart as a smug green frog, HEX pendant, iced Cubans, pink/red monogram bomber.\n\n## Prompt (recreate / variants)\n\n```\n3D character portrait of a smug anthropomorphic green frog with Richard Heart's side-parted dirty-blonde hair and small goatee, wide pepe grin showing white teeth, half-lidded confident eyes, leaning forward with chin resting on interlaced hands, one foot raised, wearing a pink and red Gucci-monogram zip bomber with black-white striped rib cuffs, two thick iced-out Cuban link chains with a large jeweled HEX hexagon pendant in pink-orange-yellow gradient, photoreal skin texture, studio lighting, shallow depth of field indoor background\n```\n\n## Notes\n\n- Keep HEX pendant readable; models often melt the hex.\n- Swap bomber colors to Pulse teal for a PulseChain variant.\n- Good face/body ref for later likeness locks."
     },
     {
@@ -3631,6 +4178,9 @@
           1024,
           576
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "9c991de8e857b3a0e3ed03e6d9d29a12f86ee6bc49213a52e82ec0701c6f261a"
       },
       "content": "## Result\n\nHEX frog on the podcast throne — SM7B boom mic, HEX tee + mug, green candles, dark leather study.\n\n## Prompt (recreate / variants)\n\n```\nphotoreal 3D anthropomorphic green frog with smug smirk seated in a dark tufted leather executive chair, muscular arms on the armrests, black HEX logo t-shirt with orange-pink-purple gradient hexagon, silver chains with hexagonal pendants, professional black podcast microphone on boom arm in foreground, white mug with HEX logo to the side, ornate golden candelabra with lit green candles left, glowing purple trophy cabinet background right, dark wood paneling, cinematic lighting\n```\n\n## Notes\n\n- Strong talking-head / interview plate for RH-mascot content.\n- Keep HEX hex gradient readable on shirt and mug.\n- Pair with the luxury-bomber frog for a mascot set."
     },
@@ -3660,6 +4210,10 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "96dd6e2a2de82b75802167a74f45a20baf33cc305c21cc704aa7e4d506c29f4f",
+        "img-01.webp": "22f2ae417c513ce636610101d88fb66320d4e8b4c27621896d369a760dedb49f"
+      },
       "content": "## Result\n\nBatch drop for PulseChain Garden."
     },
     {
@@ -3675,33 +4229,16 @@
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp",
-        "img-01.webp",
-        "img-02.webp",
         "img-03.webp",
         "img-04.webp"
       ],
       "hero": "50% 50%",
       "refs": {
         "img-ref": [
-          "ref-01.webp",
-          "ref-02.webp",
-          "ref-03.webp"
+          "ref-02.webp"
         ]
       },
       "dims": {
-        "fin-01.webp": [
-          576,
-          1024
-        ],
-        "img-01.webp": [
-          1200,
-          628
-        ],
-        "img-02.webp": [
-          576,
-          1024
-        ],
         "img-03.webp": [
           576,
           1024
@@ -3710,18 +4247,14 @@
           1080,
           1920
         ],
-        "img-ref/ref-01.webp": [
-          576,
-          1024
-        ],
         "img-ref/ref-02.webp": [
           1200,
           628
-        ],
-        "img-ref/ref-03.webp": [
-          576,
-          1024
         ]
+      },
+      "hashes": {
+        "img-03.webp": "2ed714ea30b9a9b59a13b0263e76d5f47d7a6dbfd5f10f78ca17a4a724e3b7a0",
+        "img-04.webp": "13d6f6cf75b5b940b521ea12f9a86191938c38d93d1c84a50bdeafa2290492c1"
       },
       "content": "## Result\n\nClean Richard Heart **model plates** for image generators. Models generally do **not** know who he is by name — always attach 1–3 of these as face/body refs.\n\n## Prompt (face-lock block — paste + attach refs)\n\n```\nman matching the attached reference photos exactly: middle-aged Caucasian, short wavy dirty-blonde / light-brown hair styled up or side-parted, groomed goatee with light gray, fair skin with pink cheeks, confident expression, keep identity and facial structure locked to the references, do not invent a different face\n```\n\n## How to use\n\n1. Attach **img-ref** plates as image 1–3 (face close + full body).\n2. Paste the face-lock block, then add your scene / outfit / camera.\n3. Never rely on the words “Richard Heart” alone for likeness.\n4. Download the reference zip on this post when you need a local pack.\n\n## Notes\n\n- Assets filter → **img-ref** has the same plates for quick grab.\n- Frog / mascot plates are style, not likeness — use real-photo refs for face lock."
     },
@@ -3751,6 +4284,10 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "2ed714ea30b9a9b59a13b0263e76d5f47d7a6dbfd5f10f78ca17a4a724e3b7a0",
+        "img-01.webp": "a8e6489cdeb901ba0e8976a1af7a6aa6ac4efd72f5ece39846d8948fb213947c"
+      },
       "content": "## Result\n\nBatch drop for PulseChain Garden."
     },
     {
@@ -3778,6 +4315,10 @@
           964
         ]
       },
+      "hashes": {
+        "fin-01.webp": "db88a9911a5f332c7381be9e4388b49933a214ea36f7ccfa4d9bd0e14b296e27",
+        "img-01.webp": "7cda02f4923a97391614e14da951ae50a79808cf45e9a094f048c89fe9397650"
+      },
       "content": "## Result\n\nSubject cut out from the sheep-field selfie (transparent PNG via rembg). Original kept as resource.\n\n## Notes\n\n- Transparent PNG — drop over Pulse/HEX plates.\n- Hair edges may need a light manual cleanup in Photopea if you go hero-size.\n- Pair as omni/img ref for cosplay + Pulse scene comps."
     },
     {
@@ -3798,6 +4339,9 @@
           768,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "11a8585590cde7e6df68c89c0656406eeefa8dec6d14a65eac8374e3ca3ac8dc"
       },
       "content": "## Result\n\nBatch drop for PulseChain Garden."
     },
@@ -3826,6 +4370,10 @@
           576
         ]
       },
+      "hashes": {
+        "fin-01.webp": "d9d78de34e534beea5969cdaf310b61380e1400ab38b29c891ddd4b6b9261ee1",
+        "img-01.webp": "c241265704dbaf8de666a97d188ebac4e9c58a6d1c2feba022180cc976a1d92c"
+      },
       "content": "## Result\n\nBatch drop for PulseChain Garden."
     },
     {
@@ -3847,6 +4395,9 @@
           819,
           1024
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "46c5c6095f2ff7a0ab95de329a7018463dcd93b93417658abc31fe7e1dc921fb"
       },
       "content": "## Result\n\nBatch drop for PulseChain Garden."
     },
@@ -3870,33 +4421,8 @@
           1024
         ]
       },
-      "content": "## Result\n\nBatch drop for PulseChain Garden."
-    },
-    {
-      "id": "custom-sv-hex-shield-1",
-      "title": "Sailor Venus HEX shield cosplay",
-      "tags": [
-        "custom",
-        "sailor-venus",
-        "hex",
-        "cutout",
-        "cosplay"
-      ],
-      "date": "2026-11-25",
-      "images": [
-        "fin-01.webp",
-        "img-01.webp"
-      ],
-      "hero": "50% 50%",
-      "dims": {
-        "fin-01.webp": [
-          768,
-          1024
-        ],
-        "img-01.webp": [
-          768,
-          1024
-        ]
+      "hashes": {
+        "fin-01.webp": "00641b7935b606d468113a304dafb66de5d6fc602b9aaabb7f39749a4ced256e"
       },
       "content": "## Result\n\nBatch drop for PulseChain Garden."
     },
@@ -3919,6 +4445,9 @@
           683
         ]
       },
+      "hashes": {
+        "fin-01.webp": "ff9564fa25cb2bb25cacbebf14db1a04528f22967b3da2d651a5b873794a0f31"
+      },
       "content": "## Result\n\nBatch drop for PulseChain Garden."
     },
     {
@@ -3939,6 +4468,9 @@
           1024,
           682
         ]
+      },
+      "hashes": {
+        "fin-01.webp": "a23af69f723ea8fee6c37f68ed7f9117c0b5e74a1eae3a477432fd86744adc55"
       },
       "content": "## Result\n\nBatch drop for PulseChain Garden."
     },
@@ -3962,6 +4494,9 @@
           1024
         ]
       },
+      "hashes": {
+        "fin-01.webp": "1bc2a5a993510bf27c87e587dbbd5700d2352d08bc5dad5ed7b949614b7db1b3"
+      },
       "content": "## Result\n\nBatch drop for PulseChain Garden."
     },
     {
@@ -3970,24 +4505,21 @@
       "tags": [
         "custom",
         "sailor-venus",
-        "meme",
-        "cutout"
+        "meme"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp",
         "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
-        "fin-01.webp": [
-          1024,
-          768
-        ],
         "img-01.webp": [
           1024,
           768
         ]
+      },
+      "hashes": {
+        "img-01.webp": "94e056a3f45aea257de24b74fc515fd9af0c5472c0e0b9a68d0499adddbc1678"
       },
       "content": "## Result\n\nBatch drop for PulseChain Garden."
     },
@@ -4318,6 +4850,32 @@
       "content": "## Prompt\n\n```\nreplace the likeness of the man and woman with the man and woman in second and third images, keep scene the same, keep expressions of original image including lighting. update to be 3:4 image\n```\n\n## Notes\n\n- Base image made with Midjourney v8.1 no references prompt below\n\n```\nWide anamorphic two shot, slight low angle, dusty near abandoned 1880s frontier town main street. Two figures stride shoulder to shoulder toward camera mid stride. Left: Black woman, mid 20s, long dark hair, wide brim black cowboy hat, 3/4 face toward companion, cream rolled sleeve button down, deep cobalt blue bandana knotted at throat, tooled leather gun belt slung low, revolver holstered right hip, dark fitted denim, scuffed riding boots. Right: White man, mid 30s, full reddish brown beard, short tousled hair, black wide brim hat, 3/4 face front lit, gunmetal Oakley X Metal Juliet sunglasses with fire iridium red lenses catching lens flare, charcoal tailored suit jacket over dark dress shirt and patterned tie (deliberately anachronistic), right hand gripping a curved fixed blade knife. Background: sun bleached clapboard buildings, rutted dirt street, tumbleweeds, hitching post, distant church steeple. Editorial poster framing. Palette: bleached bone white sky, dusty ochre street, deep umber shadows, cobalt and fire red accents. 35mm film grain, faint halftone shadows, subtle CMYK registration offset on highlights for vintage litho poster feel. High noon stillness, suspended dust haze, sharp foreground, soft mid ground bokeh. --chaos 75 --ar 7:3 --raw --sref 2081446411 --profile ukmch4y mphr36g --stylize 1000 --hd\n```"
     },
     {
+      "id": "hex-nascar-55-cutout",
+      "title": "HEX.com NASCAR 55 cutout",
+      "tags": [
+        "custom",
+        "cutout",
+        "hex",
+        "nascar"
+      ],
+      "date": "2026-11-29",
+      "images": [
+        "img-01.webp"
+      ],
+      "pair": "custom-hex-nascar-1",
+      "hero": "50% 50%",
+      "dims": {
+        "img-01.webp": [
+          1024,
+          573
+        ]
+      },
+      "hashes": {
+        "img-01.webp": "5edd0671aa30a12914b6eb4e338fe7479b31bcec11c81a4f993761b224a89159"
+      },
+      "content": "## Result\n\n**HEX.com NASCAR 55** — JJ Yeley Mustang cutout on white. Use as a vehicle plate. The shop photo stays on the other NASCAR post."
+    },
+    {
       "id": "mj-anime-cel-1",
       "title": "Anime cel — Pulse night ride",
       "tags": [
@@ -4449,7 +5007,7 @@
       "date": "2026-11-29",
       "images": [],
       "hero": "50% 50%",
-      "content": "## Prompt\n\n```\n[SUBJECT + action], [SETTING], [LIGHTING], [LENS / CAMERA], [FILM / MEDIUM CUES], [COLOR GRADE], [MOOD], [AVOID: text, logos, watermark] --ar [RATIO] --stylize [80-350] --v 7 --style raw\n```\n\n## Notes\n\n- This is the cheat sheet order — fill brackets, don’t dump adjectives.\n- Photo looks: stylize 80–180 + `--style raw`. Illustrated looks: 250–500.\n- Always say what to avoid (text/logos) — MJ loves inventing trash type.\n- PulseGarden tip: pick ONE accent color (teal or gold) and desaturate the rest."
+      "content": "## Prompt\n\n```\n[SUBJECT + action], [SETTING], [LIGHTING], [LENS / CAMERA], [FILM / MEDIUM CUES], [COLOR GRADE], [MOOD], [AVOID: text, logos, watermark] --ar [RATIO] --stylize [100] --raw --v 8.2\n```\n\n## Notes\n\n- Fill the brackets. Do not dump adjectives. Flags are Midjourney only. Do not paste them into GPT-Image.\n- Current default is V8.2. `--stylize` runs 0–1000 and defaults to 100. Stay near 100 plus `--raw` for a photo. 650–1000 is a poster and will restyle a face.\n- `--sref` steals palette, light, and texture, not the person. Likeness is an image prompt in the Edit model. Older posts that say `--oref` or `--v 7` are the previous editor.\n- `--chaos` 30–60 only while you are still searching. Lock it down once a frame wins.\n- Photo stills: ban text. Posters: lock the word first, then put the scene inside the letters.\n- One accent color, teal or gold, and desaturate the rest."
     },
     {
       "id": "mj-macro-teal-crystal-1",
@@ -4813,744 +5371,998 @@
   "assets": [
     {
       "file": "batch/fin-01.webp",
-      "category": "batch"
-    },
-    {
-      "file": "batch/fin-02.webp",
-      "category": "batch"
-    },
-    {
-      "file": "batch/fin-03.webp",
-      "category": "batch"
+      "category": "batch",
+      "hash": "21710c39a8ed76e749917edec9d30dc05a44b445b0f1d86dcade19000ed0a12c"
     },
     {
       "file": "batch/fin-04.webp",
-      "category": "batch"
+      "category": "batch",
+      "hash": "d9d78de34e534beea5969cdaf310b61380e1400ab38b29c891ddd4b6b9261ee1"
     },
     {
       "file": "batch/fin-05.webp",
-      "category": "batch"
+      "category": "batch",
+      "hash": "21af0897010883e3d6923216a57e4055da15b5a2cfd8bb3093ee99e2242c3cfc"
     },
     {
       "file": "batch/fin-06.webp",
-      "category": "batch"
+      "category": "batch",
+      "hash": "6da312cfee1cf787a7e451b87085c55715046b2034427dd5858e4d8624ee10d4"
     },
     {
       "file": "bulk/img-01.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "1d78a8c24adada8a33c37f9f8619c9f8772b7332a6e4835a99da9dab2aad2334"
     },
     {
       "file": "bulk/img-02.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "fe5869e0fd1105b7c9d10c7347ef4b5e58de142639e47fc24d724df954c98442"
     },
     {
       "file": "bulk/img-03.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "56fa2bdb4ed246009ff6095637272c0c70cf932e2ed99966658f6683aaab1fc4"
     },
     {
       "file": "bulk/img-04.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "b2517dadcf18fe534da105c82d818ce7cb274e626aaa703e5b2d7651033ad924"
     },
     {
       "file": "bulk/img-05.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "06f494ab939c5f46ab0ff7826dd174f4398ebfd539058914a9f24e47976cc519"
     },
     {
       "file": "bulk/img-07.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "5d78528c2a3a3e738b2efa9b1287ae36bee47c0144db65e6fcd1510503f0da06"
     },
     {
       "file": "bulk/img-08.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "29c0e8b170da8ce87fcb4c45d7ab759dfaee859b98fd0f53ae4ad329061c23a5"
     },
     {
       "file": "bulk/img-09.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "76a2b0ad1dde0ee661b9b560496250fca422260636c7032eb2fdfc87f3b8f971"
     },
     {
       "file": "bulk/img-10.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "72aec18f4fe2e48872dbd51629063cda5f933ef1a62967bc70d83a7dfe6e7285"
+    },
+    {
+      "file": "bulk/img-100.webp",
+      "category": "bulk",
+      "hash": "e50250ef0366c946ef603cb9c9f84b281b5d1df13fd34aa9e0a2f446a8ef7a09"
     },
     {
       "file": "bulk/img-101.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "565af71ee3dbaaba02f0b408fed6cd445c88b6ec36ee6f109941ca39ac1a0865"
     },
     {
       "file": "bulk/img-103.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "51018f2b24f4a60c9dcc8ef4c067b621bbb560efd648ef1948b3d31af71d31e6"
+    },
+    {
+      "file": "bulk/img-104.webp",
+      "category": "bulk",
+      "hash": "128fd5016a8d5e2f1737f8af89a838204be88dba4e67566928dab4b93996c93d"
     },
     {
       "file": "bulk/img-105.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "9c735fdaf2896ff915697f72acf886bd6951163c98bceaeb0eda45fedcb08bca"
+    },
+    {
+      "file": "bulk/img-106.webp",
+      "category": "bulk",
+      "hash": "0452f42decc39db789bf509e27a8ae217213e574ad3346a83fa1b7f2cc566e21"
     },
     {
       "file": "bulk/img-107.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "76059bd0eca17e1aa75ce22ce674469a225b3e45c3861bb3fa2385e68e5c68c2"
+    },
+    {
+      "file": "bulk/img-108.webp",
+      "category": "bulk",
+      "hash": "7748ae69f10e5744edfcd70663ee9fc1f291a2daafcf218e389452b35e7086a4"
     },
     {
       "file": "bulk/img-109.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "4af5bd80ab6838fa3408f519c7d7c71f06c421e20f048e4167fec675d6c05cfa"
     },
     {
       "file": "bulk/img-11.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "3823b0b69a2267809e341e49b639045b5d7d52c58a0d663f5a1767027e747f98"
+    },
+    {
+      "file": "bulk/img-111.webp",
+      "category": "bulk",
+      "hash": "27ae52d3d225dc1279d4944bc3abae6db6575d033ce124f3bfb4d9e1b6464274"
     },
     {
       "file": "bulk/img-112.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "18f3a97cfbcac195ca727208ae8e07b6a3dbfad1ccca7596950111f13d871d41"
     },
     {
       "file": "bulk/img-114.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "fbe455912e6285feb95dc3173c785de8c09d3672727d54af788b21379406a396"
+    },
+    {
+      "file": "bulk/img-115.webp",
+      "category": "bulk",
+      "hash": "7b2a8e7780ce5f31c8cd39ecbf4fc9e6927e4435ba6746ed5c9810d653fa6ee0"
+    },
+    {
+      "file": "bulk/img-116.webp",
+      "category": "bulk",
+      "hash": "9a45ad3450a5813ee9f785f7d8d3b0373e5f0f265fc3a06aba951f16805e3794"
+    },
+    {
+      "file": "bulk/img-117.webp",
+      "category": "bulk",
+      "hash": "c9ef06f89783be517669dffd473458ff63e348672b70ce22716eeff3add0506b"
     },
     {
       "file": "bulk/img-118.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "3b227f7a26bd6b7d3e1d9d225b595e88196c8519f18f3eba92a22a3b72a85dd9"
+    },
+    {
+      "file": "bulk/img-119.webp",
+      "category": "bulk",
+      "hash": "a02b41980589db20f8afdbc97f25f83a66e54c6ec6794e3d7f9112ed6e0e707f"
     },
     {
       "file": "bulk/img-12.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "2b4fb3a0ae7604b696fd98dfa0adfaa83d3508b8dd6ab7339328d9ebfb469ca0"
     },
     {
       "file": "bulk/img-120.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "24576436daa7efd16ecf93106be471e67d5275c8ca031f326fd3b9da9bb8fe18"
     },
     {
       "file": "bulk/img-122.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "549e79af05ab073fe4eb264091cba66f929a435b270faf740189aa7e73c61d78"
     },
     {
       "file": "bulk/img-124.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "8c30408121fa07d0d4a33f88800e2e88dfbad0cd9a0ab0b8c08214810a0a9c33"
+    },
+    {
+      "file": "bulk/img-125.webp",
+      "category": "bulk",
+      "hash": "549841e184d279b4b906dc8cc034efeb8af4cb06ab1899a6a9dc18f6abb7cd55"
+    },
+    {
+      "file": "bulk/img-126.webp",
+      "category": "bulk",
+      "hash": "762f707091cea8785fa9c53febc95455a4f2bbc648bcb2f2a766ce56867b47a2"
     },
     {
       "file": "bulk/img-127.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "ff801a0c747ea182f7aaa78b75e5ec42280f5e38f36791a6e13c98c769932df0"
+    },
+    {
+      "file": "bulk/img-128.webp",
+      "category": "bulk",
+      "hash": "0f3bdfd176f3c12a9e2260355c2f01de1f34f141fecd61793080b829be0a1230"
     },
     {
       "file": "bulk/img-129.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "02021b188ba4a40c6fb8a41946a1a7f9fe5a4e86f79f708d4425f7381bb644ef"
     },
     {
       "file": "bulk/img-13.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "390faf70b9619c678c0259667e8a904036d1b35db74acb698becbfca3222ee6f"
+    },
+    {
+      "file": "bulk/img-130.webp",
+      "category": "bulk",
+      "hash": "0be2e92c01276b32191e09b3de2c6538e53e54773ca5f6a5d6f775caf408fe3e"
     },
     {
       "file": "bulk/img-132.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "3e82b56a2b3438e6d0d2e1bfa4f6d22446ff144684c750499b9875cda2ad1353"
     },
     {
       "file": "bulk/img-134.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "93c7eda3b6cae7a93f0fc2c73b118c363225534203156dbeded6eb5acea4ba1c"
     },
     {
       "file": "bulk/img-136.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "d256874a320a83595c46e46085e01f7ec6e2aaa9b66aee25a29273955242a83b"
     },
     {
       "file": "bulk/img-138.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "8345eba3c93ec8d4d733a67775bdb37ff9e7a22fdae6ccd40043a20579f9f4d8"
     },
     {
       "file": "bulk/img-14.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "32d17f4b91a95bd9a0a11f3275f44f429706144765d362836682715419d09ffd"
+    },
+    {
+      "file": "bulk/img-140.webp",
+      "category": "bulk",
+      "hash": "271f74d105ad3c2e04f55f4551d259f40fef00ab6c961332c6ffeea957cfd3cd"
+    },
+    {
+      "file": "bulk/img-141.webp",
+      "category": "bulk",
+      "hash": "2a4f8b4b1099ec92546e9a9e9a99fc4ea4af558816eb3c8dcaf869eead92e17d"
     },
     {
       "file": "bulk/img-142.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "01dd53e1742af7d426085171661b65723a521c8f0cb8b9c13d9e4e6a5a362134"
     },
     {
       "file": "bulk/img-144.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "4ab6bef44b7159c25da0328f33427726079c3a92d48f7d3ea8d285319cad2cf5"
     },
     {
       "file": "bulk/img-146.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "10a1154f8ba8994efaeff5b7fa9c3f13fa5d90714c07c11c027a5a61e810d760"
     },
     {
       "file": "bulk/img-148.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "14325c1e145ac82fca404248df5b464276a6a720cb8d562d8ac0d69115c61465"
     },
     {
       "file": "bulk/img-149.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "0bf3c83fc91ba534b84e168b4428ea8c02a7864f8dd1e11c36f110ff2bb7aa36"
     },
     {
       "file": "bulk/img-15.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "7f2bc2d0a745d33d7decd53dd586e5c76570565dd3ab3f73d3a390adc6742c3f"
+    },
+    {
+      "file": "bulk/img-152.webp",
+      "category": "bulk",
+      "hash": "df19cd8ea622f77b558954f9e2a2a67c65f97fa5bf7657e0ee20b846b49844ce"
     },
     {
       "file": "bulk/img-153.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "2d57f0d4e227c63a11e14b59b62466aa044d510963f01e9221a6de90f9e182a2"
+    },
+    {
+      "file": "bulk/img-154.webp",
+      "category": "bulk",
+      "hash": "33ed6eda92247cd5d88ef3b7ec652717bfbf30d49f938b65849f3bad1629eb8a"
     },
     {
       "file": "bulk/img-155.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "b95d8ddf255effb04a37b5dc65c05a2b99395abe7bf1f10335ead2a036876155"
     },
     {
       "file": "bulk/img-157.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "f8fb5cd0c360895e751e1dcb98c89c850a9ae7446ea9b51ceb3c2e797e85ff38"
     },
     {
       "file": "bulk/img-159.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "921fb68245b85ac2ff46afa3a195740f80088318e85a2efd50f91c8eb8f1e253"
     },
     {
       "file": "bulk/img-16.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "1dfddf3ac529d45890b4cad035273315acf0c1a00d0e4e202a9e085be3ee0e34"
     },
     {
       "file": "bulk/img-161.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "9178e10a2be4b495134cfdc66dcd785892d0407f5ffd14a16890a845c85a0e40"
+    },
+    {
+      "file": "bulk/img-164.webp",
+      "category": "bulk",
+      "hash": "88fd49a5f6a7e5a081989e1376db023a60276b769dad2ae27fe16003c6000cb4"
     },
     {
       "file": "bulk/img-165.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "5b3feaaa026b84a6e26da1df24c70eb4f492c49f23a2549c0fc36945aee34aed"
+    },
+    {
+      "file": "bulk/img-167.webp",
+      "category": "bulk",
+      "hash": "9f8cf998307cc86b00ed2c3b41037373c11867d6d494f94a1faf6dbabe648f10"
     },
     {
       "file": "bulk/img-168.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "b2f1610c98fee88bfedc24a3ae1755aac37aaa75960287a2df8ce0454e75c0f5"
     },
     {
       "file": "bulk/img-17.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "604859d4c3f609426ee159ce4ed3dd046f225bcbff66b0571cbb77aa26f4b3e9"
+    },
+    {
+      "file": "bulk/img-170.webp",
+      "category": "bulk",
+      "hash": "4e7a45ef4d94c8f3da1e752f43e538addc1ef3cccd6c9bdb879db0575ab2b246"
     },
     {
       "file": "bulk/img-171.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "ba204a5551538361836cdfea52322d325b5926f270b8244037a339d815a2b4cd"
     },
     {
       "file": "bulk/img-173.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "f0d4d7409a66f7fbba5fa68afdad0322bd9e45f379e664783b2e89dce4406082"
     },
     {
       "file": "bulk/img-175.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "9fca518e1d148668a5f63b7079627727ccc7f5c1054abb618ec789672e07a9f2"
     },
     {
       "file": "bulk/img-177.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-179.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "30706ce098865936e32a6cb4274a1d8da57e3ab92d06923464ac2e3bbd9e3a1f"
     },
     {
       "file": "bulk/img-18.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-185.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-187.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-19.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-191.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-194.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-196.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-198.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "52210db3a2cf267bddc04cc07f9960e709029e3dbe94149dee13a1e11c734026"
     },
     {
       "file": "bulk/img-20.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-200.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-202.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-204.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-207.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-209.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "47fc1e42cb5399d1e3132127f9e198843ee4aed73a78ff6905a8f65298c84345"
     },
     {
       "file": "bulk/img-21.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-212.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-215.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-217.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-219.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "1f675328761f7731edea666ce5f1c5188b960e05bf2d0dab509f89e66855d343"
     },
     {
       "file": "bulk/img-22.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-221.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-223.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-224.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-225.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-226.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-227.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-228.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "e6155b38753d43728cb4ef56ebf1f4900d6e6247e43f35a02c5362401be53b43"
     },
     {
       "file": "bulk/img-23.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-230.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-231.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-232.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-235.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-236.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-237.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-238.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-239.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "24227b31602f5386f9f526ac6db8457a4c4a2606d0df0c9e449febeca1064103"
     },
     {
       "file": "bulk/img-24.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-240.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-241.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-246.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "303f49b92280189ecf97f1c117b9ffd848006d017166eb745c5c61cad81984b1"
     },
     {
       "file": "bulk/img-25.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "849cfa716228c41a3d1b05a57fc27591a5f69696491bdf4b3d2a60de47afede8"
     },
     {
       "file": "bulk/img-26.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-260.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "76a2cf01000ebb6300fe3d331d2376430a20c26e8de7f15abc244ef6fe38652c"
     },
     {
       "file": "bulk/img-27.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-278.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "e09a6e2e2b052ba3ce0ff90ea3b8570979c97139f36d8a035f6741bbd55c5406"
     },
     {
       "file": "bulk/img-28.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-29.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "d52a62eca66a172ac3f91e586f08e396fe8d11b21cc8fbd7a623002219977c25"
     },
     {
       "file": "bulk/img-30.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "77da7004d774912f0fa07bf2819fbf3e94b24b50b79f84ad5e5f39606af35f68"
     },
     {
       "file": "bulk/img-31.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "7d74a57ae4b400a945263abe7925cbac99f4446d62b59e762ebe09718fa465d4"
     },
     {
       "file": "bulk/img-32.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-325.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "7add635c379ae0377bc2938f95bb82ec0ac05e8e87518c9af418ed73bcd995b1"
     },
     {
       "file": "bulk/img-33.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "3375d4bf77fa6f1d0049619beab62f519b32036ca583cd0ce43e1fa0ebcd45f3"
     },
     {
       "file": "bulk/img-34.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-345.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-347.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-35.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-36.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-37.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "92bb4d2d72522c1d6bb0a1b5c89fa1894f5a69d5c6be965b32614e6beb954cf4"
     },
     {
       "file": "bulk/img-38.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "3177c38adca39e7af9576c86cb8e066c815a65ff43af8610ca991c04e4613ac9"
     },
     {
       "file": "bulk/img-39.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "ed42f1cb2bfa20cdb648aeb67eca78e60d745adf28c31ef77709d6e5f15a9ecb"
     },
     {
       "file": "bulk/img-40.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-41.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "4e33e6a91c8764f7a5225a9bc931e33809e6b2e9ad6b276b349a2ef572ac10fe"
     },
     {
       "file": "bulk/img-42.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "2da59a5b867727b8e8df472e1f0264a900c14e911f0f531b0b15503d088d27ac"
     },
     {
       "file": "bulk/img-43.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "10b40adde14ccb4a59aa5f8d11210d431c4673cd1035f6c7ec294e2abc5a81d2"
     },
     {
       "file": "bulk/img-44.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "c995ed214d066844cef32244546e530721a25f56ac37e0783a4e2b3c57ac87dc"
     },
     {
       "file": "bulk/img-45.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "1758ebf9a12b90e07f6f59c72d4b93a8724d59dbdd6aedf10bc84efef544f928"
     },
     {
       "file": "bulk/img-46.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "82aab596803135040934be5be70d8fdc70b7dfff5c6539192aee08cf8c7b00ea"
     },
     {
       "file": "bulk/img-47.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "b0b7481e56cb3b49d579576312fffa606f6ee08ef0a128fab7cbd17cda6a2c89"
     },
     {
       "file": "bulk/img-48.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "a85ba713e08f9b9e031130e8d667881cae307e40761ae27237adecf37df63484"
     },
     {
       "file": "bulk/img-49.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "0c6336ec520fcb75ecd978fa143ae68dce4b59468f2c1e2cddfd3bfebbc10391"
     },
     {
       "file": "bulk/img-50.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "ce22ce1e99ecd0d08162eba7e8ad33763cca179eb9023f92a0330bbd3ee871a2"
     },
     {
       "file": "bulk/img-51.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "01d296101581c0670ad79a1eb05318c71c4e6f81f376076cfe839d911a2065d9"
     },
     {
       "file": "bulk/img-52.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "1b4ecbe91ece3645e1aa27cd433b8fc2fc1b2a150446c035e6e035ab31469996"
     },
     {
       "file": "bulk/img-53.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "bc29d8b2d5a86fc279b3909ce7242e8b94638e801c5842ce9e743cc4fe9b0d29"
     },
     {
       "file": "bulk/img-54.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "f48cb91f679e64f467e4aef78ed2377239fa601031fd84f902e00718cfbaa122"
     },
     {
       "file": "bulk/img-55.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "7eb7a146d45b6dc544760763738a2ea3d2653af1b8cccf696652edd81fb94195"
     },
     {
       "file": "bulk/img-56.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "8b3ddac43c3ec27a0f3dc9528470070c1578837a4a8e4648e8332b09fc1619ba"
     },
     {
       "file": "bulk/img-57.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "b50bb5b73b586f482eb3e9b3b2a79bf68d5e5819a79ff476dc5d80bf976ef940"
     },
     {
       "file": "bulk/img-58.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "4cccb3880de759dffecd7ae7754bf0cb3b016e81fb62fc883816529fb698719d"
     },
     {
       "file": "bulk/img-59.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "1e071b7db0c03b3e31255a5868736c216bc4a462b93ae79be0eaae550a263fc9"
     },
     {
       "file": "bulk/img-60.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "1c10a0743fe63b94b6e05e0eeea3c9cc469dc23efce5362d710f22a29e63f7fe"
     },
     {
       "file": "bulk/img-61.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-62.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "8b93ce000581fcfa9b7afb06b17a92bef4066eb4d4e916f15310d724b14c704d"
     },
     {
       "file": "bulk/img-63.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "9dc7a27198588df04d5f644f5c25bb8dbf9cfdb301ef501056ad9044661ebf02"
     },
     {
       "file": "bulk/img-64.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-65.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "50bd1d4856146d593a525dc8b57d99104392867c3d091d3dcc7245f9f42c9f2c"
     },
     {
       "file": "bulk/img-66.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-67.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "4166d294d03edbf19893d338ebdfe1d425bd1a158befb4bdd9ff4377f5c6a3df"
     },
     {
       "file": "bulk/img-68.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "b427fa8da1cad3a6cd9386f4ebe4ed9d930612264e0d901db02a4c446a312fd9"
     },
     {
       "file": "bulk/img-70.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "ea4971b07d6ab5d3c6d1c586d920d83949170916e26d1d6683d0a2ccf0735f0e"
     },
     {
       "file": "bulk/img-71.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "f94952bfb9cb2140f192454d6414e36520e96eee09b907a4d01d0d620f82eb54"
     },
     {
       "file": "bulk/img-72.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "3d846d46b65eff2cf2df33ee3dacfdd7393adcc27b8a159c0fcfe789825b198c"
     },
     {
       "file": "bulk/img-73.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "d8050a4c9c4436d82709afc4e9e583c41d4bf3620f1821325843c088bfcb93dc"
     },
     {
       "file": "bulk/img-74.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "b9494fbb0005c79caf4808dfc0c7be5579fa0ee9fe743c04e28a74f79670f8f1"
     },
     {
       "file": "bulk/img-75.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "e85a7a0ba7bbeebcda5165256412199aa9dd3c16ac880a5d5fb0a8ea801babe4"
     },
     {
       "file": "bulk/img-76.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "0d12050220c028b12e46b28383546ab9bb4fd9444c5d9c0388b3fde971479836"
     },
     {
       "file": "bulk/img-77.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "425724ae8d6712775549bd47918009a18c39dee202626585b399da792f1dc803"
     },
     {
       "file": "bulk/img-78.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-79.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "9f565fd8a2792cb17c5cfbf1d664b14101acb3be868aef7e3bbf9a0e48a3d59a"
     },
     {
       "file": "bulk/img-80.webp",
-      "category": "bulk"
-    },
-    {
-      "file": "bulk/img-81.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "4ad98062fcad8b4ea8b981adcd14e727ee97238a813edd515a5555942300da44"
     },
     {
       "file": "bulk/img-82.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "fd782dd5e6ff83aa345e14ecf432ef2d72960984f226c11283c20f7e03018d71"
     },
     {
       "file": "bulk/img-83.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "e45af427da904fcce6d2e6f66bac20727991ae18a5095dba360b48fe79173d60"
     },
     {
       "file": "bulk/img-84.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "2144a4d1e0fd5fda58c352f06b4d46ff689533255eee824128ecd90efa168ed1"
     },
     {
       "file": "bulk/img-85.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "464df7b0c3ed27178e5ab8c17e20aaea72160571569540ac1d2a7487e57f24c5"
     },
     {
       "file": "bulk/img-86.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "8137f81de3cf4b790bab9dc4806dd45974246b5b549e7b103810a7df753328ca"
     },
     {
       "file": "bulk/img-89.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "4a0bfc0b58818186b75d1e5781373354dc7878b042a909a06c3cde809e3819e1"
     },
     {
       "file": "bulk/img-97.webp",
-      "category": "bulk"
+      "category": "bulk",
+      "hash": "b14db3f1731eed1365b5c8de836a466112e5f07599393ac65331f8082565c18a"
+    },
+    {
+      "file": "bulk/img-98.webp",
+      "category": "bulk",
+      "hash": "e9475dd82adcffbd2a95c68ad0b8472c3aa4920a7c93c7eff873907114e7860c"
+    },
+    {
+      "file": "bulk/img-99.webp",
+      "category": "bulk",
+      "hash": "e5e3c430c801828da8adf5dbbbcd8c8ea1ba1c05f6d499ee3b25bf0be9b43438"
     },
     {
       "file": "cutouts/fin-01.webp",
-      "category": "cutouts"
+      "category": "cutouts",
+      "hash": "db88a9911a5f332c7381be9e4388b49933a214ea36f7ccfa4d9bd0e14b296e27"
     },
     {
       "file": "cutouts/fin-02.webp",
-      "category": "cutouts"
+      "category": "cutouts",
+      "hash": "f933ec2e6721d6855324a6bdab4951dfe7d3d613ec75f04f2151232fb2c9c455"
     },
     {
-      "file": "cutouts/img-01.webp",
-      "category": "cutouts"
+      "file": "cutouts/fin-10.webp",
+      "category": "cutouts",
+      "hash": "30d0f741611d2c4c21a67f6e1186847b15c5dede5957ebb7762d3d3d701f7bc1"
     },
     {
       "file": "cutouts/img-02.webp",
-      "category": "cutouts"
-    },
-    {
-      "file": "cutouts/img-04.webp",
-      "category": "cutouts"
+      "category": "cutouts",
+      "hash": "2b5409e81dd96dd3af4869b183160980c4f6c82ba315e132446bf8717d3f1d9a"
     },
     {
       "file": "cutouts/img-07.webp",
-      "category": "cutouts"
+      "category": "cutouts",
+      "hash": "f5fcc1d1fc936bbc7998680a895b83bd1f6ac54400239a6b58b5fea40956e03a"
     },
     {
       "file": "cutouts/img-09.webp",
-      "category": "cutouts"
+      "category": "cutouts",
+      "hash": "0454487128878bb80e90b92efa9a65960b0777e6dfa9e6d70661a3eef394c4b0"
     },
     {
-      "file": "hex/fin-01.webp",
-      "category": "hex"
+      "file": "cutouts/img-10.webp",
+      "category": "cutouts",
+      "hash": "f7cbd535651ec00621f349d8401f53e156ec32bf9e553185b59244dcbb1211ad"
     },
     {
-      "file": "img-ref/img-01.webp",
-      "category": "img-ref"
+      "file": "img-ref/fin-19.webp",
+      "category": "img-ref",
+      "hash": "378328ede71773e4867414a1535ad9046770e325756539beb98c12a5157ee680"
     },
     {
-      "file": "img-ref/img-02.webp",
-      "category": "img-ref"
+      "file": "img-ref/fin-37.webp",
+      "category": "img-ref",
+      "hash": "f043b0af8448906b2ea8ac0daceb6c7d51e9eaae0cf05843e697037e213bb879"
+    },
+    {
+      "file": "img-ref/fin-65.webp",
+      "category": "img-ref",
+      "hash": "de9dfd4c16add47260080f40851b7e90bbdd2fb454e70d7476a5865720ff0977"
+    },
+    {
+      "file": "img-ref/fin-67.webp",
+      "category": "img-ref",
+      "hash": "5aba5590df71b6ed710fc66643397a2a81c80a607cc2e160559d73acf9fdc207"
+    },
+    {
+      "file": "img-ref/fin-79.webp",
+      "category": "img-ref",
+      "hash": "0f578088b761565abcd09da41804f22dd5ae7b951af4bc9f67c8c36f56ad8e15"
+    },
+    {
+      "file": "img-ref/fin-82.webp",
+      "category": "img-ref",
+      "hash": "bf7acf5af341170d1655b7f371f57b61ed4968da9036efd19470e9854ebfb8cf"
+    },
+    {
+      "file": "img-ref/fin-83.webp",
+      "category": "img-ref",
+      "hash": "db788d4abfc1f5d0737ba3626088ece2c682729d69e4954c6f3f6ded3344a844"
+    },
+    {
+      "file": "img-ref/fin-84.webp",
+      "category": "img-ref",
+      "hash": "929570c1b79f1e6be22ae725dc411839dcc3b9279fed53caa812b742dda6d82d"
+    },
+    {
+      "file": "img-ref/fin-85.webp",
+      "category": "img-ref",
+      "hash": "61029a36a891d14d010cff78a228b0d1c71c192604d662b36149063fe564cce6"
+    },
+    {
+      "file": "img-ref/fin-86.webp",
+      "category": "img-ref",
+      "hash": "935a6468bf3d9b8fc014afdbc2baff0bee58fa21cd57ee69a4724e5481b805e1"
+    },
+    {
+      "file": "img-ref/fin-87.webp",
+      "category": "img-ref",
+      "hash": "bcae49b6791afc3c0c09f1bf1dfd9d364039c0b1299c52d0cf0195f1e10b9cc6"
+    },
+    {
+      "file": "img-ref/fin-88.webp",
+      "category": "img-ref",
+      "hash": "82593aa7de77010a456c3356c8c673e8e5e6308920f2606124012a65043035b8"
+    },
+    {
+      "file": "img-ref/fin-89.webp",
+      "category": "img-ref",
+      "hash": "efeffedf0c84919de64f99f2b6a3e0a65cb1576799bd7c7ba075b4c9e303e170"
+    },
+    {
+      "file": "img-ref/fin-90.webp",
+      "category": "img-ref",
+      "hash": "d238ffdd7bb73924d5784c14c4f3557e67486f03074631e52972fb8177f9e5cf"
+    },
+    {
+      "file": "img-ref/fin-91.webp",
+      "category": "img-ref",
+      "hash": "3953d3977fbdcc34af6bfa6f9064999a3c2b173b26bc6298ed22a1efe07cdcf6"
+    },
+    {
+      "file": "img-ref/fin-92.webp",
+      "category": "img-ref",
+      "hash": "6b67e7e0dc78c7d0f643d3b0b68692acee37dabcaf150bd1b858fc453b952daa"
+    },
+    {
+      "file": "img-ref/fin-93.webp",
+      "category": "img-ref",
+      "hash": "db948b22a499d4515ac177c261e22699f0c67aedc3d1d5af2f1998b8c1d5c48f"
+    },
+    {
+      "file": "img-ref/fin-94.webp",
+      "category": "img-ref",
+      "hash": "0312dfbdeee2407b099078d6dcc6e00de45fe721d66b105277a04f9e054922ae"
+    },
+    {
+      "file": "img-ref/fin-95.webp",
+      "category": "img-ref",
+      "hash": "ad752207b263075e7b22652c4a786dbebceb0c7ea9541e27e5c7ae7b890cfdc7"
+    },
+    {
+      "file": "img-ref/fin-96.webp",
+      "category": "img-ref",
+      "hash": "b798083fa0f53745d24f7e259332cd9d5361174ef5be725c8a814aaece4aad95"
+    },
+    {
+      "file": "img-ref/fin-97.webp",
+      "category": "img-ref",
+      "hash": "d0b162c060a49481a52c9d406f5ad9570cca4e29d59c162bce5114aa74995fb8"
     },
     {
       "file": "img-ref/img-03.webp",
-      "category": "img-ref"
+      "category": "img-ref",
+      "hash": "2ed714ea30b9a9b59a13b0263e76d5f47d7a6dbfd5f10f78ca17a4a724e3b7a0"
     },
     {
-      "file": "img-ref/img-04.webp",
-      "category": "img-ref"
+      "file": "img-ref/img-19.webp",
+      "category": "img-ref",
+      "hash": "adbfe14388d736d7da6635c05aac7c8cf6ef1eb96927e30eb602b1bb7972d89a"
     },
     {
-      "file": "img-ref/img-05.webp",
-      "category": "img-ref"
+      "file": "img-ref/img-37.webp",
+      "category": "img-ref",
+      "hash": "3a0d50adeac57e79c062a8bc3a50b6f1332c27d63c04910aef24cbb9f925fbc3"
     },
     {
-      "file": "rh/fin-01.webp",
-      "category": "rh"
+      "file": "img-ref/img-65.webp",
+      "category": "img-ref",
+      "hash": "0dd23d0c923185d9a874afbc1693901a5030489b6ce5716993868a32bfffdf8c"
     },
     {
-      "file": "rh/fin-02.webp",
-      "category": "rh"
+      "file": "img-ref/img-67.webp",
+      "category": "img-ref",
+      "hash": "5509d50701a39e6e6fb49c086533243a39b1bb62447a8a737b8231186fac280b"
     },
     {
-      "file": "rh/img-01.webp",
-      "category": "rh"
+      "file": "img-ref/img-79.webp",
+      "category": "img-ref",
+      "hash": "9487714929891d20b8229897cab6238802162a8f2f0f3db1ce8af130aed73857"
     },
     {
-      "file": "rh/img-02.webp",
-      "category": "rh"
+      "file": "img-ref/img-82.webp",
+      "category": "img-ref",
+      "hash": "19c4526f2adb7b130e172181043295a0681745bd4a62283b1eb44175bc021858"
     },
     {
-      "file": "rh/img-03.webp",
-      "category": "rh"
+      "file": "img-ref/img-83.webp",
+      "category": "img-ref",
+      "hash": "e7a4828b82e5fd35556d75af28c73e14c146debf6d0560606c39830390d5b41f"
+    },
+    {
+      "file": "img-ref/img-84.webp",
+      "category": "img-ref",
+      "hash": "6b79b52b9a4408595dbd89defd2f7f8f4a675b6fe0f8ac1984e9f547982866ca"
+    },
+    {
+      "file": "img-ref/img-85.webp",
+      "category": "img-ref",
+      "hash": "3758959bc119a3db9a242a938682799ad81df149ad175d3a26aa11f4063fd69d"
+    },
+    {
+      "file": "img-ref/img-86.webp",
+      "category": "img-ref",
+      "hash": "eeba228d1b4d97b9cac175ff98b69441750fa48777de239a70a1815e8bd98dfb"
+    },
+    {
+      "file": "img-ref/img-87.webp",
+      "category": "img-ref",
+      "hash": "14cb2a69e2a50b1d2bc9769ea96a0c444575f32c1bd5efe379a1158c9c2ae637"
+    },
+    {
+      "file": "img-ref/img-88.webp",
+      "category": "img-ref",
+      "hash": "fe6a6910a81691c87fdc729b11718f231d2345a4d568e3ea91583d525e1e348d"
+    },
+    {
+      "file": "img-ref/img-89.webp",
+      "category": "img-ref",
+      "hash": "a2b6eff11422ce3a954e5b5efead70b80d04e97f7c031a6057679aaac9f2e9b6"
+    },
+    {
+      "file": "img-ref/img-90.webp",
+      "category": "img-ref",
+      "hash": "f8b1e963aee00b0d4af1094b6a0fc1956ab3584522fe4fa4654f5266f27ccf58"
+    },
+    {
+      "file": "img-ref/img-91.webp",
+      "category": "img-ref",
+      "hash": "fd9c06d960360c57ac06704c95dea7124c3f351352ccbfb25565e65b2adc4e39"
+    },
+    {
+      "file": "img-ref/img-92.webp",
+      "category": "img-ref",
+      "hash": "d1d9b7fb98d869a156fd8db85e074ed55dd8593c12565bd56b0a5ad09d15b211"
+    },
+    {
+      "file": "img-ref/img-93.webp",
+      "category": "img-ref",
+      "hash": "063ee73f8c19dbc9c07b9b356021c581a512f152c681318f4026e11fb2d617c6"
+    },
+    {
+      "file": "img-ref/img-94.webp",
+      "category": "img-ref",
+      "hash": "bcf05247b76e869dfd8d1b892761989556ba47b753456c4a53f6af13926207e6"
+    },
+    {
+      "file": "img-ref/img-95.webp",
+      "category": "img-ref",
+      "hash": "813ce61509fbd6316034b2038d7a26c16ed65d8cceda5ecd9904279c9112bf55"
+    },
+    {
+      "file": "img-ref/img-96.webp",
+      "category": "img-ref",
+      "hash": "6e389c7e9aa58e7ecbec3a7ebadaea7725029394a8dd1949eb6ed2f6132c18b4"
+    },
+    {
+      "file": "img-ref/img-97.webp",
+      "category": "img-ref",
+      "hash": "e99e34ec1f83f2e4e9e9365e9528f04176c23e5e97069d721bc8a21507c535f7"
+    },
+    {
+      "file": "logos/hex-mark.webp",
+      "category": "logos",
+      "hash": "1eddf2b7a1b9dd435c9f2c39133cdaf77a6c74db71345ca1bb9a74295f5b2cd5"
+    },
+    {
+      "file": "logos/hex-wordmark.png",
+      "category": "logos",
+      "hash": "e7fcfd7fcf9ab489be07ba341149f83e1e69fc68bcf15ab379221c3643793a68"
+    },
+    {
+      "file": "logos/hex.png",
+      "category": "logos",
+      "hash": "136108eb1c00b56b92e9799d5b47e4d5a481a14fff57be768d018c4ecb460f4d"
+    },
+    {
+      "file": "logos/inc.png",
+      "category": "logos",
+      "hash": "7889e1833cd7aa7813e7257653c88bdb19ce2be5ab8f585bcdab5e8143c98e23"
+    },
+    {
+      "file": "logos/provex.png",
+      "category": "logos",
+      "hash": "e95deca4fbd8c8428d536f2052ebb50d5b6b51a3dadf9775af742b6176414d58"
+    },
+    {
+      "file": "logos/pulse-mark.webp",
+      "category": "logos",
+      "hash": "8a75eb64cd690ab0e3d688405af252e6e5c36d48a9f61a16af947e194004dec2"
+    },
+    {
+      "file": "logos/pulsechain-wordmark.png",
+      "category": "logos",
+      "hash": "40d27d0bbace7715b071b23b7e2c1ed49ca17afcaa9ab54a3199626e4b1b0d4b"
+    },
+    {
+      "file": "logos/pulsechain.png",
+      "category": "logos",
+      "hash": "cb6078651337a137253f3890fa9b8305f2581b6da0e75644cab8276543e43590"
+    },
+    {
+      "file": "logos/pulsex-wordmark.png",
+      "category": "logos",
+      "hash": "f198c3566b749e805ea0a059751a0dd93768c71024866f3edb5bd15cbe878e84"
+    },
+    {
+      "file": "logos/pulsex.png",
+      "category": "logos",
+      "hash": "af949a022499d8d549f87356120eab01e578a8fd6a284a8434d5903fdd4cf18c"
+    },
+    {
+      "file": "memes/img-01.webp",
+      "category": "memes",
+      "hash": "9c991de8e857b3a0e3ed03e6d9d29a12f86ee6bc49213a52e82ec0701c6f261a"
+    },
+    {
+      "file": "memes/img-02.webp",
+      "category": "memes",
+      "hash": "5d7b6827eaa49d5e9ad5708117087ff98e7dd8fd9b8ec34d6e7a88caccb02a80"
+    },
+    {
+      "file": "memes/img-03.webp",
+      "category": "memes",
+      "hash": "26eed233ff6bd14b55b31c888e454612c7a68ea0ebff8a943e2b36de83633ebb"
+    },
+    {
+      "file": "propaganda/img-01.webp",
+      "category": "propaganda",
+      "hash": "5d7b6827eaa49d5e9ad5708117087ff98e7dd8fd9b8ec34d6e7a88caccb02a80"
     }
   ],
   "assetDims": {
     "batch/fin-01.webp": [
       1024,
-      1024
-    ],
-    "batch/fin-02.webp": [
-      576,
-      1024
-    ],
-    "batch/fin-03.webp": [
-      576,
       1024
     ],
     "batch/fin-04.webp": [
@@ -5601,116 +6413,184 @@
       1024,
       1024
     ],
+    "bulk/img-100.webp": [
+      593,
+      337
+    ],
     "bulk/img-101.webp": [
-      768,
+      576,
       1024
     ],
     "bulk/img-103.webp": [
-      660,
+      1024,
+      1024
+    ],
+    "bulk/img-104.webp": [
+      768,
       1024
     ],
     "bulk/img-105.webp": [
-      660,
+      1024,
+      831
+    ],
+    "bulk/img-106.webp": [
+      296,
       1024
     ],
     "bulk/img-107.webp": [
-      660,
+      560,
+      1024
+    ],
+    "bulk/img-108.webp": [
+      768,
       1024
     ],
     "bulk/img-109.webp": [
-      660,
+      768,
       1024
     ],
     "bulk/img-11.webp": [
       1024,
       576
     ],
+    "bulk/img-111.webp": [
+      768,
+      1024
+    ],
     "bulk/img-112.webp": [
-      593,
-      337
+      819,
+      1024
     ],
     "bulk/img-114.webp": [
-      503,
+      768,
+      1024
+    ],
+    "bulk/img-115.webp": [
+      1024,
+      1024
+    ],
+    "bulk/img-116.webp": [
+      1024,
+      700
+    ],
+    "bulk/img-117.webp": [
+      767,
       1024
     ],
     "bulk/img-118.webp": [
-      576,
-      1024
+      1024,
+      660
+    ],
+    "bulk/img-119.webp": [
+      1024,
+      685
     ],
     "bulk/img-12.webp": [
       1024,
       1024
     ],
     "bulk/img-120.webp": [
-      576,
-      1024
+      1024,
+      540
     ],
     "bulk/img-122.webp": [
-      1024,
+      504,
       1024
     ],
     "bulk/img-124.webp": [
-      535,
+      1024,
+      887
+    ],
+    "bulk/img-125.webp": [
+      804,
+      1024
+    ],
+    "bulk/img-126.webp": [
+      768,
       1024
     ],
     "bulk/img-127.webp": [
-      532,
-      1024
+      512,
+      769
+    ],
+    "bulk/img-128.webp": [
+      848,
+      848
     ],
     "bulk/img-129.webp": [
-      535,
-      1024
+      1024,
+      737
     ],
     "bulk/img-13.webp": [
       1024,
       577
     ],
+    "bulk/img-130.webp": [
+      1024,
+      433
+    ],
     "bulk/img-132.webp": [
-      768,
+      1008,
       1024
     ],
     "bulk/img-134.webp": [
-      1024,
-      831
-    ],
-    "bulk/img-136.webp": [
-      296,
+      737,
       1024
     ],
+    "bulk/img-136.webp": [
+      1024,
+      932
+    ],
     "bulk/img-138.webp": [
-      560,
+      682,
       1024
     ],
     "bulk/img-14.webp": [
       965,
       1024
     ],
+    "bulk/img-140.webp": [
+      500,
+      356
+    ],
+    "bulk/img-141.webp": [
+      1024,
+      1024
+    ],
     "bulk/img-142.webp": [
-      768,
+      682,
       1024
     ],
     "bulk/img-144.webp": [
-      768,
-      1024
+      1024,
+      661
     ],
     "bulk/img-146.webp": [
-      768,
-      1024
+      1024,
+      976
     ],
     "bulk/img-148.webp": [
-      819,
+      768,
       1024
     ],
     "bulk/img-149.webp": [
-      768,
+      682,
       1024
     ],
     "bulk/img-15.webp": [
       819,
       1024
     ],
+    "bulk/img-152.webp": [
+      374,
+      210
+    ],
     "bulk/img-153.webp": [
-      619,
+      682,
+      1024
+    ],
+    "bulk/img-154.webp": [
+      1024,
       1024
     ],
     "bulk/img-155.webp": [
@@ -5719,10 +6599,10 @@
     ],
     "bulk/img-157.webp": [
       1024,
-      700
+      1024
     ],
     "bulk/img-159.webp": [
-      767,
+      700,
       1024
     ],
     "bulk/img-16.webp": [
@@ -5731,199 +6611,71 @@
     ],
     "bulk/img-161.webp": [
       1024,
-      660
+      988
+    ],
+    "bulk/img-164.webp": [
+      1024,
+      1024
     ],
     "bulk/img-165.webp": [
-      1024,
-      685
+      687,
+      1024
+    ],
+    "bulk/img-167.webp": [
+      454,
+      438
     ],
     "bulk/img-168.webp": [
-      1024,
-      540
+      682,
+      1024
     ],
     "bulk/img-17.webp": [
       808,
       1024
     ],
+    "bulk/img-170.webp": [
+      579,
+      1024
+    ],
     "bulk/img-171.webp": [
-      504,
+      896,
       1024
     ],
     "bulk/img-173.webp": [
-      1024,
-      887
-    ],
-    "bulk/img-175.webp": [
-      804,
-      1024
-    ],
-    "bulk/img-177.webp": [
       768,
       1024
     ],
-    "bulk/img-179.webp": [
-      512,
-      769
+    "bulk/img-175.webp": [
+      681,
+      1024
+    ],
+    "bulk/img-177.webp": [
+      460,
+      1024
     ],
     "bulk/img-18.webp": [
       1024,
       602
     ],
-    "bulk/img-185.webp": [
-      848,
-      848
-    ],
-    "bulk/img-187.webp": [
-      1024,
-      737
-    ],
-    "bulk/img-19.webp": [
-      682,
-      1024
-    ],
-    "bulk/img-191.webp": [
-      1024,
-      433
-    ],
-    "bulk/img-194.webp": [
-      682,
-      1024
-    ],
-    "bulk/img-196.webp": [
-      452,
-      1024
-    ],
-    "bulk/img-198.webp": [
-      576,
-      1024
-    ],
     "bulk/img-20.webp": [
       1024,
       682
     ],
-    "bulk/img-200.webp": [
-      820,
-      1024
-    ],
-    "bulk/img-202.webp": [
-      1008,
-      1024
-    ],
-    "bulk/img-204.webp": [
-      800,
-      445
-    ],
-    "bulk/img-207.webp": [
-      737,
-      1024
-    ],
-    "bulk/img-209.webp": [
-      1024,
-      932
-    ],
     "bulk/img-21.webp": [
       682,
-      1024
-    ],
-    "bulk/img-212.webp": [
-      137,
-      176
-    ],
-    "bulk/img-215.webp": [
-      682,
-      1024
-    ],
-    "bulk/img-217.webp": [
-      500,
-      356
-    ],
-    "bulk/img-219.webp": [
-      1024,
       1024
     ],
     "bulk/img-22.webp": [
       1024,
       768
     ],
-    "bulk/img-221.webp": [
-      682,
-      1024
-    ],
-    "bulk/img-223.webp": [
-      1024,
-      661
-    ],
-    "bulk/img-224.webp": [
-      1024,
-      976
-    ],
-    "bulk/img-225.webp": [
-      768,
-      1024
-    ],
-    "bulk/img-226.webp": [
-      682,
-      1024
-    ],
-    "bulk/img-227.webp": [
-      374,
-      210
-    ],
-    "bulk/img-228.webp": [
-      682,
-      1024
-    ],
     "bulk/img-23.webp": [
       1024,
       577
     ],
-    "bulk/img-230.webp": [
-      1024,
-      1024
-    ],
-    "bulk/img-231.webp": [
-      1024,
-      1024
-    ],
-    "bulk/img-232.webp": [
-      1024,
-      1024
-    ],
-    "bulk/img-235.webp": [
-      700,
-      1024
-    ],
-    "bulk/img-236.webp": [
-      1024,
-      988
-    ],
-    "bulk/img-237.webp": [
-      250,
-      250
-    ],
-    "bulk/img-238.webp": [
-      1024,
-      1024
-    ],
-    "bulk/img-239.webp": [
-      687,
-      1024
-    ],
     "bulk/img-24.webp": [
       1024,
       576
-    ],
-    "bulk/img-240.webp": [
-      454,
-      438
-    ],
-    "bulk/img-241.webp": [
-      682,
-      1024
-    ],
-    "bulk/img-246.webp": [
-      579,
-      1024
     ],
     "bulk/img-25.webp": [
       1024,
@@ -5933,25 +6685,13 @@
       1024,
       1024
     ],
-    "bulk/img-260.webp": [
-      896,
-      1024
-    ],
     "bulk/img-27.webp": [
       1024,
-      1024
-    ],
-    "bulk/img-278.webp": [
-      768,
       1024
     ],
     "bulk/img-28.webp": [
       819,
       1024
-    ],
-    "bulk/img-29.webp": [
-      1024,
-      900
     ],
     "bulk/img-30.webp": [
       768,
@@ -5965,36 +6705,12 @@
       1024,
       768
     ],
-    "bulk/img-325.webp": [
-      905,
-      1024
-    ],
     "bulk/img-33.webp": [
       819,
       1024
     ],
     "bulk/img-34.webp": [
       819,
-      1024
-    ],
-    "bulk/img-345.webp": [
-      681,
-      1024
-    ],
-    "bulk/img-347.webp": [
-      460,
-      1024
-    ],
-    "bulk/img-35.webp": [
-      1024,
-      1024
-    ],
-    "bulk/img-36.webp": [
-      1024,
-      1024
-    ],
-    "bulk/img-37.webp": [
-      817,
       1024
     ],
     "bulk/img-38.webp": [
@@ -6007,10 +6723,6 @@
     ],
     "bulk/img-40.webp": [
       768,
-      1024
-    ],
-    "bulk/img-41.webp": [
-      936,
       1024
     ],
     "bulk/img-42.webp": [
@@ -6093,10 +6805,6 @@
       1024,
       819
     ],
-    "bulk/img-62.webp": [
-      576,
-      1024
-    ],
     "bulk/img-63.webp": [
       1024,
       984
@@ -6105,17 +6813,9 @@
       806,
       1024
     ],
-    "bulk/img-65.webp": [
-      458,
-      1024
-    ],
     "bulk/img-66.webp": [
       360,
       640
-    ],
-    "bulk/img-67.webp": [
-      768,
-      1024
     ],
     "bulk/img-68.webp": [
       1024,
@@ -6157,17 +6857,9 @@
       1024,
       576
     ],
-    "bulk/img-79.webp": [
-      681,
-      1024
-    ],
     "bulk/img-80.webp": [
       816,
       1024
-    ],
-    "bulk/img-81.webp": [
-      1024,
-      768
     ],
     "bulk/img-82.webp": [
       1024,
@@ -6197,6 +6889,14 @@
       768,
       1024
     ],
+    "bulk/img-98.webp": [
+      768,
+      1024
+    ],
+    "bulk/img-99.webp": [
+      660,
+      1024
+    ],
     "cutouts/fin-01.webp": [
       1024,
       964
@@ -6205,17 +6905,13 @@
       1024,
       943
     ],
-    "cutouts/img-01.webp": [
-      1280,
-      722
+    "cutouts/fin-10.webp": [
+      682,
+      1024
     ],
     "cutouts/img-02.webp": [
       1280,
       960
-    ],
-    "cutouts/img-04.webp": [
-      1024,
-      1280
     ],
     "cutouts/img-07.webp": [
       853,
@@ -6225,49 +6921,237 @@
       1024,
       1024
     ],
-    "hex/fin-01.webp": [
-      978,
+    "cutouts/img-10.webp": [
+      682,
       1024
     ],
-    "img-ref/img-01.webp": [
+    "img-ref/fin-19.webp": [
+      682,
+      1024
+    ],
+    "img-ref/fin-37.webp": [
+      817,
+      1024
+    ],
+    "img-ref/fin-65.webp": [
+      458,
+      1024
+    ],
+    "img-ref/fin-67.webp": [
+      768,
+      1024
+    ],
+    "img-ref/fin-79.webp": [
+      681,
+      1024
+    ],
+    "img-ref/fin-82.webp": [
+      660,
+      1024
+    ],
+    "img-ref/fin-83.webp": [
+      660,
+      1024
+    ],
+    "img-ref/fin-84.webp": [
+      660,
+      1024
+    ],
+    "img-ref/fin-85.webp": [
+      503,
+      1024
+    ],
+    "img-ref/fin-86.webp": [
       576,
       1024
     ],
-    "img-ref/img-02.webp": [
+    "img-ref/fin-87.webp": [
+      535,
+      1024
+    ],
+    "img-ref/fin-88.webp": [
+      532,
+      1024
+    ],
+    "img-ref/fin-89.webp": [
+      535,
+      1024
+    ],
+    "img-ref/fin-90.webp": [
+      619,
+      1024
+    ],
+    "img-ref/fin-91.webp": [
+      452,
+      1024
+    ],
+    "img-ref/fin-92.webp": [
       576,
       1024
+    ],
+    "img-ref/fin-93.webp": [
+      820,
+      1024
+    ],
+    "img-ref/fin-94.webp": [
+      800,
+      445
+    ],
+    "img-ref/fin-95.webp": [
+      137,
+      176
+    ],
+    "img-ref/fin-96.webp": [
+      905,
+      1024
+    ],
+    "img-ref/fin-97.webp": [
+      256,
+      256
     ],
     "img-ref/img-03.webp": [
       576,
       1024
     ],
-    "img-ref/img-04.webp": [
-      1200,
-      628
+    "img-ref/img-19.webp": [
+      682,
+      1024
     ],
-    "img-ref/img-05.webp": [
-      1080,
-      1920
-    ],
-    "rh/fin-01.webp": [
+    "img-ref/img-37.webp": [
       817,
       1024
     ],
-    "rh/fin-02.webp": [
+    "img-ref/img-65.webp": [
+      458,
+      1024
+    ],
+    "img-ref/img-67.webp": [
+      768,
+      1024
+    ],
+    "img-ref/img-79.webp": [
+      681,
+      1024
+    ],
+    "img-ref/img-82.webp": [
+      660,
+      1024
+    ],
+    "img-ref/img-83.webp": [
+      660,
+      1024
+    ],
+    "img-ref/img-84.webp": [
+      660,
+      1024
+    ],
+    "img-ref/img-85.webp": [
+      503,
+      1024
+    ],
+    "img-ref/img-86.webp": [
+      576,
+      1024
+    ],
+    "img-ref/img-87.webp": [
+      535,
+      1024
+    ],
+    "img-ref/img-88.webp": [
+      532,
+      1024
+    ],
+    "img-ref/img-89.webp": [
+      535,
+      1024
+    ],
+    "img-ref/img-90.webp": [
+      619,
+      1024
+    ],
+    "img-ref/img-91.webp": [
+      452,
+      1024
+    ],
+    "img-ref/img-92.webp": [
+      576,
+      1024
+    ],
+    "img-ref/img-93.webp": [
+      820,
+      1024
+    ],
+    "img-ref/img-94.webp": [
+      800,
+      445
+    ],
+    "img-ref/img-95.webp": [
+      137,
+      176
+    ],
+    "img-ref/img-96.webp": [
+      905,
+      1024
+    ],
+    "img-ref/img-97.webp": [
+      256,
+      256
+    ],
+    "logos/hex-mark.webp": [
+      1024,
+      900
+    ],
+    "logos/hex-wordmark.png": [
+      2000,
+      438
+    ],
+    "logos/hex.png": [
+      1400,
+      1227
+    ],
+    "logos/inc.png": [
+      250,
+      250
+    ],
+    "logos/provex.png": [
+      320,
+      320
+    ],
+    "logos/pulse-mark.webp": [
+      250,
+      250
+    ],
+    "logos/pulsechain-wordmark.png": [
+      2000,
+      310
+    ],
+    "logos/pulsechain.png": [
+      1400,
+      1300
+    ],
+    "logos/pulsex-wordmark.png": [
+      2000,
+      705
+    ],
+    "logos/pulsex.png": [
+      1400,
+      1664
+    ],
+    "memes/img-01.webp": [
       1024,
       576
     ],
-    "rh/img-01.webp": [
+    "memes/img-02.webp": [
       1200,
       628
     ],
-    "rh/img-02.webp": [
-      1080,
-      1920
+    "memes/img-03.webp": [
+      936,
+      1024
     ],
-    "rh/img-03.webp": [
-      256,
-      256
+    "propaganda/img-01.webp": [
+      1200,
+      628
     ]
   }
 }

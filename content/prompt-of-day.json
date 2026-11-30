@@ -1,46 +1,46 @@
 {
   "prompts": [
     {
-      "prompt": "35mm anamorphic film still, deep cobalt night, silhouette at a rain window over a teal-lit city, crushed blacks, fine grain, teal-magenta grade, no text --ar 21:9 --stylize 180 --v 7 --style raw"
+      "prompt": "35mm anamorphic film still, deep cobalt night, silhouette at a rain window over a teal-lit city, crushed blacks, fine grain, teal-magenta grade, no text --ar 21:9 --stylize 180 --raw --v 8.2"
     },
     {
-      "prompt": "high-fashion editorial, black tailored suit, hard teal key light, void backdrop, 105mm f/8, luxury campaign, no logos --ar 4:5 --stylize 220 --v 7 --style raw"
+      "prompt": "high-fashion editorial, black tailored suit, hard teal key light, void backdrop, 105mm f/8, luxury campaign, no logos --ar 4:5 --stylize 220 --raw --v 8.2"
     },
     {
-      "prompt": "baroque oil on cracked canvas, chiaroscuro, hexagonal gold-leaf halo, thick impasto, museum lighting, no modern text --ar 3:4 --stylize 350 --v 7"
+      "prompt": "baroque oil on cracked canvas, chiaroscuro, hexagonal gold-leaf halo, thick impasto, museum lighting, no modern text --ar 3:4 --stylize 350 --v 8.2"
     },
     {
-      "prompt": "1990s anime cel, teal neon Pulse highway night ride, screentone sky, film dust, clean lineart --ar 16:9 --stylize 200 --v 7"
+      "prompt": "1990s anime cel, teal neon Pulse highway night ride, screentone sky, film dust, clean lineart --ar 16:9 --stylize 200 --v 8.2"
     },
     {
-      "prompt": "cyberpunk megacity, wet asphalt mirrors, teal/magenta neon, soft hexagonal PULSE billboards far away, anamorphic flares, restraint not cartoon --ar 16:9 --stylize 250 --v 7 --style raw"
+      "prompt": "cyberpunk megacity, wet asphalt mirrors, teal/magenta neon, soft hexagonal PULSE billboards far away, anamorphic flares, restraint not cartoon --ar 16:9 --stylize 250 --raw --v 8.2"
     },
     {
-      "prompt": "brutalist hexagonal concrete tower in fog, tiny figures at base, cold teal rim on wet concrete, Hasselblad look --ar 9:16 --stylize 150 --v 7 --style raw"
+      "prompt": "brutalist hexagonal concrete tower in fog, tiny figures at base, cold teal rim on wet concrete, Hasselblad look --ar 9:16 --stylize 150 --raw --v 8.2"
     },
     {
-      "prompt": "studio product shot, liquid teal chrome hex sculpture on matte black pedestal, softbox reflections, 100mm macro --ar 1:1 --stylize 120 --v 7 --style raw"
+      "prompt": "studio product shot, liquid teal chrome hex sculpture on matte black pedestal, softbox reflections, 100mm macro --ar 1:1 --stylize 120 --raw --v 8.2"
     },
     {
-      "prompt": "2003 point-and-shoot flash photo, harsh on-camera flash, teal neon behind subject, disposable color cast, imperfect framing --ar 4:5 --stylize 80 --v 7 --style raw"
+      "prompt": "2003 point-and-shoot flash photo, harsh on-camera flash, teal neon behind subject, disposable color cast, imperfect framing --ar 4:5 --stylize 80 --raw --v 8.2"
     },
     {
-      "prompt": "ukiyo-e woodblock, teal wave around a hexagonal sun seal, washi texture, limited Edo pigments --ar 3:2 --stylize 400 --v 7"
+      "prompt": "ukiyo-e woodblock, teal wave around a hexagonal sun seal, washi texture, limited Edo pigments --ar 3:2 --stylize 400 --v 8.2"
     },
     {
-      "prompt": "Swiss poster, giant HEX letters edge-to-edge, teal circuit lattice inside the type, black field outside, risograph grain --ar 3:4 --stylize 500 --v 7 --style raw"
+      "prompt": "Swiss poster, giant HEX letters edge-to-edge, teal circuit lattice inside the type, black field outside, risograph grain --ar 3:4 --stylize 500 --raw --v 8.2"
     },
     {
-      "prompt": "dark fantasy cathedral, hexagonal rose window glowing pulse-teal, incense beams, desaturated except teal, tiny pilgrim --ar 9:16 --stylize 280 --v 7"
+      "prompt": "dark fantasy cathedral, hexagonal rose window glowing pulse-teal, incense beams, desaturated except teal, tiny pilgrim --ar 9:16 --stylize 280 --v 8.2"
     },
     {
-      "prompt": "1980s synthwave cover, chrome hex sun over neon grid ocean, VHS lines, CRT bloom, no artist text --ar 1:1 --stylize 320 --v 7"
+      "prompt": "1980s synthwave cover, chrome hex sun over neon grid ocean, VHS lines, CRT bloom, no artist text --ar 1:1 --stylize 320 --v 8.2"
     },
     {
       "prompt": "Attach RH model refs. Cinematic portrait of the man in the references: short wavy dirty-blonde hair, groomed goatee with light gray, teal rim light, black backdrop, 85mm, film grain -- face locked to refs"
     },
     {
-      "prompt": "[SUBJECT], [SETTING], [LIGHTING], [LENS], [MEDIUM CUES], [GRADE], [MOOD], avoid text/logos --ar [RATIO] --stylize [80-350] --v 7 --style raw"
+      "prompt": "[SUBJECT], [SETTING], [LIGHTING], [LENS], [MEDIUM CUES], [GRADE], [MOOD], avoid text/logos --ar [RATIO] --stylize [80-350] --raw --v 8.2"
     }
   ]
 }

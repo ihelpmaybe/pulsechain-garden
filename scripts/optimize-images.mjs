@@ -40,7 +40,7 @@ const DISPLAY_QUALITY = 78;
 const MAX_IMAGES = 7;
 const IMAGE_EXT = new Set(['.png', '.jpg', '.jpeg', '.gif', '.tif', '.tiff', '.bmp', '.avif', '.webp']);
 const REF_DIRS = ['style-ref', 'img-ref', 'omni-ref'];
-const FINAL_RE = /^(?:(?:fin|img|ref|mult)-\d{2}|res-[a-z](?:-\d{2})?)\.webp$/;
+const FINAL_RE = /^(?:(?:fin|img|ref|mult)-\d{2,3}|res-[a-z](?:-\d{2,3})?)\.webp$/;
 
 const args = process.argv.slice(2);
 const keepOriginals = args.includes('--keep');
@@ -88,7 +88,7 @@ async function processDir(dir, label, isRefDir) {
 
   for (const file of files.sort()) {
     if (FINAL_RE.test(file)) {
-      const numbered = file.match(/^(fin|img|ref|mult)-(\d{2})\.webp$/);
+      const numbered = file.match(/^(fin|img|ref|mult)-(\d{2,3})\.webp$/);
       const prefix = numbered ? numbered[1] : 'res';
       const prefixOk = isRefDir ? prefix === 'ref' : prefix !== 'ref';
       if (prefixOk) {

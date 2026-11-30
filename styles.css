@@ -1547,18 +1547,58 @@ body.assets-page .controls {
 /* ------------------------------------------------------------ assets page */
 .assets-head {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
+  flex-direction: column;
+  align-items: stretch;
   gap: var(--sp-3);
   margin-bottom: var(--sp-3);
   background-color: var(--bg-3);
-  padding-right: var(--sp-2);
+  padding: var(--sp-3) var(--sp-2) var(--sp-3) var(--sp-3);
+}
+
+.assets-lede {
+  max-width: 52rem;
+}
+
+.assets-title {
+  margin: 0 0 0.35rem;
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.assets-blurb {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.45;
+  color: var(--muted, #9aa3ad);
+}
+
+.assets-blurb strong {
+  color: var(--brand, #00e5a8);
+  font-weight: 700;
+}
+
+.assets-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2);
 }
 
 .assets-head .count {
-  /* margin-bottom: 0;
-   */
-  display:none;
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--muted, #9aa3ad);
+  white-space: nowrap;
+}
+
+.asset-cap {
+  margin: 0.25rem 0 0;
+  font-size: 0.7rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--muted, #9aa3ad);
 }
 
 .masonry {
@@ -1583,6 +1623,25 @@ body.assets-page .controls {
   height: auto;
   border-radius: var(--radius);
   cursor: zoom-in;
+}
+
+.pair-stack {
+  position: relative;
+}
+
+.pair-stack .orig-peek {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 46px;
+  height: 46px;
+  margin: 0;
+  object-fit: cover;
+  border: 1px solid var(--border-strong);
+  border-radius: 4px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.55);
+  z-index: 2;
+  background: #000;
 }
 
 .masonry-item img:hover {
