@@ -1,0 +1,5 @@
+## Prompt
+
+```
+Candid tilt through the glass door of a flawless elevated transit station just before sunrise. Richard with a black travel bag and green Pepe in a neat brown raincoat stand on the platform. One vermilion train is a completely empty glass aquarium containing a single silver fish suspended at eye level. Mist behind the glazing, cozy tungsten practicals. Original fictional artwork using reference 1 only for a recognizable Richard Heart likeness; retain real facial structure, age and proportional anatomy without copying the reference outfit or its lighting. Show green Pepe as a distinct character with a dry expression, preserving his green frog silhouette. Use reference 2 only as an aesthetic cue for lens, tone, texture or comic timing, never its people, politics, slogans, insignia or specific composition. Same light direction, depth, focus, color response and finish for Richard and the entire scene; no pasted face, beautification or plastic wax skin. Keep surroundings clean and props intentional. Do not add readable text or watermarks.
+```

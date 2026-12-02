@@ -1,0 +1,5 @@
+## Prompt
+
+```
+An immaculate hotel screening room with sweeping cobalt seats. Richard and green Pepe sit together under a small lamp. Next to them a tiny gleaming turntable's playing record hovers slightly above its platter, with a faint ring of magenta light. Slight film halation and low warm shadows; leave ample empty theater around them. Original fictional artwork using reference 1 only for a recognizable Richard Heart likeness; retain real facial structure, age and proportional anatomy without copying the reference outfit or its lighting. Show green Pepe as a distinct character with a dry expression, preserving his green frog silhouette. Use reference 2 only as an aesthetic cue for lens, tone, texture or comic timing, never its people, politics, slogans, insignia or specific composition. Same light direction, depth, focus, color response and finish for Richard and the entire scene; no pasted face, beautification or plastic wax skin. Keep surroundings clean and props intentional. Do not add readable text or watermarks.
+```
