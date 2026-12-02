@@ -1,0 +1,5 @@
+## Prompt
+
+```
+High-end editorial portrait in a handsome library reading room. Richard sits in a cream pinstripe suit; green Pepe stands on a velvet footstool turning a huge illuminated page in a blank book of layered clear glass. Warm desk lamp, restrained brown shadows, light falls on both faces and paperlike edges. Original fictional artwork using reference 1 only for a recognizable Richard Heart likeness; retain real facial structure, age and proportional anatomy without copying the reference outfit or its lighting. Show green Pepe as a distinct character with a dry expression, preserving his green frog silhouette. Use reference 2 only as an aesthetic cue for lens, tone, texture or comic timing, never its people, politics, slogans, insignia or specific composition. Same light direction, depth, focus, color response and finish for Richard and the entire scene; no pasted face, beautification or plastic wax skin. Keep surroundings clean and props intentional. Do not add readable text or watermarks.
+```

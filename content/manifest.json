@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T00:53:45.621Z",
+  "generated": "2026-12-02T07:02:37.437Z",
   "posts": [
     {
       "id": "burberry-check-cap",
@@ -4646,6 +4646,2085 @@
       "images": [],
       "hero": "50% 10%",
       "content": "## Prompt\n\n```\nman1 (first image)\nman2 (second image)\nMaintain their facial likeness specifically.\nman1 and man2 posing next to each other next to the chicago bean, both are doing the pose in the third image, high angle, Instagram flex-photo vibe, keep exact facial likeness and expression of the first man, adjust angle to keep same angle that he is in within the first image.\n```\n\n## Notes\n\n```\nI'm asking gpt to do a lot here - create a scene with multiple people, maintain exact likeness and outfits (which for person 1 had to be inferred), and give them a specific pose and angle. The only way to do this I've found is to pre-configure at least one of the people in the scene, it works best when you pre-configure both of them but I was able to get a good result with just one.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-005",
+      "title": "Comic halftone — Pulse panel",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "hex"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-5.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-5.png": [
+          1086,
+          1448
+        ],
+        "img-ref/source-01.webp": [
+          1024,
+          576
+        ]
+      },
+      "hashes": {
+        "fin-5.png": "7705d52eaf7aef7ff1f532c990a8023040d497dbd8a2354e77ab7ad099a37413"
+      },
+      "content": "## Prompt\n\n```\nFictional AI-generated artwork, not a documentary depiction. Use the attached Garden image as the identity reference for Richard Heart. Follow the creative scene or treatment below, not any model-specific flags. Keep the subject identifiable and preserve the prompt style. vintage comic book panel, bold black ink outlines, CMYK halftone dots, teal speed lines, hero silhouette leaping across a hexagonal city skyline, Ben-Day dots, slight misregistration, 1970s newsprint texture, dynamic foreshortening, no speech balloons\nTarget aspect ratio: 3:4. Use his smile and swept-back hair in the comic likeness; keep the black shirt with a simplified amber-to-magenta geometric emblem. Show the character leaping across rooftops in one dramatic panel. No speech balloons, words, microphone or frame border. One image.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-018",
+      "title": "Frutiger Aero Pulse one",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-18.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-18.png": [
+          1086,
+          1448
+        ],
+        "img-ref/source-01.webp": [
+          576,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-18.png": "f4199fb9b043de29c1bb10ef6e2b11d1d744ef2f41787c500e58ebd3ee88351e"
+      },
+      "content": "## Prompt\n\n```\nFictional AI-generated artwork, not a documentary depiction. Use the attached Garden image as the identity reference for Richard Heart. Follow the creative scene or treatment below, not any model-specific flags. Keep the subject identifiable and preserve the prompt style. Frutiger Aero dream poster featuring green character with sunglasses flying through clouds, bubbles, green pastures, dolphins, dreamlike atmosphere, clean and elegant, 2002 frutigeraero aesthetics\nTarget aspect ratio: 3:4.\nSource-specific direction: Use his actual green patterned outfit and cap, preserve his stance and recognizable face, with a playful weightless pose.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-020",
+      "title": "Y2k isometric at computer",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-20.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-20.png": [
+          1086,
+          1448
+        ],
+        "img-ref/source-01.webp": [
+          532,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-20.png": "2c6cc09b5af99c8c405bb8a8bfbc787a0b4afa8496221504d9d9fc2f4251c9e6"
+      },
+      "content": "## Prompt\n\n```\nFictional AI-generated artwork, not a documentary depiction. Use the attached Garden image as the identity reference for Richard Heart. Follow the creative scene or treatment below, not any model-specific flags. Keep the subject identifiable and preserve the prompt style. Y2K isometric poster hunched-over figure coding at a translucent bubble iMac glowing HTML pop-ups, pixel fonts, spinning 3D icons, chrome scrollbars, and loading bars everywhere chaotic fusion of skeuomorphic UI, glitch overlays, scrolling terminal code exaggerated lens flares, techie stickers, metallic textures silver, neon blue, soft magenta, cyber lime brutalist grid meets millennial plastic high-gloss maximalist aesthetic, ultra-detailed layout, poster format\nTarget aspect ratio: 3:4.\nSource-specific direction: Make the orange-clad subject the identifiable coder, leaning toward the CRT, preserving his cap and facial features. Keep UI marks stylized and non-readable.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-027",
+      "title": "Wormhole",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-27.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-27.png": [
+          1086,
+          1448
+        ],
+        "img-ref/source-01.webp": [
+          681,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-27.png": "17215c379007eb5ecc74ed53857783c552489a7b092b3e98e581008dc52ff669"
+      },
+      "content": "## Prompt\n\n```\nFictional AI-generated artwork, not a documentary depiction. Use the attached Garden image as the identity reference for Richard Heart. Follow the creative scene or treatment below, not any model-specific flags. Keep the subject identifiable and preserve the prompt style. Man, horror parasitism, seal, repetition, clinical sharp, constructivist poster aesthetic, worm's eye looking up\nTarget aspect ratio: 3:4.\nSource-specific direction: Retain his humorous fists-near-eyes pose; translate the horror metaphor into abstract concentric wormholes and repeated shadows. No injury or body deformation.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-032",
+      "title": "Y2k isometric at computer",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-32.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-32.png": [
+          1086,
+          1448
+        ],
+        "img-ref/source-01.webp": [
+          503,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-32.png": "51ac9558c09a80650fcd7d74965f4621430e6fe070f4ef77a382e0472eb8ba96"
+      },
+      "content": "## Prompt\n\n```\nFictional AI-generated artwork, not a documentary depiction. Use the attached Garden image as the identity reference for Richard Heart. Follow the creative scene or treatment below, not any model-specific flags. Keep the subject identifiable and preserve the prompt style. Y2K isometric poster hunched-over figure coding at a translucent bubble iMac glowing HTML pop-ups, pixel fonts, spinning 3D icons, chrome scrollbars, and loading bars everywhere chaotic fusion of skeuomorphic UI, glitch overlays, scrolling terminal code exaggerated lens flares, techie stickers, metallic textures silver, neon blue, soft magenta, cyber lime brutalist grid meets millennial plastic high-gloss maximalist aesthetic, ultra-detailed layout, poster format\nTarget aspect ratio: 3:4.\nSource-specific direction: Retain the hand-to-neck gesture as he looks over a retro CRT, with brightly stylized UI rather than readable accounts or data.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-035",
+      "title": "Frutiger Aero Pulse one",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-35.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-35.png": [
+          1086,
+          1448
+        ],
+        "img-ref/source-01.webp": [
+          532,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-35.png": "e1207e79a8fe0bfbe21e62b68be5d07417a71a610c666b15ab307b4344491d57"
+      },
+      "content": "## Prompt\n\n```\nFictional AI-generated artwork, not a documentary depiction. Use the attached Garden image as the identity reference for Richard Heart. Follow the creative scene or treatment below, not any model-specific flags. Keep the subject identifiable and preserve the prompt style. Frutiger Aero dream poster featuring green character with sunglasses flying through clouds, bubbles, green pastures, dolphins, dreamlike atmosphere, clean and elegant, 2002 frutigeraero aesthetics\nTarget aspect ratio: 3:4.\nSource-specific direction: The orange-clad reference is the sole human in a surreal cloud-and-pasture scene; treat green as environment rather than replacing his recognizable orange outfit.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-038",
+      "title": "Ukiyo-e — teal wave Pulse",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-38.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-38.png": [
+          1536,
+          1024
+        ],
+        "img-ref/source-01.webp": [
+          800,
+          445
+        ]
+      },
+      "hashes": {
+        "fin-38.png": "60224180188bd18fcea2392bb2cdba1bc3bad6420063b6b80d59af240d66b2db"
+      },
+      "content": "## Prompt\n\n```\nFictional AI-generated artwork, not a documentary depiction. Use the attached Garden image as the identity reference for Richard Heart. Follow the creative scene or treatment below, not any model-specific flags. Keep the subject identifiable and preserve the prompt style. Japanese ukiyo-e woodblock print, great teal wave cresting around a hexagonal sun seal, Edo-period pigment limited palette, visible woodgrain, handmade washi texture, Hokusai-adjacent composition, traditional flat perspective, no modern logos, no English text\nTarget aspect ratio: 3:2.\nSource-specific direction: Use his watch-display pose and red knit; translate the original crashing water to a great stylized wave behind him.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-046",
+      "title": "Street flash — 2003 point-and-shoot",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-46.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-46.png": [
+          1122,
+          1402
+        ],
+        "img-ref/source-01.webp": [
+          1024,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-46.png": "733722911c82858a176e8af4b80c5cb639eb87d134c4420db36b449721ae93a9"
+      },
+      "content": "## Prompt\n\n```\nFictional AI-generated artwork, not a documentary depiction. Use the attached Garden image as the identity reference for Richard Heart. Follow the creative scene or treatment below, not any model-specific flags. Keep the subject identifiable and preserve the prompt style. 2003 point-and-shoot flash photograph, harsh direct on-camera flash, night sidewalk, teal storefront neon behind the subject, slight red-eye risk, disposable-camera color cast, imperfect framing, candid documentary energy, ISO noise, no filters look, no text\nTarget aspect ratio: 4:5.\nSource-specific direction: Treat the aircraft cabin as the location instead of a sidewalk, use the flash aesthetic and retain his phone pose and patterned outfit.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-065",
+      "title": "Frutiger Aero Pulse one",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-65.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-65.png": [
+          1086,
+          1448
+        ],
+        "img-ref/source-01.webp": [
+          905,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-65.png": "5a5db9de6f4cfa731fb5b813fee2c62a6d4697a5d3cbfde3ef355605d94aeaa9"
+      },
+      "content": "## Prompt\n\n```\nFictional AI-generated artwork, not a documentary depiction. Use the attached Garden image as the identity reference for Richard Heart. Follow the creative scene or treatment below, not any model-specific flags. Keep the subject identifiable and preserve the prompt style. Frutiger Aero dream poster featuring green character with sunglasses flying through clouds, bubbles, green pastures, dolphins, dreamlike atmosphere, clean and elegant, 2002 frutigeraero aesthetics\nTarget aspect ratio: 3:4.\nSource-specific direction: Keep the original vest and patterned green sleeves recognizable as the center of the approved surreal treatment; use a surprising but uncluttered composition.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-093",
+      "title": "Ukiyo-e — teal wave Pulse",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-93.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-93.png": [
+          1536,
+          1024
+        ],
+        "img-ref/source-01.webp": [
+          681,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-93.png": "cac3761ad12226ee6fb24b2c6b74304107c8e99499f904c985ffe5186c893085"
+      },
+      "content": "## Prompt\n\n```\nFictional AI-generated artwork, not a documentary depiction. Use the attached Garden image as the identity reference for Richard Heart. Follow the creative scene or treatment below, not any model-specific flags. Keep the subject identifiable and preserve the prompt style. Japanese ukiyo-e woodblock print, great teal wave cresting around a hexagonal sun seal, Edo-period pigment limited palette, visible woodgrain, handmade washi texture, Hokusai-adjacent composition, traditional flat perspective, no modern logos, no English text\nTarget aspect ratio: 3:2.\nSource-specific direction: Both ringed fists frame the eyes in a tight Edo woodblock portrait with lean crop, teal print, a vermilion background and no wave motifs, avoiding other wide landscapes.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-097",
+      "title": "Street flash — 2003 point-and-shoot",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-97.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-97.png": [
+          1122,
+          1402
+        ],
+        "img-ref/source-01.webp": [
+          535,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-97.png": "fc193af01783c87e6a5a3a5dbe5862896b011c17478310faa3c5159202e00cb4"
+      },
+      "content": "## Prompt\n\n```\nFictional AI-generated artwork, not a documentary depiction. Use the attached Garden image as the identity reference for Richard Heart. Follow the creative scene or treatment below, not any model-specific flags. Keep the subject identifiable and preserve the prompt style. 2003 point-and-shoot flash photograph, harsh direct on-camera flash, night sidewalk, teal storefront neon behind the subject, slight red-eye risk, disposable-camera color cast, imperfect framing, candid documentary energy, ISO noise, no filters look, no text\nTarget aspect ratio: 4:5.\nSource-specific direction: Give the orange high kick a sharp candid flash in a concrete parking ramp, gritty pale pavement, preserve pose and boots; no neo-city or retro waves.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-114",
+      "title": "Original study: Photo through the passenger window",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-114.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-114.png": [
+          1122,
+          1402
+        ],
+        "img-ref/source-01.webp": [
+          576,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-114.png": "8e9f1316a15440c492c95164e59eba34663fe8a9011b5b1fa52f2a464e8c8fa5"
+      },
+      "content": "## Prompt\n\n```\nUse the attached Richard Heart photo for his likeness and outfit. Make this a fictional image, not a record of a real event. No captions, watermarks, or logos unless specified.\n\nFrom a parked car across the street, a grainy early-phone photo catches Richard at a drive-through window holding a pristine gold briefcase instead of a takeout bag. Rain on the foreground glass, orange sodium light, imperfect autofocus, 4:5.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-119",
+      "title": "Original study: The poolside internet",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-119.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-119.png": [
+          1122,
+          1402
+        ],
+        "img-ref/source-01.webp": [
+          905,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-119.png": "4096474f5b0388887aa54f7fbbf1bb8586da2007f21c6a54e122aa51117eb620"
+      },
+      "content": "## Prompt\n\n```\nUse the attached Richard Heart photo for his likeness and outfit. Make this a fictional image, not a record of a real event. No captions, watermarks, or logos unless specified.\n\nRichard at a 2005 outdoor computer kiosk beside an absurdly pristine hotel pool. The monitor is a rounded clear-plastic shell, with a green hill and blue sky reflected in the screen. Early web stock-photo lighting, glass and chrome, cheerful but slightly uncanny, 4:5.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-149",
+      "title": "Museum night shift",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-149.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-149.png": [
+          1122,
+          1402
+        ],
+        "img-ref/source-01.webp": [
+          905,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-149.png": "2e09af0a0cd60f83057e07d7f4f3d6d11b9cf632b4a7111467deb83ddaf1f08e"
+      },
+      "content": "## Prompt\n\n```\nUse the attached approved Richard Heart reference photo for his recognizable likeness and, where it fits, outfit. Create fictional editorial artwork, not a record of a real event. No watermarks, text overlays, political or movement symbols, or brand logos. A 1970s editorial color photograph: Richard leans beside a glass museum case containing a single perfectly ordinary Game Boy–like handheld with unbranded controls. The dramatic velvet display lighting makes the mundane object feel priceless. No signage, 4:5.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-150",
+      "title": "Exact change",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-150.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-150.png": [
+          1122,
+          1402
+        ],
+        "img-ref/source-01.webp": [
+          681,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-150.png": "bfcf021fe8a16764df6c06bb189118a66d6a97aa1b666385dad25f9be5b70072"
+      },
+      "content": "## Prompt\n\n```\nUse the attached approved Richard Heart reference photo for his recognizable likeness and, where it fits, outfit. Create fictional editorial artwork, not a record of a real event. No watermarks, text overlays, political or movement symbols, or brand logos. Richard studies an old vending machine stocked with sharply cut translucent amber cubes. The rest is a completely ordinary motel alcove under one flickering fluorescent fixture. Camera flash, scuffed tile and subdued colors, 4:5.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-162",
+      "title": "The color proof",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-162.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-162.png": [
+          1122,
+          1402
+        ],
+        "img-ref/source-01.webp": [
+          360,
+          640
+        ]
+      },
+      "hashes": {
+        "fin-162.png": "335aae1f994e84bd29338fda873e42e3a9473747e3fe7f700f9d302693cf9a9e"
+      },
+      "content": "## Prompt\n\n```\nUse the attached approved Richard Heart reference photo for his recognizable likeness and, where it fits, outfit. Create fictional editorial artwork, not a record of a real event. No watermarks, text overlays, political or movement symbols, or brand logos. A detail-forward high-fashion contact print: Richard in three-quarter profile wearing the reference outfit, with a single polished gold reflection illuminating one eye. Bare black studio, little grain, subtle edge light, large negative space, 4:5.\n\nReference 1 supplies wardrobe color and fabric cues only; reference 2 is the approved identity and frontal head-shape cue. Render a new natural three-quarter portrait from scratch, not a lifted or face-swapped head. Do not use the background or pose of either reference. Head, neck, skin, shoulders and clothing share the same directional studio light, optics and grain. Preserve natural Richard likeness, proportion and a continuous neck-to-collar transition. The subtle gold reflection is along the cheekbone, not glowing eyes.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-176",
+      "title": "Vermilion hotline",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-176.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-176.png": [
+          1122,
+          1402
+        ],
+        "img-ref/source-01.webp": [
+          905,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-176.png": "8df6461ccf76b8f141ea746c26badfb008e3880d28a9d4e6d7e8adb168e466e6"
+      },
+      "content": "## Prompt\n\n```\nDesign a fictional 1980s two-ink screen-printed poster, cream paper, one vermilion ink and charcoal. Richard in a natural seated pose answers a corded telephone beneath an enormous cream half-circle. Make face, neck, hands and suit from the same coarse halftone and blocky solid shadows, small print misregistration throughout. Bold graphic hierarchy with empty space reserved for optional later typography, no generated words, 4:5.\n\nUse the attached Richard Heart photo for recognizable likeness, apparent age, and natural build only. Repose and render his head, neck, hands, clothing and body together in the new scene. Do not carry over the source pose, background or lighting. One consistent rendering style, perspective, sharpness and grain throughout. Fictional artwork, not a real event; no watermarks, logos or text overlays.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-192",
+      "title": "Pink current",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-192.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-192.png": [
+          1122,
+          1402
+        ],
+        "img-ref/source-01.webp": [
+          768,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-192.png": "855a189d8248848e8a8da69c6185cf5cfbe28e93f655e0a5a8d39e1fec729479"
+      },
+      "content": "## Prompt\n\n```\n4:5 1980s airbrushed black-magenta-and-cold-silver music flyer without text. The right-hand light-haired man from the photo, Richard, is the only person, stepping across a void on oversized glossy coiled telephone cable. Convert him fully to the same silkscreen-airbrush process as the cable and paper; magenta side key glides along his face, sleeves and its coil consistently. Tiny stars, black half tone over the magenta, a legible silhouette at thumbnail scale.\n\nUse the attached reference for Richard Heart’s recognizable likeness, age and build only. Repose and depict his face, neck, hands and body together in the new scene using its palette, perspective, light direction and grain or ink texture; do not reuse the original pose, light or background. No paste-on face, watermarks, brand logos or extra lettering. This is fictional editorial art.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-194",
+      "title": "No Ceiling",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-194.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-194.png": [
+          1122,
+          1402
+        ],
+        "img-ref/source-01.webp": [
+          503,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-194.png": "a5b9c713beccc51817aeb1bf89321faa1bb936b387ceffd4c494291b6c3154dc"
+      },
+      "content": "## Prompt\n\n```\n4:5 commanding low-angle architectural fashion portrait. Richard stands on an immaculate white marble spiral staircase in a dark structured coat, the stairs sweeping up into an open royal-blue sky with no ceiling. Small silver ring set with a blue stone. Sun lights his face and the steps in one direction, hard defined shadows, no text.\n\nUse the Richard Heart reference for likeness, apparent age and natural proportions only. Repose and relight face, neck, hands, clothing and body together; never carry over reference pose, shadow or background. Match subject and setting in palette, sharpness and treatment. Spotless upscale surfaces, no dirt, grime, peeling paint, junk, scuffs, clutter, rundown settings, distressed marks or watermarks. Original fictional artwork.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-196",
+      "title": "Zero Gravity Club",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-196.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-196.png": [
+          1122,
+          1402
+        ],
+        "img-ref/source-01.webp": [
+          1024,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-196.png": "8eaa84773cbfced928a6918d7f260c80b03093f73625e771affa1b6776695242"
+      },
+      "content": "## Prompt\n\n```\n4:5 contemporary music-cover image. Richard in a burgundy bomber and black trousers is seated in a glossy white lounge while three polished chrome chairs float in formation behind him. Uncluttered, camera-level framing, broad softbox reflection unifies skin, fabric and chrome. Saturated oxblood and white, no typography.\n\nUse the Richard Heart reference for likeness, apparent age and natural proportions only. Repose and relight face, neck, hands, clothing and body together; never carry over reference pose, shadow or background. Match subject and setting in palette, sharpness and treatment. Spotless upscale surfaces, no dirt, grime, peeling paint, junk, scuffs, clutter, rundown settings, distressed marks or watermarks. Original fictional artwork.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-198",
+      "title": "Blue Hour Exchange",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-198.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-198.png": [
+          1122,
+          1402
+        ],
+        "img-ref/source-01.webp": [
+          905,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-198.png": "7e765fed2e14e40911d6587854efebe2fe4b94e29a6a55bb54aa451b578e6877"
+      },
+      "content": "## Prompt\n\n```\n4:5 wide fashion editorial with fine film grain only. Richard in a floor-length charcoal coat stands outside an immaculate glass pavilion; a cobalt light strip sends a blue edge along his cheek, lapel and fingers while the horizon adds a violet fill. Spotless polished limestone, assertive architectural framing, no text.\n\nUse the Richard Heart reference for likeness, apparent age and natural proportions only. Repose and relight face, neck, hands, clothing and body together; never carry over reference pose, shadow or background. Match subject and setting in palette, sharpness and treatment. Spotless upscale surfaces, no dirt, grime, peeling paint, junk, scuffs, clutter, rundown settings, distressed marks or watermarks. Original fictional artwork.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-199",
+      "title": "One of One",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-199.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-199.png": [
+          1122,
+          1402
+        ],
+        "img-ref/source-01.webp": [
+          576,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-199.png": "0c91818abd45f5047f355d0b772b3128e1e5f35f8e65fce63566fc3881263b57"
+      },
+      "content": "## Prompt\n\n```\n4:5 print-ready luxury poster. Pale ivory background, massive precision-set black text ONE OF ONE in three stacked lines, confident waist-up Richard angled right in an opulent black-and-white patterned jacket. Clean monochrome screen tones shared across his features and fabric; one restrained emerald rule, no other text.\n\nUse the Richard Heart reference for likeness, apparent age and natural proportions only. Repose and relight face, neck, hands, clothing and body together; never carry over reference pose, shadow or background. Match subject and setting in palette, sharpness and treatment. Spotless upscale surfaces, no dirt, grime, peeling paint, junk, scuffs, clutter, rundown settings, distressed marks or watermarks. Original fictional artwork.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-205",
+      "title": "Black Aperture | Asset remix",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "hex"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-205.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp",
+          "source-02.webp"
+        ]
+      },
+      "dims": {
+        "fin-205.png": [
+          1122,
+          1402
+        ],
+        "img-ref/source-01.webp": [
+          905,
+          1024
+        ],
+        "img-ref/source-02.webp": [
+          1024,
+          900
+        ]
+      },
+      "hashes": {
+        "fin-205.png": "cebe1a14598df500456819cb5037dd00a867493888230f0fc299db65e7603d56"
+      },
+      "content": "## Prompt\n\n```\n4:5 fashion graphic poster. Richard, in a fitted black overcoat, stands before a flawless square aperture cut into a red lacquer wall. Oversize condensed black title BLACK APERTURE aligned precisely to the grid, two inks and only the title. One rectangular red reflection shapes his entire figure. Pristine screenprint edges and negative space.\n\nVisual override: the setting is immaculate and premium, with clean glass, polished stone, clean painted metals and sharp wardrobe. No grime, trash, rundown setting, scratches, stains, fake damage, distressed ink, smeary overlays or watermarks, even if the original called for wear. Keep drama through light, scale and color. This is fictional editorial artwork. Treat this as a new take, not a replica of a previous rendering. Repose and relight the subject in the scene and integrate matching shadows and skin/fabric detail. Where a small design detail fits, use the coin artwork as an exact visual design reference only. Keep it secondary; do not put an official endorsement or investment claim into the image.\n\nReference roles: attachment 1: primary figure and wardrobe reference; attachment 2: coin-design reference only: HEX mark.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-206",
+      "title": "No Ceiling | Asset remix",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-206.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-206.png": [
+          1122,
+          1402
+        ],
+        "img-ref/source-01.webp": [
+          503,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-206.png": "7c56fad34d5574ff5859827dc02a394c0d04e724bbad0d9e278766e512070aa2"
+      },
+      "content": "## Prompt\n\n```\n4:5 commanding low-angle architectural fashion portrait. Richard stands on an immaculate white marble spiral staircase in a dark structured coat, the stairs sweeping up into an open royal-blue sky with no ceiling. Small silver ring set with a blue stone. Sun lights his face and the steps in one direction, hard defined shadows, no text.\n\nVisual override: the setting is immaculate and premium, with clean glass, polished stone, clean painted metals and sharp wardrobe. No grime, trash, rundown setting, scratches, stains, fake damage, distressed ink, smeary overlays or watermarks, even if the original called for wear. Keep drama through light, scale and color. This is fictional editorial artwork. Treat this as a new take, not a replica of a previous rendering. Repose and relight the subject in the scene and integrate matching shadows and skin/fabric detail.\n\nReference roles: attachment 1: primary figure and wardrobe reference.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-207",
+      "title": "Ice Palace | Asset remix",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-207.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp",
+          "source-02.webp"
+        ]
+      },
+      "dims": {
+        "fin-207.png": [
+          1122,
+          1402
+        ],
+        "img-ref/source-01.webp": [
+          256,
+          256
+        ],
+        "img-ref/source-02.webp": [
+          374,
+          210
+        ]
+      },
+      "hashes": {
+        "fin-207.png": "9842d0e6e2d6f9e514d272d77d8bca97c54531ef773bcbe918d4873c55969467"
+      },
+      "content": "## Prompt\n\n```\n4:5 editorial fashion close-up framed by a clear sculpted ice arch in a spotless alpine gallery. Richard wears an ivory high-collar coat with graphite lining, his head lifted with calm confidence. Warm side light on skin and fabric balances an ice-blue rim. Crisp geometry, expressive natural skin, no text.\n\nVisual override: the setting is immaculate and premium, with clean glass, polished stone, clean painted metals and sharp wardrobe. No grime, trash, rundown setting, scratches, stains, fake damage, distressed ink, smeary overlays or watermarks, even if the original called for wear. Keep drama through light, scale and color. This is fictional editorial artwork. Treat this as a new take, not a replica of a previous rendering. Repose and relight the subject in the scene and integrate matching shadows and skin/fabric detail.\n\nReference roles: attachment 1: primary figure and wardrobe reference; attachment 2: optional costume silhouette, not face or coloring.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-224",
+      "title": "Surplus | Asset remix",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "pepe",
+        "provex"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-224.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp",
+          "source-02.webp",
+          "source-03.png"
+        ]
+      },
+      "dims": {
+        "fin-224.png": [
+          1122,
+          1402
+        ],
+        "img-ref/source-01.webp": [
+          1024,
+          768
+        ],
+        "img-ref/source-02.webp": [
+          470,
+          496
+        ],
+        "img-ref/source-03.png": [
+          320,
+          320
+        ]
+      },
+      "hashes": {
+        "fin-224.png": "5237f30f349184a4506db21d59d8193e63b3189deeb57485d8ebf9c1993cf1ca"
+      },
+      "content": "## Prompt\n\n```\n4:5 weird straight-faced disposable-camera snapshot. In an empty beige self-serve storage unit, Richard in a subtly patterned black-and-white jacket holds one small steel key up beside a 9-foot cloudy acrylic padlock resting on a shipping pallet. His body and face share the overhead fluorescent light and weak small flash; floor contact shadows. Cheap early compact camera, precisely ordinary beige and gray colors.\n\nVisual override: the setting is immaculate and premium, with clean glass, polished stone, clean painted metals and sharp wardrobe. No grime, trash, rundown setting, scratches, stains, fake damage, distressed ink, smeary overlays or watermarks, even if the original called for wear. Keep drama through light, scale and color. This is fictional editorial artwork. Treat this as a new take, not a replica of a previous rendering. Repose and relight the subject in the scene and integrate matching shadows and skin/fabric detail. Use the stylized green frog as the lead subject in place of Richard, retaining the scene design. No human face or real people in this variant. Where a small design detail fits, use the coin artwork as an exact visual design reference only. Keep it secondary; do not put an official endorsement or investment claim into the image.\n\nReference roles: attachment 1: frog mascot subject; attachment 2: stylized frog expression only, as a small enamel motif; attachment 3: coin-design reference only: ProveX mark.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-226",
+      "title": "Pink current | Asset remix",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-226.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-226.png": [
+          1122,
+          1402
+        ],
+        "img-ref/source-01.webp": [
+          800,
+          445
+        ]
+      },
+      "hashes": {
+        "fin-226.png": "8bd81ac9044fae21c0d3cc993c8f74a2c17a8d12df69e3c245be4a89c32ab648"
+      },
+      "content": "## Prompt\n\n```\n4:5 1980s airbrushed black-magenta-and-cold-silver music flyer without text. The right-hand light-haired man from the photo, Richard, is the only person, stepping across a void on oversized glossy coiled telephone cable. Convert him fully to the same silkscreen-airbrush process as the cable and paper; magenta side key glides along his face, sleeves and its coil consistently. Tiny stars, black half tone over the magenta, a legible silhouette at thumbnail scale.\n\nVisual override: the setting is immaculate and premium, with clean glass, polished stone, clean painted metals and sharp wardrobe. No grime, trash, rundown setting, scratches, stains, fake damage, distressed ink, smeary overlays or watermarks, even if the original called for wear. Keep drama through light, scale and color. This is fictional editorial artwork. Treat this as a new take, not a replica of a previous rendering. Repose and relight the subject in the scene and integrate matching shadows and skin/fabric detail.\n\nReference roles: attachment 1: primary figure and wardrobe reference.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-230",
+      "title": "Vermilion hotline | Asset remix",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "pepe"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-230.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp",
+          "source-02.webp",
+          "source-03.png"
+        ]
+      },
+      "dims": {
+        "fin-230.png": [
+          1122,
+          1402
+        ],
+        "img-ref/source-01.webp": [
+          817,
+          1024
+        ],
+        "img-ref/source-02.webp": [
+          936,
+          1024
+        ],
+        "img-ref/source-03.png": [
+          2000,
+          310
+        ]
+      },
+      "hashes": {
+        "fin-230.png": "883788fe8319b39b20f82209baaee8b64347d2ad667670c0015db65dee73096a"
+      },
+      "content": "## Prompt\n\n```\nDesign a fictional 1980s two-ink screen-printed poster, cream paper, one vermilion ink and charcoal. Richard in a natural seated pose answers a corded telephone beneath an enormous cream half-circle. Make face, neck, hands and suit from the same coarse halftone and blocky solid shadows, small print misregistration throughout. Bold graphic hierarchy with empty space reserved for optional later typography, no generated words, 4:5.\n\nVisual override: the setting is immaculate and premium, with clean glass, polished stone, clean painted metals and sharp wardrobe. No grime, trash, rundown setting, scratches, stains, fake damage, distressed ink, smeary overlays or watermarks, even if the original called for wear. Keep drama through light, scale and color. This is fictional editorial artwork. Treat this as a new take, not a replica of a previous rendering. Repose and relight the subject in the scene and integrate matching shadows and skin/fabric detail. Use the stylized green frog as the lead subject in place of Richard, retaining the scene design. No human face or real people in this variant. Where a small design detail fits, use the coin artwork as an exact visual design reference only. Keep it secondary; do not put an official endorsement or investment claim into the image.\n\nReference roles: attachment 1: frog mascot subject; attachment 2: frog proportions only; ignore the human, pose, and background entirely; attachment 3: coin-design reference only: PulseChain wordmark.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-239",
+      "title": "Camera three | Asset remix",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-239.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-239.png": [
+          1122,
+          1402
+        ],
+        "img-ref/source-01.webp": [
+          137,
+          176
+        ]
+      },
+      "hashes": {
+        "fin-239.png": "7ee89bbe40b39453bcdaef06b587640d70074eb3d5d32a50a18bc2ce2f4f96ec"
+      },
+      "content": "## Prompt\n\n```\nUse the attached approved Richard Heart reference photo for his recognizable likeness and, where it fits, outfit. Create fictional editorial artwork, not a record of a real event. No watermarks, text overlays, political or movement symbols, or brand logos. Make a 1990s local-TV studio with Richard visible on one powered CRT and seated farther away in the real studio beyond it. Black studio, clipped cyan highlights and soft interlace on the CRT only, believable backstage photo, 4:5.\n\nVisual override: the setting is immaculate and premium, with clean glass, polished stone, clean painted metals and sharp wardrobe. No grime, trash, rundown setting, scratches, stains, fake damage, distressed ink, smeary overlays or watermarks, even if the original called for wear. Keep drama through light, scale and color. This is fictional editorial artwork. Treat this as a new take, not a replica of a previous rendering. Repose and relight the subject in the scene and integrate matching shadows and skin/fabric detail.\n\nReference roles: attachment 1: primary figure and wardrobe reference.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-246",
+      "title": "The Courtesy Car",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "pepe"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-246.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-246.png": [
+          1122,
+          1402
+        ],
+        "img-ref/source-01.webp": [
+          905,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-246.png": "50d8c0ccbe7dab825fdc18d53c96ace187960f35d68e51c7bcb355b8ffe9fe35"
+      },
+      "content": "## Prompt\n\n```\n4:5 cinematic wide dashboard-height view. Richard rides shotgun wearing a black suede jacket, and green Pepe drives an immaculate black targa-top through a surreal neon downtown. Magenta and azure reflections trace the same edges of frog, skin and car. Motion confined to signs outside; neither rider acknowledges the absurdity. No text. Use the first attachment only for recognizable Richard Heart likeness, body proportions and apparent age. Use the second as visual language and green Pepe character inspiration; never reproduce its real people, slogans, emblems, background or exact composition. New fictional artwork. Render both subjects and setting with coherent focus and a shared key light; do not paste on a face. No dirt, grime, damaged surfaces, or watermarks.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-248",
+      "title": "Sixteenth Floor",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "pepe"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-248.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-248.png": [
+          1254,
+          1254
+        ],
+        "img-ref/source-01.webp": [
+          576,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-248.png": "d0ab86a25ba1412f56b8edf083c77e68caad697f46cd27c9be9dcedb8d958b3f"
+      },
+      "content": "## Prompt\n\n```\nSquare circular-fisheye shot in an immaculate lime-lit elevator lobby. Richard looks straight into the overhead lens; green Pepe stands off center in a neatly pressed black overcoat and holds a hotel key card out at arm's length. Shallow green glow and crisp curved ceiling lines. Both grounded at realistic scales, no captions. Use the first attachment only for recognizable Richard Heart likeness, body proportions and apparent age. Use the second as visual language and green Pepe character inspiration; never reproduce its real people, slogans, emblems, background or exact composition. New fictional artwork. Render both subjects and setting with coherent focus and a shared key light; do not paste on a face. No dirt, grime, damaged surfaces, or watermarks.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-249",
+      "title": "Reserved Seating",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "pepe"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-249.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-249.png": [
+          1122,
+          1402
+        ],
+        "img-ref/source-01.webp": [
+          576,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-249.png": "6dea654d034ec1d8f864357da3e4f70b5ea96e3038c911d4c237ea6cd2df8cd5"
+      },
+      "content": "## Prompt\n\n```\n4:5 awkwardly formal department-store studio portrait. Richard and compact green Pepe pose on identical blue velvet chairs, wearing matching black knit outfits and striving not to laugh. Cobalt cloud backdrop, soft portrait flash across both faces, gently muted 1990s film color, neat set, no words. Use the first attachment only for recognizable Richard Heart likeness, body proportions and apparent age. Use the second as visual language and green Pepe character inspiration; never reproduce its real people, slogans, emblems, background or exact composition. New fictional artwork. Render both subjects and setting with coherent focus and a shared key light; do not paste on a face. No dirt, grime, damaged surfaces, or watermarks.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-250",
+      "title": "Last Boat Back",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "pepe"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-250.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-250.png": [
+          1122,
+          1402
+        ],
+        "img-ref/source-01.webp": [
+          682,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-250.png": "84cc637676227a7df267ec3c57fbf906b5972879a517af600bdee21e49e61d7b"
+      },
+      "content": "## Prompt\n\n```\n4:5 clean editorial photo on a spotless white sailboat in brilliant sunlight. Richard lazily grips a rope on the starboard side while green Pepe in a red sailing jacket confidently navigates a folded blank chart. Canted camera, broad primary colors, pure blue sky, white sail and cherry-red accent. No text. Use the first attachment only for recognizable Richard Heart likeness, body proportions and apparent age. Use the second as visual language and green Pepe character inspiration; never reproduce its real people, slogans, emblems, background or exact composition. New fictional artwork. Render both subjects and setting with coherent focus and a shared key light; do not paste on a face. No dirt, grime, damaged surfaces, or watermarks.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-251",
+      "title": "One More Step",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "pepe"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-251.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-251.png": [
+          1122,
+          1402
+        ],
+        "img-ref/source-01.webp": [
+          458,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-251.png": "9f05ecd01300950fc6a83cdb3a6e2bc297aa7d1691097a7649128ae3c8fbf148"
+      },
+      "content": "## Prompt\n\n```\n4:5 cinematic fantasy. Richard in a crisp dark coat climbs a spotless black glass staircase into deep cobalt space. Above, enormous green Pepe appears as a serene constellation outlined by individual points of light. One pale band of starlight grounds face, coat and each reflective step. Intense perspective, no words. Use the first attachment only for recognizable Richard Heart likeness, body proportions and apparent age. Use the second as visual language and green Pepe character inspiration; never reproduce its real people, slogans, emblems, background or exact composition. New fictional artwork. Render both subjects and setting with coherent focus and a shared key light; do not paste on a face. No dirt, grime, damaged surfaces, or watermarks.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-252",
+      "title": "After-Hours Acquisition",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "pepe"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-252.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-252.png": [
+          1122,
+          1402
+        ],
+        "img-ref/source-01.webp": [
+          1024,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-252.png": "934b5dd8b5cf630f5aad34357b80d29622b9fd133b7c56ec31a575fee329e254"
+      },
+      "content": "## Prompt\n\n```\n4:5 high-end fine-art museum after closing. A gold-framed portrait on the wall depicts Richard as a Renaissance collector. The live Richard, in a simple black coat, and green Pepe in a black bow tie silently contemplate it from below. Warm gallery lights, spotless polished wood, a quiet joke in one frame, no text. Use the first attachment only for recognizable Richard Heart likeness, body proportions and apparent age. Use the second as visual language and green Pepe character inspiration; never reproduce its real people, slogans, emblems, background or exact composition. New fictional artwork. Render both subjects and setting with coherent focus and a shared key light; do not paste on a face. No dirt, grime, damaged surfaces, or watermarks.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-253",
+      "title": "Frozen Lobby",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "pepe"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-253.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-253.png": [
+          1254,
+          1254
+        ],
+        "img-ref/source-01.webp": [
+          576,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-253.png": "0c43160890cf41563e793cecec613470c8f9321d277dc46f55db7e61d855f070"
+      },
+      "content": "## Prompt\n\n```\nSquare amusing fisheye low-angle frame in a clean premium hotel revolving door. Green Pepe in a sculptural cobalt puffer is foregrounded, with Richard in an understated white coat two steps behind. Uncluttered terrazzo, clean chrome, reflected door lighting and confident posture. Contained lens bloom and no text. Use the first attachment only for recognizable Richard Heart likeness, body proportions and apparent age. Use the second as visual language and green Pepe character inspiration; never reproduce its real people, slogans, emblems, background or exact composition. New fictional artwork. Render both subjects and setting with coherent focus and a shared key light; do not paste on a face. No dirt, grime, damaged surfaces, or watermarks.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-255",
+      "title": "Business Class",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "pepe"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-255.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-255.png": [
+          1536,
+          1024
+        ],
+        "img-ref/source-01.webp": [
+          905,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-255.png": "4d77431a0fb63d035a57c24f1fdda2c69ae68a6aab3af075fa46557c0510d9cf"
+      },
+      "content": "## Prompt\n\n```\nA faux 1998 travel brochure photograph on a spotless overnight train. Richard and green Pepe face each other in a walnut-and-blue-velvet compartment, both presenting identical blank business cards. Cool dusk through the window, small warm lamp and perfectly serious expressions. Original fictional artwork. Richard Heart is the only human subject, using attachment 1 for recognizable resemblance and natural proportions. Green Pepe is a distinct, likable frog character with a dry expression; attachment 2 is style and frog shape only, not a human likeness, pose, exact layout, slogan or emblem. Match skin, fabric, frog and setting in light direction, depth, color, focus and finish. Preserve immaculate surroundings, clean props, expression and dramatic framing. No grime, distressed surfaces or watermarks.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-256",
+      "title": "Second Serving",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "pepe"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-256.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-256.png": [
+          1536,
+          1024
+        ],
+        "img-ref/source-01.webp": [
+          1024,
+          685
+        ]
+      },
+      "hashes": {
+        "fin-256.png": "ce436c24faac808546d449b2944b020b118dd969f702ab033333476d0adc978e"
+      },
+      "content": "## Prompt\n\n```\nHarsh little direct-flash snapshot in an immaculate late-night chrome diner. Richard solemnly slides a silver cloche across the counter; green Pepe lifts it to reveal a single perfectly arranged pea. The joke is the level of ceremony. Black window reflections, neatly arranged place settings. Original fictional artwork. Richard Heart is the only human subject, using attachment 1 for recognizable resemblance and natural proportions. Green Pepe is a distinct, likable frog character with a dry expression; attachment 2 is style and frog shape only, not a human likeness, pose, exact layout, slogan or emblem. Match skin, fabric, frog and setting in light direction, depth, color, focus and finish. Preserve immaculate surroundings, clean props, expression and dramatic framing. No grime, distressed surfaces or watermarks.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-267",
+      "title": "Key Light",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "pepe"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-267.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-267.png": [
+          1672,
+          941
+        ],
+        "img-ref/source-01.webp": [
+          1024,
+          685
+        ]
+      },
+      "hashes": {
+        "fin-267.png": "68f204d1911b897bbf5de8506c3431c7bfc795139635bcb29c13ae28ae864d65"
+      },
+      "content": "## Prompt\n\n```\nDark celestial portrait in an immaculate optical laboratory. Richard adjusts a prism on a clean black pedestal, and green Pepe's enormous crystalline reflection resolves above it as one pure emerald figure. Richard and a real small green Pepe are both looking up. High contrast, clean diamond highlights, no words. Original fictional artwork. Richard Heart is the only human subject, using attachment 1 for recognizable resemblance and natural proportions. Green Pepe is a distinct, likable frog character with a dry expression; attachment 2 is style and frog shape only, not a human likeness, pose, exact layout, slogan or emblem. Match skin, fabric, frog and setting in light direction, depth, color, focus and finish. Preserve immaculate surroundings, clean props, expression and dramatic framing. No grime, distressed surfaces or watermarks.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-268",
+      "title": "Sunday Matinee",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "pepe"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-268.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-268.png": [
+          1536,
+          1024
+        ],
+        "img-ref/source-01.webp": [
+          532,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-268.png": "5e7972a6fd2b5c385c4e9078905358725136a3aabe92fec36909e082d207895a"
+      },
+      "content": "## Prompt\n\n```\nGraphic poster in black, violet and ivory, photo-screenprint Richard and green Pepe posed as a confident cinema duo in front of brilliant white projector beams. The clean geometric typography spells MATINEE only. Gently angular silhouettes, no slogans, no weapon props. Original fictional artwork. Richard Heart is the only human subject, using attachment 1 for recognizable resemblance and natural proportions. Green Pepe is a distinct, likable frog character with a dry expression; attachment 2 is style and frog shape only, not a human likeness, pose, exact layout, slogan or emblem. Match skin, fabric, frog and setting in light direction, depth, color, focus and finish. Preserve immaculate surroundings, clean props, expression and dramatic framing. No grime, distressed surfaces or watermarks.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-269",
+      "title": "Pearl Snack",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "pepe"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-269.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-269.png": [
+          1089,
+          1445
+        ],
+        "img-ref/source-01.webp": [
+          681,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-269.png": "14a08f15bb04e99f9157973c5de9daf26cae00867249a466ed72c06a5690fd9a"
+      },
+      "content": "## Prompt\n\n```\nFrom below a flawless indoor lily pond through glass, Richard and green Pepe float on matching clear platforms in a contemporary glass conservatory. Green Pepe holds up a pearl-sized soap bubble that refracts both of them. Underwater greens, sunlight from a single direction, pristine and serene. Original fictional artwork. Richard Heart is the only human subject, using attachment 1 for recognizable resemblance and natural proportions. Green Pepe is a distinct, likable frog character with a dry expression; attachment 2 is style and frog shape only, not a human likeness, pose, exact layout, slogan or emblem. Match skin, fabric, frog and setting in light direction, depth, color, focus and finish. Preserve immaculate surroundings, clean props, expression and dramatic framing. No grime, distressed surfaces or watermarks.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-270",
+      "title": "City in Miniature",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "pepe"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-270.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-270.png": [
+          1683,
+          935
+        ],
+        "img-ref/source-01.webp": [
+          800,
+          445
+        ]
+      },
+      "hashes": {
+        "fin-270.png": "0ef25aa11cf9782beba801beb7fe139deb97b8dedc9eebb3ea266ee77d57dd36"
+      },
+      "content": "## Prompt\n\n```\nWhimsical high-end architecture studio with a huge clean city model. Richard and green Pepe lean over opposite sides, facing each other across it. Green Pepe has brought one unreasonably tiny model sports car and is carefully parking it. Crisp 35mm composition and key light reflected in polished model streets. Original fictional artwork. Richard Heart is the only human subject, using attachment 1 for recognizable resemblance and natural proportions. Green Pepe is a distinct, likable frog character with a dry expression; attachment 2 is style and frog shape only, not a human likeness, pose, exact layout, slogan or emblem. Match skin, fabric, frog and setting in light direction, depth, color, focus and finish. Preserve immaculate surroundings, clean props, expression and dramatic framing. No grime, distressed surfaces or watermarks.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-271",
+      "title": "Night Market",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "pepe"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-271.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-271.png": [
+          1672,
+          941
+        ],
+        "img-ref/source-01.webp": [
+          576,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-271.png": "c0bbcb147714789efac04416db548f66863fb1b2950c6ca356223dc0b0b2c206"
+      },
+      "content": "## Prompt\n\n```\nGlossy midnight shopping arcade in vivid cyan and raspberry, high-fashion candid of Richard and green Pepe in contrasting immaculate winter coats. Richard carries a small shopping bag, and Pepe carries a geometrically identical bag ten times larger with dignity. Shared tube lights, pristine floors, no logos. Original fictional artwork. Richard Heart is the only human subject, using attachment 1 for recognizable resemblance and natural proportions. Green Pepe is a distinct, likable frog character with a dry expression; attachment 2 is style and frog shape only, not a human likeness, pose, exact layout, slogan or emblem. Match skin, fabric, frog and setting in light direction, depth, color, focus and finish. Preserve immaculate surroundings, clean props, expression and dramatic framing. No grime, distressed surfaces or watermarks.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-272",
+      "title": "Driving Lesson",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "pepe"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-272.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-272.png": [
+          1254,
+          1254
+        ],
+        "img-ref/source-01.webp": [
+          1024,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-272.png": "0b0f17a2fb2fdb42b1d3af33b74b0ee75307f58e575474778eb8b484e4eac77a"
+      },
+      "content": "## Prompt\n\n```\nBold hand-drawn retro cel finish, clean saturated lavender and acid green. Richard coaches green Pepe at the controls of a gleaming circular monorail cab, both very focused on the completely straight track ahead. Dynamic foreshortened cabin and city through a large window, no caption, flag, or insignia. Original fictional artwork. Richard Heart is the only human subject, using attachment 1 for recognizable resemblance and natural proportions. Green Pepe is a distinct, likable frog character with a dry expression; attachment 2 is style and frog shape only, not a human likeness, pose, exact layout, slogan or emblem. Match skin, fabric, frog and setting in light direction, depth, color, focus and finish. Preserve immaculate surroundings, clean props, expression and dramatic framing. No grime, distressed surfaces or watermarks.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-273",
+      "title": "Quiet Auction",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "pepe"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-273.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-273.png": [
+          1536,
+          1024
+        ],
+        "img-ref/source-01.webp": [
+          256,
+          256
+        ]
+      },
+      "hashes": {
+        "fin-273.png": "1423c93ecdb223244e7f4ee6b47bc3e393d2514786f28d578a01d89a2c21bad0"
+      },
+      "content": "## Prompt\n\n```\nImmaculate white auction showroom. Richard and green Pepe in formal black raise identical white paddles in perfect unison for a single small gold rubber duck on a slate plinth. No crowd, camera at seated eye level, gentle spotlight, no text. Original fictional artwork. Richard Heart is the only human subject, using attachment 1 for recognizable resemblance and natural proportions. Green Pepe is a distinct, likable frog character with a dry expression; attachment 2 is style and frog shape only, not a human likeness, pose, exact layout, slogan or emblem. Match skin, fabric, frog and setting in light direction, depth, color, focus and finish. Preserve immaculate surroundings, clean props, expression and dramatic framing. No grime, distressed surfaces or watermarks.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-275",
+      "title": "Switchback",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "pepe"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-275.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-275.png": [
+          1672,
+          941
+        ],
+        "img-ref/source-01.webp": [
+          576,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-275.png": "e3cf621112b9d8ed4f6d54a981c32a3491d64c6e61cccccd10c018a4c10e78d2"
+      },
+      "content": "## Prompt\n\n```\nExtreme wide shot on a spotless blacktop switchback overlooking a brilliant green valley. Richard, green Pepe and two pristine color-matched bicycles have paused to study a tiny route map. One grand cloud mass mirrors the shape of the road. Clean daylight and strong realistic scale, no text. Original fictional artwork. Richard Heart is the only human subject, using attachment 1 for recognizable resemblance and natural proportions. Green Pepe is a distinct, likable frog character with a dry expression; attachment 2 is style and frog shape only, not a human likeness, pose, exact layout, slogan or emblem. Match skin, fabric, frog and setting in light direction, depth, color, focus and finish. Preserve immaculate surroundings, clean props, expression and dramatic framing. No grime, distressed surfaces or watermarks.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-278",
+      "title": "Two Tickets",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "pepe"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-278.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-278.png": [
+          1536,
+          1024
+        ],
+        "img-ref/source-01.webp": [
+          1024,
+          685
+        ]
+      },
+      "hashes": {
+        "fin-278.png": "4088811bb4016a609d7d0dd37ce6ddc9b183ef717cc793b6fd1e8088f3024d9d"
+      },
+      "content": "## Prompt\n\n```\nHead-on cinematic deadpan at the entrance to a spotless mountain observatory. Richard and green Pepe stand together under a narrow warm downlight with two tiny tickets. Their destination is one impossibly enormous full moon seen through a clean circular window behind them. Sharp silhouettes, cool blues, no readable text. Original fictional artwork. Richard Heart is the only human subject, using attachment 1 for recognizable resemblance and natural proportions. Green Pepe is a distinct, likable frog character with a dry expression; attachment 2 is style and frog shape only, not a human likeness, pose, exact layout, slogan or emblem. Match skin, fabric, frog and setting in light direction, depth, color, focus and finish. Preserve immaculate surroundings, clean props, expression and dramatic framing. No grime, distressed surfaces or watermarks. Richard is a recognizable middle-aged man with short reddish-brown hair, a close-cropped beard and naturally broad build, clearly matching the first image. Do not depict or borrow the youthful person from the second image. Show a front three-quarter portrait at medium distance so Richard's face is distinct.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-284",
+      "title": "Concierge Service",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "pepe"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-284.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-284.png": [
+          1254,
+          1254
+        ],
+        "img-ref/source-01.webp": [
+          576,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-284.png": "10f5d91bc0c6fe9a75961b7c86f1c1ffcf831fff3b26b7d318405c6e3cae9df2"
+      },
+      "content": "## Prompt\n\n```\nLate-1990s snapshot from inside a spotless parking garage concierge booth. Richard leans in the open window; Pepe in a sharply tailored navy jacket returns a tiny golden key for the moon hanging outside. Curved wide-angle lens, creamy sodium glow and clean polished concrete. Both take the exchange seriously. Original fictional artwork using reference 1 only for a recognizable Richard Heart likeness; retain real facial structure, age and proportional anatomy without copying the reference outfit or its lighting. Show green Pepe as a distinct character with a dry expression, preserving his green frog silhouette. Use reference 2 only as an aesthetic cue for lens, tone, texture or comic timing, never its people, politics, slogans, insignia or specific composition. Same light direction, depth, focus, color response and finish for Richard and the entire scene; no pasted face, beautification or plastic wax skin. Keep surroundings clean and props intentional. Do not add readable text or watermarks.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-285",
+      "title": "Superposition",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-285.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-285.png": [
+          1675,
+          939
+        ],
+        "img-ref/source-01.webp": [
+          905,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-285.png": "9b83fce1e9585e6490c7c759695291dc8106bfd1d4fd127054427028e56a539c"
+      },
+      "content": "## Prompt\n\n```\nA 1980s blue-hour science documentary still. Richard in a charcoal coat stands inside a clean glass laboratory, with one enormous clear bubble suspended above his palm. Several rainbow-lit moons appear inside the bubble, but the laboratory remains practical, perfectly clean and quietly lit. Realistic layered reflections, gentle grain. Original fictional artwork using reference 1 only for a recognizable Richard Heart likeness; retain real facial structure, age and proportional anatomy without copying the reference outfit or its lighting. Richard is the only character. No Pepe, human bystanders, or humanoid doubles. Use reference 2 only as an aesthetic cue for lens, tone, texture or comic timing, never its people, politics, slogans, insignia or specific composition. Same light direction, depth, focus, color response and finish for Richard and the entire scene; no pasted face, beautification or plastic wax skin. Keep surroundings clean and props intentional. Do not add readable text or watermarks.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-286",
+      "title": "Local Forecast",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "pepe"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-286.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-286.png": [
+          1675,
+          939
+        ],
+        "img-ref/source-01.webp": [
+          800,
+          445
+        ]
+      },
+      "hashes": {
+        "fin-286.png": "1642270f54744735d2355b796ae549a4aa8a45f50088089367e11d18772370b0"
+      },
+      "content": "## Prompt\n\n```\nSunlit vintage television studio still. Richard in a citrus-colored windbreaker and green Pepe in a broadcaster's charcoal blazer face a clean glass map table where one tiny dark rain cloud rains only onto a neat empty tumbler. Hard studio key, dry expressions, light wood, no letters or graphics. Original fictional artwork using reference 1 only for a recognizable Richard Heart likeness; retain real facial structure, age and proportional anatomy without copying the reference outfit or its lighting. Show green Pepe as a distinct character with a dry expression, preserving his green frog silhouette. Use reference 2 only as an aesthetic cue for lens, tone, texture or comic timing, never its people, politics, slogans, insignia or specific composition. Same light direction, depth, focus, color response and finish for Richard and the entire scene; no pasted face, beautification or plastic wax skin. Keep surroundings clean and props intentional. Do not add readable text or watermarks.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-287",
+      "title": "No Rehearsal",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-287.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-287.png": [
+          1536,
+          1024
+        ],
+        "img-ref/source-01.webp": [
+          681,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-287.png": "d2189deb6b9656d309644df2921fd7aef9dd4ac7dac3a16fca072f53a1c2099d"
+      },
+      "content": "## Prompt\n\n```\nA slightly crooked disposable-flash candid in a pristine theater rehearsal studio at night. Richard in a dark patterned jacket takes a dignified bow to a row of piano stools. Every stool has a neatly folded white tuxedo on it. Black sprung floor, warm stage bulbs and long shadows. Original fictional artwork using reference 1 only for a recognizable Richard Heart likeness; retain real facial structure, age and proportional anatomy without copying the reference outfit or its lighting. Richard is the only character. No Pepe, human bystanders, or humanoid doubles. Use reference 2 only as an aesthetic cue for lens, tone, texture or comic timing, never its people, politics, slogans, insignia or specific composition. Same light direction, depth, focus, color response and finish for Richard and the entire scene; no pasted face, beautification or plastic wax skin. Keep surroundings clean and props intentional. Do not add readable text or watermarks.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-288",
+      "title": "Quiet Please",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "pepe"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-288.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-288.png": [
+          1536,
+          1024
+        ],
+        "img-ref/source-01.webp": [
+          256,
+          256
+        ]
+      },
+      "hashes": {
+        "fin-288.png": "fb7d53981bebcaff460eb2992d68a50fd01087434e38019f8a458ea7b41a24f5"
+      },
+      "content": "## Prompt\n\n```\nHigh-end editorial portrait in a handsome library reading room. Richard sits in a cream pinstripe suit; green Pepe stands on a velvet footstool turning a huge illuminated page in a blank book of layered clear glass. Warm desk lamp, restrained brown shadows, light falls on both faces and paperlike edges. Original fictional artwork using reference 1 only for a recognizable Richard Heart likeness; retain real facial structure, age and proportional anatomy without copying the reference outfit or its lighting. Show green Pepe as a distinct character with a dry expression, preserving his green frog silhouette. Use reference 2 only as an aesthetic cue for lens, tone, texture or comic timing, never its people, politics, slogans, insignia or specific composition. Same light direction, depth, focus, color response and finish for Richard and the entire scene; no pasted face, beautification or plastic wax skin. Keep surroundings clean and props intentional. Do not add readable text or watermarks.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-292",
+      "title": "Gate B",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "pepe"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-292.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-292.png": [
+          1672,
+          941
+        ],
+        "img-ref/source-01.webp": [
+          256,
+          256
+        ]
+      },
+      "hashes": {
+        "fin-292.png": "3557a3a6caaebd449d3a44793105488046b580a8de5c88459fa66741bc43c099"
+      },
+      "content": "## Prompt\n\n```\nA 2001 point-and-shoot travel photo from a clean airport moving walkway. Richard strides forward in a green checked jacket beside Pepe holding a tiny patterned suitcase. Through tall windows, one gleaming commercial jet is perfectly parked vertically, nose up. Cyan and violet night lighting, composed expressions, accurate glass reflections. Original fictional artwork using reference 1 only for a recognizable Richard Heart likeness; retain real facial structure, age and proportional anatomy without copying the reference outfit or its lighting. Show green Pepe as a distinct character with a dry expression, preserving his green frog silhouette. Use reference 2 only as an aesthetic cue for lens, tone, texture or comic timing, never its people, politics, slogans, insignia or specific composition. Same light direction, depth, focus, color response and finish for Richard and the entire scene; no pasted face, beautification or plastic wax skin. Keep surroundings clean and props intentional. Do not add readable text or watermarks.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-300",
+      "title": "The 4:17",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "pepe"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-300.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-300.png": [
+          1536,
+          1024
+        ],
+        "img-ref/source-01.webp": [
+          905,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-300.png": "adcbd03b76f723b1fc4d870f0af40132ced4a445abadfd5ce963ec970c6141d4"
+      },
+      "content": "## Prompt\n\n```\nCandid tilt through the glass door of a flawless elevated transit station just before sunrise. Richard with a black travel bag and green Pepe in a neat brown raincoat stand on the platform. One vermilion train is a completely empty glass aquarium containing a single silver fish suspended at eye level. Mist behind the glazing, cozy tungsten practicals. Original fictional artwork using reference 1 only for a recognizable Richard Heart likeness; retain real facial structure, age and proportional anatomy without copying the reference outfit or its lighting. Show green Pepe as a distinct character with a dry expression, preserving his green frog silhouette. Use reference 2 only as an aesthetic cue for lens, tone, texture or comic timing, never its people, politics, slogans, insignia or specific composition. Same light direction, depth, focus, color response and finish for Richard and the entire scene; no pasted face, beautification or plastic wax skin. Keep surroundings clean and props intentional. Do not add readable text or watermarks.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-301",
+      "title": "Double Exposure",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-301.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-301.png": [
+          1199,
+          1312
+        ],
+        "img-ref/source-01.webp": [
+          681,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-301.png": "dde3d71567f5a3c8be8f0ec44c6529eda82c7ed264beec93f7e0a5b60d551fd0"
+      },
+      "content": "## Prompt\n\n```\nA clean high-contrast 35mm subway-entrance portrait. Richard in an orange coat exits an immaculate stair portal in harsh winter light. A plane of polished stainless steel beside him shows his reflection in exactly the same posture but at blue hour, with a different sky. No double subjects in the real space, no text. Original fictional artwork using reference 1 only for a recognizable Richard Heart likeness; retain real facial structure, age and proportional anatomy without copying the reference outfit or its lighting. Richard is the only character. No Pepe, human bystanders, or humanoid doubles. Use reference 2 only as an aesthetic cue for lens, tone, texture or comic timing, never its people, politics, slogans, insignia or specific composition. Same light direction, depth, focus, color response and finish for Richard and the entire scene; no pasted face, beautification or plastic wax skin. Keep surroundings clean and props intentional. Do not add readable text or watermarks.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-304",
+      "title": "Periscope",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "pepe"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-304.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-304.png": [
+          1089,
+          1445
+        ],
+        "img-ref/source-01.webp": [
+          576,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-304.png": "e1b44b8d31f566274ae78669266b85698a60552590ae217aec967ca391e57abe"
+      },
+      "content": "## Prompt\n\n```\nLow-upward 24mm photograph from the shallow blue end of a polished luxury pool. Richard in a white linen jacket holds a clean brass periscope whose lower window frames green Pepe calmly reading a blank newspaper underwater. Daylight filtered by moving water, elegant geometry and consistent caustic light. No bubbles obscuring faces. Original fictional artwork using reference 1 only for a recognizable Richard Heart likeness; retain real facial structure, age and proportional anatomy without copying the reference outfit or its lighting. Show green Pepe as a distinct character with a dry expression, preserving his green frog silhouette. Use reference 2 only as an aesthetic cue for lens, tone, texture or comic timing, never its people, politics, slogans, insignia or specific composition. Same light direction, depth, focus, color response and finish for Richard and the entire scene; no pasted face, beautification or plastic wax skin. Keep surroundings clean and props intentional. Do not add readable text or watermarks.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-310",
+      "title": "Shutter Speed",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "pepe"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-310.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-310.png": [
+          1254,
+          1254
+        ],
+        "img-ref/source-01.webp": [
+          905,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-310.png": "57678814e5e417361eb1a93af71dc462f3a51bfe2dd36deae882860ad9a157b7"
+      },
+      "content": "## Prompt\n\n```\nCircular flash fisheye in an immaculate glass bank lobby. Richard in a violet fedora and Pepe in a tiny tailored gray coat look down toward the lens as a desktop clock high above them casts the shadow of a giant hourglass. Glossy terrazzo, green reflection and curved symmetrical lines. Straight-faced, no logos. Original fictional artwork using reference 1 only for a recognizable Richard Heart likeness; retain real facial structure, age and proportional anatomy without copying the reference outfit or its lighting. Show green Pepe as a distinct character with a dry expression, preserving his green frog silhouette. Use reference 2 only as an aesthetic cue for lens, tone, texture or comic timing, never its people, politics, slogans, insignia or specific composition. Same light direction, depth, focus, color response and finish for Richard and the entire scene; no pasted face, beautification or plastic wax skin. Keep surroundings clean and props intentional. Do not add readable text or watermarks.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-314",
+      "title": "After the Tone",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "pepe"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-314.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-314.png": [
+          1254,
+          1254
+        ],
+        "img-ref/source-01.webp": [
+          576,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-314.png": "3ac78262b766f1b3db55e8edcc2d8b8d2e45de128a8bc3ca1509657995d2e933"
+      },
+      "content": "## Prompt\n\n```\nAn immaculate hotel screening room with sweeping cobalt seats. Richard and green Pepe sit together under a small lamp. Next to them a tiny gleaming turntable's playing record hovers slightly above its platter, with a faint ring of magenta light. Slight film halation and low warm shadows; leave ample empty theater around them. Original fictional artwork using reference 1 only for a recognizable Richard Heart likeness; retain real facial structure, age and proportional anatomy without copying the reference outfit or its lighting. Show green Pepe as a distinct character with a dry expression, preserving his green frog silhouette. Use reference 2 only as an aesthetic cue for lens, tone, texture or comic timing, never its people, politics, slogans, insignia or specific composition. Same light direction, depth, focus, color response and finish for Richard and the entire scene; no pasted face, beautification or plastic wax skin. Keep surroundings clean and props intentional. Do not add readable text or watermarks.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-315",
+      "title": "Wrong Season",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-315.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-315.png": [
+          1675,
+          939
+        ],
+        "img-ref/source-01.webp": [
+          905,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-315.png": "ee6f8ad17c09e4f17fab342d4e4b353e5647d16b537adf03395707df3dc24985"
+      },
+      "content": "## Prompt\n\n```\nAnalog photograph from the street outside a polished shop window. Richard, in a black-and-gold patterned suit, brushes snow off his jacket. Outside is a clean bright spring morning; inside a single enclosed geometric window display contains a mini snow-covered mountain under floodlights. Natural reflections and film grain unify both worlds. Original fictional artwork using reference 1 only for a recognizable Richard Heart likeness; retain real facial structure, age and proportional anatomy without copying the reference outfit or its lighting. Richard is the only character. No Pepe, human bystanders, or humanoid doubles. Use reference 2 only as an aesthetic cue for lens, tone, texture or comic timing, never its people, politics, slogans, insignia or specific composition. Same light direction, depth, focus, color response and finish for Richard and the entire scene; no pasted face, beautification or plastic wax skin. Keep surroundings clean and props intentional. Do not add readable text or watermarks.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-318",
+      "title": "The First Move",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "pepe"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-318.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.webp"
+        ]
+      },
+      "dims": {
+        "fin-318.png": [
+          1199,
+          1312
+        ],
+        "img-ref/source-01.webp": [
+          256,
+          256
+        ]
+      },
+      "hashes": {
+        "fin-318.png": "e84e2646bfde70781c004b0c5c3e7b16682b8f3a003a9a7fb3d376cf4f353abe"
+      },
+      "content": "## Prompt\n\n```\nA grand theatrical futuristic matte-painting still with realistic subjects embedded in painted light. Richard and green Pepe stand before a spotless ivory-and-obsidian chessboard spanning the bottom of a crystalline gorge; a single luminous knight drifts over a square. Silver snow reflections, unsettling calm, richly scaled diagonal composition, no symbols or words. Original fictional artwork using reference 1 only for a recognizable Richard Heart likeness; retain real facial structure, age and proportional anatomy without copying the reference outfit or its lighting. Show green Pepe as a distinct character with a dry expression, preserving his green frog silhouette. Use reference 2 only as an aesthetic cue for lens, tone, texture or comic timing, never its people, politics, slogans, insignia or specific composition. Same light direction, depth, focus, color response and finish for Richard and the entire scene; no pasted face, beautification or plastic wax skin. Keep surroundings clean and props intentional. Do not add readable text or watermarks.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-319",
+      "title": "Diamonds in the Grocery Aisle",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-319.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.png"
+        ]
+      },
+      "dims": {
+        "fin-319.png": [
+          1448,
+          1086
+        ],
+        "img-ref/source-01.png": [
+          576,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-319.png": "73dfa8013faadc15d96ec4d5796fa0c597efa7a09f506542338c0db1bce2d724"
+      },
+      "content": "## Prompt\n\n```\nAn absurd candid photograph of the man from the reference image pushing a shopping cart overflowing with enormous glittering diamonds through an otherwise ordinary American supermarket. Harsh fluorescent lighting, direct camera flash, early 2000s digital camera aesthetic, completely serious expression, no text.\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-320",
+      "title": "Teal Highway",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart",
+        "anime"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-320.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.png"
+        ]
+      },
+      "dims": {
+        "fin-320.png": [
+          1672,
+          941
+        ],
+        "img-ref/source-01.png": [
+          905,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-320.png": "a07ef46c642b12250fe75b28b59104fd78b099c9b71fee93bf68bc80b0537f1d"
+      },
+      "content": "## Prompt\n\n```\n1990s anime cel look, clean lineart, flat cel shading, night city highway with teal neon Pulse-style signage, character on a motorcycle, wind in coat, screentone sky, film-dust overlay, Studio Ghibli-adjacent restraint mixed with Akira energy, no watermarks, no logos --ar 16:9 --stylize 200 --v 7\n```"
+    },
+    {
+      "id": "gpt-owner-favorite-321",
+      "title": "Teal Fashion Editorial",
+      "tags": [
+        "chatgpt-image-2",
+        "richard-heart"
+      ],
+      "date": "2026-12-02",
+      "images": [
+        "fin-321.png"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "source-01.png"
+        ]
+      },
+      "dims": {
+        "fin-321.png": [
+          1122,
+          1402
+        ],
+        "img-ref/source-01.png": [
+          905,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-321.png": "e3bbbb6a632ad28df287bee76e20e7816d09ae2c34c63401c86d28d41fd435e1"
+      },
+      "content": "## Prompt\n\n```\nhigh-fashion editorial, black tailored suit, hard teal key light, void backdrop, 105mm f/8, luxury campaign, no logos --ar 4:5 --stylize 220 --raw --v 8.2\n```"
     },
     {
       "id": "gpt-perspective-1",

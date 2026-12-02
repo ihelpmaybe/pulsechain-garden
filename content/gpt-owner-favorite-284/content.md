@@ -1,0 +1,5 @@
+## Prompt
+
+```
+Late-1990s snapshot from inside a spotless parking garage concierge booth. Richard leans in the open window; Pepe in a sharply tailored navy jacket returns a tiny golden key for the moon hanging outside. Curved wide-angle lens, creamy sodium glow and clean polished concrete. Both take the exchange seriously. Original fictional artwork using reference 1 only for a recognizable Richard Heart likeness; retain real facial structure, age and proportional anatomy without copying the reference outfit or its lighting. Show green Pepe as a distinct character with a dry expression, preserving his green frog silhouette. Use reference 2 only as an aesthetic cue for lens, tone, texture or comic timing, never its people, politics, slogans, insignia or specific composition. Same light direction, depth, focus, color response and finish for Richard and the entire scene; no pasted face, beautification or plastic wax skin. Keep surroundings clean and props intentional. Do not add readable text or watermarks.
+```

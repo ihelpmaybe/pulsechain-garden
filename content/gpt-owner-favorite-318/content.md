@@ -1,0 +1,5 @@
+## Prompt
+
+```
+A grand theatrical futuristic matte-painting still with realistic subjects embedded in painted light. Richard and green Pepe stand before a spotless ivory-and-obsidian chessboard spanning the bottom of a crystalline gorge; a single luminous knight drifts over a square. Silver snow reflections, unsettling calm, richly scaled diagonal composition, no symbols or words. Original fictional artwork using reference 1 only for a recognizable Richard Heart likeness; retain real facial structure, age and proportional anatomy without copying the reference outfit or its lighting. Show green Pepe as a distinct character with a dry expression, preserving his green frog silhouette. Use reference 2 only as an aesthetic cue for lens, tone, texture or comic timing, never its people, politics, slogans, insignia or specific composition. Same light direction, depth, focus, color response and finish for Richard and the entire scene; no pasted face, beautification or plastic wax skin. Keep surroundings clean and props intentional. Do not add readable text or watermarks.
+```

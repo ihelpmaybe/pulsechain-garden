@@ -1,0 +1,5 @@
+## Prompt
+
+```
+A clean high-contrast 35mm subway-entrance portrait. Richard in an orange coat exits an immaculate stair portal in harsh winter light. A plane of polished stainless steel beside him shows his reflection in exactly the same posture but at blue hour, with a different sky. No double subjects in the real space, no text. Original fictional artwork using reference 1 only for a recognizable Richard Heart likeness; retain real facial structure, age and proportional anatomy without copying the reference outfit or its lighting. Richard is the only character. No Pepe, human bystanders, or humanoid doubles. Use reference 2 only as an aesthetic cue for lens, tone, texture or comic timing, never its people, politics, slogans, insignia or specific composition. Same light direction, depth, focus, color response and finish for Richard and the entire scene; no pasted face, beautification or plastic wax skin. Keep surroundings clean and props intentional. Do not add readable text or watermarks.
+```

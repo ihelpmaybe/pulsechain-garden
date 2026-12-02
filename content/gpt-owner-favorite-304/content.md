@@ -1,0 +1,5 @@
+## Prompt
+
+```
+Low-upward 24mm photograph from the shallow blue end of a polished luxury pool. Richard in a white linen jacket holds a clean brass periscope whose lower window frames green Pepe calmly reading a blank newspaper underwater. Daylight filtered by moving water, elegant geometry and consistent caustic light. No bubbles obscuring faces. Original fictional artwork using reference 1 only for a recognizable Richard Heart likeness; retain real facial structure, age and proportional anatomy without copying the reference outfit or its lighting. Show green Pepe as a distinct character with a dry expression, preserving his green frog silhouette. Use reference 2 only as an aesthetic cue for lens, tone, texture or comic timing, never its people, politics, slogans, insignia or specific composition. Same light direction, depth, focus, color response and finish for Richard and the entire scene; no pasted face, beautification or plastic wax skin. Keep surroundings clean and props intentional. Do not add readable text or watermarks.
+```

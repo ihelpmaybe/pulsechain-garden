@@ -1,0 +1,1 @@
+Comic halftone — Pulse panel
