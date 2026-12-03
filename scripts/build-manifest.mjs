@@ -245,7 +245,17 @@ async function walkImages(dir, base = '') {
       files.push(base ? `${base}/${e.name}` : e.name);
     }
   }
-  return files;
+  // Prefer WebP when the same stem also exists as PNG/JPEG (slim pass leaves
+  // fat originals until delete OK — don't ship both in the gallery).
+  const webpStems = new Set(
+    files.filter((f) => path.extname(f).toLowerCase() === '.webp').map((f) => f.slice(0, -5).toLowerCase()),
+  );
+  return files.filter((f) => {
+    const ext = path.extname(f).toLowerCase();
+    if (ext !== '.png' && ext !== '.jpg' && ext !== '.jpeg') return true;
+    const stem = f.slice(0, -ext.length).toLowerCase();
+    return !webpStems.has(stem);
+  });
 }
 
 let assets = [];

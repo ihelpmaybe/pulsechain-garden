@@ -1,0 +1,254 @@
+/** Garden SPA views — Assets. */
+
+export function createAssetsViews(getEnv) {
+  const env = () => getEnv();
+
+  function use() {
+    return env();
+  }
+
+  function renderAssets(mode) {
+    const e = use();
+    const {
+      app, posts, styles, assets, els, setHTML, escapeHtml, formatDate,
+      imageUrl, thumbUrl, isFin, isMult, ICONS, downloadIconBtn, copyIconBtn,
+      MARK_NAMES, brandOf, renderMarkdown, flashButton, copyImage,
+      tagPill, cardHero, authorLink, getLayout, dimAttrs, postOrder, setupPager,
+      filteredPosts, imagePairs, pairHref, heroSrc, railSrc, isRes, resLetter,
+      promptText, resourceCount, resourceBadge, getSourceLabel, pickPromptOfDay,
+      SOL_ADDRESS, SOL_PROFILE_URL, styleCode, codeChip, typeBadge,
+      assetUrl, assetCatLabel, sortAssetCats, ASSET_CAT_LABEL, ASSET_TAG_SKIP,
+      STYLE_TYPE_META, tagColorMap, trackPageview, picked,
+    } = e;
+  const memePage = mode === 'memes';
+  const cutoutPage = mode === 'cutouts';
+  const promoPage = mode === 'propaganda';
+  const logoPage = mode === 'logos';
+  const pool = cutoutPage
+    ? assets.filter((a) => a.category === 'cutouts')
+    : promoPage
+      ? assets.filter((a) => a.category === 'propaganda' || a.category === 'logos')
+      : logoPage
+        ? assets.filter((a) => a.category === 'logos')
+        : assets.filter((a) => MEME_CATS.has(a.category) === memePage && a.category !== 'propaganda' && a.category !== 'logos');
+  const categories = sortAssetCats([...new Set(pool.map((a) => a.category))]);
+  if (memePage || mode === 'assets' || promoPage) e.assetCategoryFilter = '';
+  if (e.assetCategoryFilter && !categories.includes(e.assetCategoryFilter)) e.assetCategoryFilter = '';
+  const list = e.assetCategoryFilter ? pool.filter((a) => a.category === e.assetCategoryFilter) : pool;
+
+  const showPairs = (cutoutPage || mode === 'assets') && !e.assetCategoryFilter;
+  const pairEnds = [];
+  const pairHashes = new Set();
+  const pairRecords = showPairs ? imagePairs().map((pair) => {
+    const sourcePost = posts.find((x) => x.id === pair.asset.post);
+    const cutoutPost = posts.find((x) => x.id === pair.cutout.post);
+    if (!sourcePost || !cutoutPost) return null;
+    return { pair, sourcePost, cutoutPost };
+  }).filter(Boolean) : [];
+  const personTags = (post) => (post.tags || []).filter((t) => IDENTITY_TAGS.has(t) && t !== 'richard-heart');
+  const pairedIds = new Set(pairRecords.flatMap((r) => [r.cutoutPost.id, r.sourcePost.id]));
+  const soloRecords = (mode === 'assets' ? posts : []).filter((p) => !pairedIds.has(p.id) && !(p.tags || []).includes('meme') && personTags(p).length).map((p) => {
+    const files = (p.images || []).filter((f) => !f.includes('/'));
+    const file = files.find(isFin) || files[0];
+    return file ? { post: p, file } : null;
+  }).filter(Boolean);
+  const assetTags = [...new Set([
+    ...pairRecords.flatMap((r) => personTags(r.cutoutPost)),
+    ...soloRecords.flatMap((r) => personTags(r.post)),
+  ])].filter((t) => t !== 'richard-heart').sort();
+  const memePosts = memePage ? posts.filter((p) => (p.tags || []).includes('meme') && (p.images || []).some((f) => !f.includes('/'))) : [];
+  const memeTags = [...new Set(memePosts.flatMap((p) => personTags(p)))].sort();
+  if (memePage && e.assetTagFilter && e.assetTagFilter !== 'untagged' && !memeTags.includes(e.assetTagFilter)) e.assetTagFilter = '';
+  if (!memePage && e.assetTagFilter && e.assetTagFilter !== 'untagged' && !assetTags.includes(e.assetTagFilter)) e.assetTagFilter = '';
+  const personOn = mode === 'assets' && e.assetTagFilter && e.assetTagFilter !== 'untagged';
+  const untaggedOn = mode === 'assets' && e.assetTagFilter === 'untagged';
+  const shownPairs = personOn
+    ? pairRecords.filter((r) => (r.cutoutPost.tags || []).includes(e.assetTagFilter))
+    : untaggedOn
+      ? pairRecords.filter((r) => !personTags(r.cutoutPost).length)
+      : pairRecords;
+  const shownSolos = personOn
+    ? soloRecords.filter((r) => (r.post.tags || []).includes(e.assetTagFilter))
+    : untaggedOn
+      ? []
+      : soloRecords;
+  const pairCards = shownPairs.map((r) => {
+    const { pair, sourcePost, cutoutPost } = r;
+    const sourceSrc = imageUrl(sourcePost, pair.asset.file);
+    const cutoutSrc = imageUrl(cutoutPost, pair.cutout.file);
+    const sourceHash = sourcePost.hashes?.[pair.asset.file];
+    const cutoutHash = cutoutPost.hashes?.[pair.cutout.file];
+    if (sourceHash) pairHashes.add(sourceHash);
+    if (cutoutHash) pairHashes.add(cutoutHash);
+    const cutoutI = pairEnds.length;
+    pairEnds.push(cutoutSrc, sourceSrc);
+    return `
+    <figure class="masonry-item pair-stack" data-pick="post:${escapeHtml(cutoutPost.id)}">
+      <img loading="lazy" src="${cutoutSrc}" alt="${escapeHtml(pair.cutout.title)}" data-lightbox="${cutoutI}"${dimAttrs(cutoutPost.dims, pair.cutout.file)}>
+      <img class="orig-peek" loading="lazy" src="${sourceSrc}" alt="${escapeHtml(pair.asset.title)} original" data-lightbox="${cutoutI + 1}">
+      <figcaption class="asset-cap">${escapeHtml(pair.asset.title)}</figcaption>
+    </figure>`;
+  }).join('');
+  const soloCards = shownSolos.map((r) => {
+    const src = imageUrl(r.post, r.file);
+    const hash = r.post.hashes?.[r.file];
+    if (hash) pairHashes.add(hash);
+    const i = pairEnds.length;
+    pairEnds.push(src);
+    return `
+    <figure class="masonry-item pair-stack" data-pick="post:${escapeHtml(r.post.id)}">
+      <img loading="lazy" src="${src}" alt="${escapeHtml(r.post.title)}" data-lightbox="${i}"${dimAttrs(r.post.dims, r.file)}>
+      <figcaption class="asset-cap">${escapeHtml(r.post.title)}</figcaption>
+    </figure>`;
+  }).join('');
+
+  const visible = list.filter((a) => !a.hash || !pairHashes.has(a.hash));
+  const stemKey = (file) => {
+    const name = file.split('/').pop();
+    const m = name.match(/^(?:fin|img)-(\d+)\.webp$/i);
+    return m ? file.slice(0, file.length - name.length) + m[1] : null;
+  };
+  const consumed = new Set();
+  const stackedLoose = [];
+  if (mode === 'assets' && !personOn) {
+    const byStem = new Map();
+    for (const a of visible) {
+      const key = stemKey(a.file);
+      if (!key) continue;
+      if (!byStem.has(key)) byStem.set(key, {});
+      const slot = byStem.get(key);
+      if (isFin(a.file.split('/').pop())) slot.fin = a;
+      else slot.img = a;
+    }
+    for (const slot of byStem.values()) {
+      if (!slot.fin || !slot.img) continue;
+      consumed.add(slot.fin.file);
+      consumed.add(slot.img.file);
+      const i = pairEnds.length;
+      pairEnds.push(assetUrl(slot.fin.file), assetUrl(slot.img.file));
+      stackedLoose.push(`
+    <figure class="masonry-item pair-stack" data-pick="file:${escapeHtml(slot.fin.file)}" data-mate="${escapeHtml(slot.img.file)}">
+      <img loading="lazy" src="${assetUrl(slot.fin.file)}" alt="${escapeHtml(assetCatLabel(slot.fin.category))} cutout" data-lightbox="${i}"${dimAttrs(e.assetDims, slot.fin.file)}>
+      <img class="orig-peek" loading="lazy" src="${assetUrl(slot.img.file)}" alt="${escapeHtml(assetCatLabel(slot.img.category))} original" data-lightbox="${i + 1}">
+      <figcaption class="asset-cap">${escapeHtml(assetCatLabel(slot.fin.category))}</figcaption>
+    </figure>`);
+    }
+  }
+  const loose = (personOn || (memePage && e.assetTagFilter && e.assetTagFilter !== 'untagged')) ? [] : visible.filter((a) => !consumed.has(a.file));
+  const memeList = !memePage ? []
+    : e.assetTagFilter === 'untagged' ? memePosts.filter((p) => !personTags(p).length)
+    : e.assetTagFilter ? memePosts.filter((p) => (p.tags || []).includes(e.assetTagFilter))
+    : memePosts;
+  const memeCards = memeList.map((p) => {
+    const files = (p.images || []).filter((f) => !f.includes('/'));
+    if (!files.length) return '';
+    const start = pairEnds.length;
+    const imgs = files.map((f, j) => {
+      pairEnds.push(imageUrl(p, f));
+      save();
+      return `<img loading="lazy" src="${imageUrl(p, f)}" alt="${escapeHtml(p.title)}" data-lightbox="${start + j}"${dimAttrs(p.dims, f)}>`;
+    }).join('');
+    return `
+    <figure class="masonry-item pair-stack" data-pick="post:${escapeHtml(p.id)}">
+      ${imgs}
+      <figcaption class="asset-cap">${escapeHtml(p.title)}</figcaption>
+    </figure>`;
+  }).join('');
+  const zip = [];
+  const pushZip = (path, name) => { if (path) zip.push({ path, name }); };
+  for (const r of shownPairs) {
+    pushZip(imageUrl(r.cutoutPost, r.pair.cutout.file), `${r.cutoutPost.id}/${r.pair.cutout.file}`);
+    pushZip(imageUrl(r.sourcePost, r.pair.asset.file), `${r.sourcePost.id}/${r.pair.asset.file}`);
+  }
+  for (const r of shownSolos) pushZip(imageUrl(r.post, r.file), `${r.post.id}/${r.file}`);
+  for (const p of memeList) {
+    for (const f of (p.images || []).filter((f) => !f.includes('/'))) pushZip(imageUrl(p, f), `${p.id}/${f}`);
+  }
+  for (const a of visible) {
+    if (consumed.has(a.file) || loose.includes(a)) pushZip(assetUrl(a.file), a.file);
+  }
+  e.zipTargets = zip;
+  e.zipName = memePage ? 'garden-memes.zip' : promoPage ? 'garden-propaganda.zip' : 'garden-assets.zip';
+  e.lightboxImages = [...pairEnds, ...loose.map((a) => assetUrl(a.file))];
+
+  const catButtons = mode !== 'assets' && !memePage && !promoPage && categories.length > 1 ? ['', ...categories].map((c) =>
+    `<button class="btn btn-sm${e.assetCategoryFilter === c ? ' active-filter' : ''}" data-asset-category="${escapeHtml(c)}">${c ? escapeHtml(assetCatLabel(c)) : 'All'}</button>`
+  ).join('') : '';
+  const TAG_LABELS = { rhpepe: 'RHpepe' };
+  const tagLabel = (t) => t === 'untagged' ? 'Untagged' : TAG_LABELS[t] ? escapeHtml(TAG_LABELS[t]) : t ? escapeHtml(t.charAt(0).toUpperCase() + t.slice(1)) : 'All';
+  const tagButtons = mode === 'assets' && assetTags.length ? ['', 'untagged', ...assetTags].map((t) =>
+    `<button class="btn btn-sm${e.assetTagFilter === t ? ' active-filter' : ''}" data-asset-tag="${escapeHtml(t)}">${tagLabel(t)}</button>`
+  ).join('') : memePage ? ['', 'untagged', ...memeTags].map((t) =>
+    `<button class="btn btn-sm${e.assetTagFilter === t ? ' active-filter' : ''}" data-asset-tag="${escapeHtml(t)}">${tagLabel(t)}</button>`
+  ).join('') : '';
+
+  const assetCard = (a, i) => {
+    const base = a.file.split('/').pop();
+    const cap = promoPage ? (MARK_NAMES[base] || base) : assetCatLabel(a.category);
+    return `
+    <figure class="masonry-item${isFin(base) ? ' fin' : ''}" data-pick="file:${escapeHtml(a.file)}">
+      <img loading="lazy" src="${assetUrl(a.file)}" alt="${escapeHtml(cap)}" data-lightbox="${pairEnds.length + i}"${dimAttrs(e.assetDims, a.file)}>
+      <figcaption class="asset-cap">${escapeHtml(cap)}</figcaption>
+      <div class="img-actions">
+        ${downloadIconBtn(assetUrl(a.file), true)}
+        ${copyIconBtn(assetUrl(a.file), true)}
+      </div>
+    </figure>`;
+  };
+  const looseCards = loose.map(assetCard).join('');
+  const items = pairCards + soloCards + stackedLoose.join('') + memeCards + looseCards;
+  const brandGallery = promoPage ? ['HEX', 'PulseChain', 'PulseX', 'ProveX', 'Incentive', 'Posters'].map((title) => {
+    const cards = loose.map(assetCard).filter((_, i) => brandOf(loose[i].file) === title).join('');
+    return cards ? `<section class="brand-block"><h2>${title}</h2><div class="masonry">${cards}</div></section>` : '';
+  }).join('') : '';
+  const gallery = brandGallery || (items
+    ? `<div class="masonry">${items}</div>`
+    : assets.length
+      ? '<div class="status">Nothing in this category.</div>'
+      : '<div class="status">No files yet. Drop images into <code>data/assets/</code> or <code>data/memes/</code> and run <code>npm run build</code>.</div>');
+
+  setHTML(app, `
+    <div class="assets-head">
+      <div class="assets-lede">
+        <h1 class="assets-title">${logoPage ? 'Logos' : promoPage ? 'Propaganda' : cutoutPage ? 'Cutouts' : memePage ? 'Memes' : 'Plates'}</h1>
+        <p class="assets-blurb">${logoPage
+          ? 'Marks and icons.'
+          : promoPage
+          ? 'Official marks from HEX, PulseChain, PulseX, and ProveX, then the posters.'
+          : cutoutPage
+          ? 'Subject pulled off its background. Each one links back to the photo it came from.'
+          : memePage
+          ? 'Finished jokes and the community dump. Not the plates you attach to a prompt.'
+          : 'Cutouts. The small picture in the corner is the original.'}</p>
+      </div>
+      <div class="assets-toolbar">
+        <div class="count">${shownPairs.length + shownSolos.length + stackedLoose.length + loose.length + memeList.length} file${shownPairs.length + shownSolos.length + stackedLoose.length + loose.length + memeList.length === 1 ? '' : 's'}</div>
+        ${tagButtons ? `<div class="list-actions">${tagButtons}</div>` : ''}
+        ${catButtons ? `<div class="list-actions">${catButtons}</div>` : ''}
+        ${(mode === 'assets' || memePage) ? `<div class="sort-bar">
+          <button class="btn btn-sm${e.selectMode ? ' active-filter' : ''}" data-select-toggle>${e.selectMode ? 'Done' : 'Select'}</button>
+          ${e.selectMode ? `<span class="count">${picked.size} picked</span>
+          <input class="input sort-tag" data-sort-tag placeholder="tag" value="${escapeHtml(e.sortTagDraft)}">
+          <button class="btn btn-sm" data-sort-act="tag">Tag</button>
+          <button class="btn btn-sm" data-sort-act="untag">Untag</button>
+          <button class="btn btn-sm" data-sort-act="memes">To memes</button>
+          <button class="btn btn-sm" data-sort-act="assets">To assets</button>
+          <button class="btn btn-sm" data-sort-act="delete">Delete</button>` : ''}
+        </div>` : ''}
+        ${e.zipTargets.length ? '<button class="btn" data-zip>⤓ all (.zip)</button>' : ''}
+      </div>
+    </div>
+    ${gallery}`);
+
+  document.title = `${logoPage ? 'Logos' : promoPage ? 'Propaganda' : cutoutPage ? 'Cutouts' : memePage ? 'Memes' : 'Plates'} — PULSECHAIN GARDEN`;
+  if (e.selectMode) {
+    app.querySelectorAll('[data-pick]').forEach((fig) => {
+      fig.classList.toggle('is-picked', picked.has(fig.getAttribute('data-pick')));
+    });
+  }
+}
+
+
+
+  return { renderAssets };
+}
