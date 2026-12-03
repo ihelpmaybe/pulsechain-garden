@@ -1,6 +1,6 @@
 /** List filtering for recipes. */
 
-const IDENTITY_TAGS = new Set(['jimmy', 'lena', 'richard', 'richard-heart', 'helena', 'car', 'rhpepe']);
+export const IDENTITY_TAGS = new Set(['jimmy', 'lena', 'richard', 'richard-heart', 'helena', 'car', 'rhpepe']);
 
 export function isIdentityTagged(p) {
   const tags = (p.tags || []).map((t) => String(t).toLowerCase());

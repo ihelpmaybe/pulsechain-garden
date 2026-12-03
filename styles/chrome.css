@@ -325,6 +325,13 @@ body.assets-page .controls {
   0% { transform: translateX(-20%); }
   100% { transform: translateX(280%); }
 }
+@media (prefers-reduced-motion: reduce) {
+  .status-boot-bar::after {
+    animation: none;
+    width: 100%;
+    opacity: 0.55;
+  }
+}
 
 /* ---------------------------------------------------------- support / donate
    Plain flow content above the prompt of the day — deliberately not sticky. */

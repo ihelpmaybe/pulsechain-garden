@@ -1,6 +1,9 @@
 /** Garden SPA views — Assets. */
 
 import { makeUse } from './viewKit.js';
+import { IDENTITY_TAGS } from './filters.js';
+
+const MEME_CATS = new Set(['memes', 'bulk', 'batch']);
 
 export function createAssetsViews(getEnv) {
   const use = makeUse(getEnv);
@@ -8,15 +11,9 @@ export function createAssetsViews(getEnv) {
   function renderAssets(mode) {
     const e = use();
     const {
-      app, posts, styles, assets, els, setHTML, escapeHtml, formatDate,
-      imageUrl, thumbUrl, isFin, isMult, ICONS, downloadIconBtn, copyIconBtn,
-      MARK_NAMES, brandOf, renderMarkdown, flashButton, copyImage,
-      tagPill, cardHero, authorLink, getLayout, dimAttrs, postOrder, setupPager,
-      filteredPosts, imagePairs, pairHref, heroSrc, railSrc, isRes, resLetter,
-      promptText, resourceCount, resourceBadge, getSourceLabel, pickPromptOfDay,
-      SOL_ADDRESS, SOL_PROFILE_URL, styleCode, codeChip, typeBadge,
-      assetUrl, assetCatLabel, sortAssetCats, ASSET_CAT_LABEL, ASSET_TAG_SKIP,
-      STYLE_TYPE_META, tagColorMap, trackPageview, picked,
+      app, posts, assets, setHTML, escapeHtml, imageUrl, isFin,
+      downloadIconBtn, copyIconBtn, MARK_NAMES, brandOf, dimAttrs,
+      imagePairs, assetUrl, assetCatLabel, sortAssetCats, picked,
     } = e;
   const memePage = mode === 'memes';
   const cutoutPage = mode === 'cutouts';

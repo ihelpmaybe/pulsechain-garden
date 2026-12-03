@@ -5,6 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#000">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('garden-theme');
+        if (t === 'iris' || t === 'paper' || t === 'garden') {
+          document.documentElement.setAttribute('data-theme', t);
+          if (t === 'paper') {
+            document.documentElement.style.background = '#d9d2bd';
+            var m = document.querySelector('meta[name="theme-color"]');
+            if (m) m.setAttribute('content', '#efe9d8');
+          }
+        }
+      } catch (e) { /* private mode */ }
+    })();
+  </script>
   <title>PULSECHAIN GARDEN</title>
   <meta name="description" content="PULSECHAIN GARDEN — image &amp; video prompts for Richard Heart, HEX, and PulseChain.">
   <link rel="canonical" href="https://ihelpmaybe.github.io/pulsechain-garden/">
@@ -32,6 +47,8 @@
   <link rel="modulepreload" href="js/postCards.js">
   <link rel="modulepreload" href="js/filters.js">
   <link rel="modulepreload" href="js/navChrome.js">
+  <link rel="modulepreload" href="js/routes.js">
+  <link rel="modulepreload" href="js/theme.js">
 </head>
 <body>
   <a class="skip-link" href="#app">Skip to content</a>
@@ -98,6 +115,14 @@
       <a class="footer-link" href="#/privacy">Privacy</a>
       <a class="footer-link" href="https://github.com/ihelpmaybe/pulsechain-garden" target="_blank" rel="noopener">GitHub</a>
     </nav>
+    <div class="footer-meta">
+      <div class="theme-switch" role="group" aria-label="Color theme">
+        <button type="button" class="theme-btn" data-theme-set="garden" aria-pressed="true">Garden</button>
+        <button type="button" class="theme-btn" data-theme-set="iris" aria-pressed="false">Iris</button>
+        <button type="button" class="theme-btn" data-theme-set="paper" aria-pressed="false">Paper</button>
+      </div>
+      <p class="footer-disclaimer">Creative prompts only — not financial advice.</p>
+    </div>
   </footer>
 
   <button class="btn btn-icon back-top" id="back-top" hidden aria-label="Back to top" title="Back to top">
