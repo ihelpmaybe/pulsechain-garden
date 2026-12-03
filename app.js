@@ -11,6 +11,9 @@ import { renderMarkdown } from './js/markdown.js';
 import { setHTML, appendHTML, flashButton as flashButtonDom } from './js/dom.js';
 import { createViews } from './js/views.js';
 import { syncNav } from './js/navChrome.js';
+import { readHash, listHashFromControls } from './js/hash.js';
+import { createPostCards } from './js/postCards.js';
+import { filteredPosts as filterPosts, isIdentityTagged } from './js/filters.js';
 
 (() => {
   'use strict';
@@ -53,6 +56,16 @@ import { syncNav } from './js/navChrome.js';
   let zipName = 'images.zip';
 
   const flashButton = (btn, ok) => flashButtonDom(btn, ok, ICONS);
+
+  const cards = createPostCards({
+    getPosts: () => posts,
+    isFin, isMult, imageUrl, thumbUrl, escapeHtml, ICONS,
+  });
+  const {
+    imagePairs, pairHref, heroSrc, railSrc, isRes, resLetter,
+    promptText, resourceCount, resourceBadge, cardHero,
+    getSourceLabel, authorLink, postOrder,
+  } = cards;
 
   const views = createViews(() => ({
     app, posts, styles, assets, els, setHTML, escapeHtml, formatDate,
@@ -99,130 +112,6 @@ import { syncNav } from './js/navChrome.js';
     openLightbox, updateLightbox, closeLightbox,
   } = views;
 
-
-  /* A cutout and its source photo. Same post when both files live there,
-     otherwise pair.md names the other post. */
-  function imagePairs() {
-    const pairs = [];
-    const seen = new Set();
-    for (const p of posts) {
-      if ((p.tags || []).includes('meme')) continue;
-      const files = (p.images || []).filter((f) => !f.includes('/'));
-      const fin = files.find(isFin);
-      const other = files.find((f) => f !== fin);
-      const cutoutPost = (p.tags || []).includes('cutout') || /cutout/i.test(p.id);
-      if (fin && other) {
-        pairs.push({
-          cutout: { post: p.id, file: fin, title: p.title },
-          asset: { post: p.id, file: other, title: p.title },
-        });
-        seen.add(p.id);
-      } else if (p.pair && !seen.has(p.id)) {
-        const o = posts.find((x) => x.id === p.pair);
-        if (!o || seen.has(o.id)) continue;
-        const cPost = cutoutPost ? p : o;
-        const aPost = cPost === p ? o : p;
-        const cFile = (cPost.images || []).find((f) => !f.includes('/'));
-        const aFile = (aPost.images || []).find((f) => !f.includes('/'));
-        if (!cFile || !aFile) continue;
-        pairs.push({
-          cutout: { post: cPost.id, file: cFile, title: cPost.title },
-          asset: { post: aPost.id, file: aFile, title: aPost.title },
-        });
-        seen.add(p.id);
-        seen.add(o.id);
-      }
-    }
-    return pairs;
-  }
-
-  const pairHref = (end) => `#/post/${encodeURIComponent(end.post)}?img=${encodeURIComponent(end.file)}`;
-
-  /* Heroes show the 1400px display copy for finals; other files (posts
-     without a fin) keep the original, since their thumbs are tiny squares. */
-  const heroSrc = (post, file) =>
-    (isFin(file) || isMult(file)) ? thumbUrl(post, file) : imageUrl(post, file);
-
-  /* Rail mini: square mini- copy for finals, plain square thumb otherwise. */
-  const railSrc = (post, file) =>
-    (isFin(file) || isMult(file)) ? thumbUrl(post, `mini-${file}`) : thumbUrl(post, file);
-  const isRes = (file) => /^res-[a-z]/i.test(file);
-  const resLetter = (file) => (file.match(/^res-([a-z])/i) || [])[1]?.toUpperCase() || '';
-
-  /* The prompt itself: the first code fence in content.md, or the raw
-     content when there is no fence. */
-  const promptText = (md) => {
-    const m = md.match(/```[^\n]*\n([\s\S]*?)```/);
-    return (m ? m[1] : md).trim();
-  };
-
-  /* Resources = everything that isn't a fin/mult final: lettered and plain
-     root images plus all ref-folder images. */
-  const resourceCount = (p) => {
-    const root = p.images.filter((f) => !isFin(f) && !isMult(f)).length;
-    const refs = p.refs ? Object.values(p.refs).reduce((n, arr) => n + arr.length, 0) : 0;
-    return root + refs;
-  };
-
-  const resourceBadge = (p) => {
-    const n = resourceCount(p);
-    if (!n) return '';
-    const label = `${n} resource${n === 1 ? '' : 's'}`;
-    return `<span class="hero-badge" title="${label}" aria-label="${label}">${n}${ICONS.image}</span>`;
-  };
-
-  /* Card thumbnail area: a 2-column grid when the post has a "mult" final
-     set, otherwise the single first image (fin-first). */
-  function cardHero(p) {
-    const multFiles = p.images.filter(isMult);
-    if (multFiles.length >= 2) {
-      return `<div class="post-hero post-hero-multi">
-        <div class="post-hero-grid">${multFiles.slice(0, 4).map((img, i) =>
-          `<img loading="lazy" src="${heroSrc(p, img)}" alt="${escapeHtml(p.title)} image ${i + 1}">`
-        ).join('')}</div>
-        ${resourceBadge(p)}
-      </div>`;
-    }
-    if (!p.images.length) return '<div class="post-hero empty">text-only</div>';
-    const heroPos = /^\d{1,3}% \d{1,3}%$/.test(p.hero || '')
-      ? ` style="object-position:${p.hero}"` : '';
-    return `<div class="post-hero${isFin(p.images[0]) ? ' fin' : ''}">
-      <img loading="lazy" src="${heroSrc(p, p.images[0])}" alt="${escapeHtml(p.title)}"${heroPos}>
-      ${resourceBadge(p)}
-    </div>`;
-  }
-
-  const REF_SECTIONS = [
-    ['style-ref', 'Style refs'],
-    ['img-ref', 'Image refs'],
-    ['omni-ref', 'Omni refs'],
-  ];
-
-  const getSourceLabel = (postId) => {
-    const tpostId = postId.toLowerCase();
-    return tpostId.startsWith('gpt-') ? 'GPT' : tpostId.startsWith('mj-') ? 'MJ' : tpostId.startsWith('gem-') ? 'GEM' : '';
-  };
-
-  const authorLink = (handle) =>
-    `<a class="author-link" href="https://x.com/${encodeURIComponent(handle)}" target="_blank" rel="noopener">@${escapeHtml(handle)}</a>`;
-
-  const getLayout = () => {
-    try {
-      const v = localStorage.getItem('garden-layout');
-      return ['grid', 'masonry', 'prompts'].includes(v) ? v : 'list';
-    } catch { return 'list'; }
-  };
-
-  /* width/height attributes from build-time dims — the browser reserves the
-     image's aspect ratio before it loads, preventing layout shift. */
-  const dimAttrs = (dims, key) => {
-    const d = dims && dims[key];
-    return d ? ` width="${d[0]}" height="${d[1]}"` : '';
-  };
-
-  /* Newest-first order used for prev/next cycling in the post view. */
-  const postOrder = () =>
-    [...posts].sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
 
   /* ------------------------------------------- windowed list rendering */
 
@@ -323,79 +212,21 @@ import { syncNav } from './js/navChrome.js';
 
   /* --------------------------------------------------------------- state */
 
-  function readHash() {
-    const hash = location.hash.replace(/^#\/?/, '');
-    const [path, query] = hash.split('?');
-    const params = new URLSearchParams(query || '');
-    if (path.startsWith('post/')) {
-      return { view: 'post', id: decodeURIComponent(path.slice(5)) };
-    }
-    if (path === 'assets') return { view: 'assets' };
-    if (path === 'cutouts') return { view: 'assets' };
-    if (path === 'memes') return { view: 'memes' };
-    if (path === 'propaganda') return { view: 'propaganda' };
-    if (path === 'logos') return { view: 'propaganda' };
-    if (path === 'styles') return { view: 'styles' };
-    if (path.startsWith('style/')) {
-      return { view: 'style', id: decodeURIComponent(path.slice(6)) };
-    }
-    if (path === 'links') return { view: 'links' };
-    if (path === 'privacy') return { view: 'privacy' };
-    if (path !== '') return { view: '404' };
-    return {
-      view: 'list',
-      q: params.get('q') || '',
-      tag: params.get('tag') || '',
-      sort: params.get('sort') || 'date-desc',
-    };
-  }
-
   function writeListHash() {
-    const params = new URLSearchParams();
-    if (els.search.value) params.set('q', els.search.value);
-    if (els.tag.value) params.set('tag', els.tag.value);
-    if (els.sort.value !== 'date-desc') params.set('sort', els.sort.value);
-    const qs = params.toString();
-    const next = qs ? `#/?${qs}` : '#/';
+    const next = listHashFromControls({
+      q: els.search.value,
+      tag: els.tag.value,
+      sort: els.sort.value,
+    });
     if (location.hash !== next) history.replaceState(null, '', next);
     renderRoute();
   }
 
+
   /* ------------------------------------------------------------ filtering */
 
-  /* Identity labels from the naming pass — everything else counts as untagged. */
-  const IDENTITY_TAGS = new Set(['jimmy', 'lena', 'richard', 'richard-heart', 'helena', 'car', 'rhpepe']);
-  const isIdentityTagged = (p) => {
-    const tags = (p.tags || []).map((t) => String(t).toLowerCase());
-    if (tags.some((t) => IDENTITY_TAGS.has(t))) return true;
-    const title = String(p.title || '').toLowerCase();
-    return /\bjimmy\b|\blena\b|\brichard\b/.test(title);
-  };
+  const filteredPosts = (state) => filterPosts(posts, state);
 
-  function filteredPosts(state) {
-    const q = state.q.trim().toLowerCase();
-    let result = posts.filter((p) => {
-      if (state.tag === '__untagged__') {
-        if (isIdentityTagged(p)) return false;
-      } else if (state.tag && !p.tags.includes(state.tag)) {
-        return false;
-      }
-      if (q) {
-        const haystack = `${p.title}\n${p.content}`.toLowerCase();
-        if (!haystack.includes(q)) return false;
-      }
-      return true;
-    });
-
-    const cmp = {
-      'date-desc': (a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title),
-      'date-asc': (a, b) => a.date.localeCompare(b.date) || a.title.localeCompare(b.title),
-      'title-asc': (a, b) => a.title.localeCompare(b.title),
-      'title-desc': (a, b) => b.title.localeCompare(a.title),
-    }[state.sort] || ((a, b) => 0);
-
-    return result.sort(cmp);
-  }
 
   /* ------------------------------------------------------------ rendering */
 
