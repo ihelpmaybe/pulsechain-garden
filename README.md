@@ -29,9 +29,11 @@ Or manually create `content/<slug>/` with `title.md`, `tags.md`, `content.md` (p
 | Path | What |
 |---|---|
 | `content/` | Prompt posts + `links.json` + `prompt-of-day.json` |
-| `styles/` | Reusable Midjourney sref/profile/mood entries |
-| `data/` | Asset gallery images |
-| `app.js` / `styles.css` | Site shell (wrap, don’t reinvent) |
+| `styles/` (catalog) | Midjourney sref/profile/mood entries |
+| `styles/*.css` | Split site CSS (tokens, chrome, cards, views, overlays) |
+| `data/` | Asset gallery images (logos as WebP) |
+| `app.js` + `js/` | Modular SPA shell |
+| `LICENSE` | MIT |
 
 ## Brand
 
