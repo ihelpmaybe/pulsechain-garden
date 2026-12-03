@@ -44,3 +44,7 @@ Or manually create `content/<slug>/` with `title.md`, `tags.md`, `content.md` (p
 ## Updates
 
 **No silent upgrades.** Exact npm pins + intentional PRs. See [UPDATES.md](./UPDATES.md).
+
+## Follow-ups
+
+Asset/logo cleanup is deferred. See [NOTES.md](./NOTES.md). Active work is site structure.

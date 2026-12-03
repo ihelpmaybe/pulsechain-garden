@@ -250,17 +250,22 @@
 /* ------------------------------------------------------------------ footer */
 .footer {
   max-width: var(--app-mwidth);
-  /* was 1400px; now matches the app column */
   margin: 0 auto;
   padding: var(--sp-4) var(--sp-6) var(--sp-6);
-  text-align: center;
+  border-top: 1px solid var(--border);
 }
-
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2) var(--sp-4);
+  justify-content: center;
+  align-items: center;
+}
 .footer-link {
   color: var(--text-3);
   font-size: var(--fs-sm);
+  text-decoration: none;
 }
-
 .footer-link:hover {
   color: var(--text-2);
 }
