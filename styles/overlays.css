@@ -314,6 +314,13 @@
   font-size: var(--fs-xs);
 }
 
+/* Hub DonateFoot sits under the site footer; keep a clear seam. */
+#ihmb-footer {
+  max-width: var(--app-mwidth);
+  margin: 0 auto;
+  padding: 0 var(--sp-6) var(--sp-6);
+}
+
 /* --------------------------------------------------------------------- 404 */
 .notfound {
   text-align: center;
