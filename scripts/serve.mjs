@@ -1,10 +1,12 @@
 /** Serve the static Garden on IPv4 loopback. Usage: node scripts/serve.mjs */
+import { spawn } from 'node:child_process';
 import { createServer } from 'node:http';
 import { constants, realpath } from 'node:fs';
 import { lstat, open } from 'node:fs/promises';
 import path from 'node:path';
 import { pipeline } from 'node:stream/promises';
 import { promisify } from 'node:util';
+import { applySort } from './apply-sort.mjs';
 
 const canonicalPath = promisify(realpath.native);
 const root = await canonicalPath(path.resolve(import.meta.dirname, '..'));
@@ -74,8 +76,11 @@ async function serve(req, res) {
       !names.some(name => authority === name + ':' + port || (port === 80 && authority === name))) {
     return reply(res, 403, 'Forbidden');
   }
+  if (req.method === 'POST' && req.url.split('?')[0] === '/api/sort') {
+    return sortRequest(req, res);
+  }
   if (req.method !== 'GET' && req.method !== 'HEAD') {
-    res.setHeader('Allow', 'GET, HEAD');
+    res.setHeader('Allow', 'GET, HEAD, POST');
     return reply(res, 405, 'Method not allowed');
   }
   const asset = publicFile(req.url);
@@ -113,6 +118,33 @@ async function serve(req, res) {
     reply(res, 500, 'Preview unavailable');
   } finally {
     await handle?.close();
+  }
+}
+
+function rebuildManifest() {
+  return new Promise((resolve, reject) => {
+    const child = spawn(process.execPath, ['scripts/build-manifest.mjs'], { cwd: root });
+    child.on('error', reject);
+    child.on('exit', (code) => (code === 0 ? resolve() : reject(new Error('manifest failed'))));
+  });
+}
+
+async function sortRequest(req, res) {
+  try {
+    const chunks = [];
+    let size = 0;
+    for await (const chunk of req) {
+      size += chunk.length;
+      if (size > 100_000) return reply(res, 413, 'Too large');
+      chunks.push(chunk);
+    }
+    const body = JSON.parse(Buffer.concat(chunks).toString('utf8'));
+    await applySort(root, body);
+    await rebuildManifest();
+    res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8' });
+    res.end('{"ok":true}');
+  } catch (err) {
+    reply(res, 400, err.message || 'Sort failed');
   }
 }
 

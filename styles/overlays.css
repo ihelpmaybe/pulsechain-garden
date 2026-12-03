@@ -1,0 +1,462 @@
+/* ------------------------------------------------------------ content tree */
+.tree-modal {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal);
+  background: var(--overlay);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--sp-2);
+}
+
+.tree-modal[hidden] {
+  display: none;
+}
+
+.tree-panel {
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  width: min(720px, 100%);
+  height: 90vh;
+  display: flex;
+  overflow: hidden;
+  flex-direction: column;
+}
+
+.tree-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  padding: var(--sp-1) var(--sp-2);
+  border-bottom: 1px solid var(--border);
+}
+
+.tree-heading {
+  font-weight: 600;
+  font-size: var(--fs-lg);
+}
+
+.tree-body {
+  overflow: auto;
+  padding: var(--sp-4);
+  /* min-width: 540px; */
+  width: 100%;
+}
+
+.tree-graph {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-5);
+}
+
+.tree-group {
+  display: flex;
+  gap: 32px;
+  align-items: flex-start;
+}
+
+/* collapsed groups show just their tag chip */
+.tree-group.collapsed .tree-posts {
+  display: none;
+}
+
+.tree-count {
+  margin-left: var(--sp-1);
+  color: var(--text-3);
+  font-size: var(--fs-xs);
+}
+
+.tree-chevron {
+  margin-left: auto;
+  display: inline-flex;
+  color: var(--text-3);
+}
+
+/* merged: was declared twice */
+.tree-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  flex: 0 0 160px;
+  height: 26px;
+  padding: 0 var(--sp-2);
+  border: 1px solid var(--border-strong);
+  background: var(--bg);
+  font-size: var(--fs-sm);
+  font-family: var(--font-sans);
+  color: var(--text-2);
+  white-space: nowrap;
+  overflow: hidden;
+  position: relative;
+  z-index: 1;
+  cursor: pointer;
+}
+
+.tree-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 9999px;
+  flex: 0 0 auto;
+}
+
+.tree-posts {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1-5);
+  min-width: 0;
+}
+
+.tree-post {
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  padding: 2px var(--sp-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg);
+  color: var(--text);
+  font-size: var(--fs-md);
+}
+
+.tree-post:hover {
+  border-color: var(--border-strong);
+  text-decoration: none;
+}
+
+/* ---------------------------------------------------------------- lightbox */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-lightbox);
+  background: var(--lightbox-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lightbox[hidden] {
+  display: none;
+}
+
+.lightbox-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--sp-3) var(--sp-4);
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+
+.lightbox-counter {
+  color: var(--text-2);
+  font-size: var(--fs-md);
+}
+
+.lightbox-actions {
+  display: flex;
+  gap: var(--sp-2);
+}
+
+.lightbox-img {
+  max-width: calc(100vw - 120px);
+  max-height: calc(100vh - 120px);
+  object-fit: contain;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.lightbox-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: var(--fs-xl);
+  cursor: pointer;
+}
+
+.lightbox-nav:hover {
+  border-color: var(--border-strong);
+}
+
+.lightbox-nav.prev {
+  left: var(--sp-3);
+}
+
+.lightbox-nav.next {
+  right: var(--sp-3);
+}
+
+.lightbox-nav[disabled] {
+  opacity: 0.3;
+  cursor: default;
+}
+
+/* ------------------------------------------------------------------- links */
+.links-section {
+  margin-top: var(--sp-5);
+}
+
+.link-row {
+  position: relative;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  padding: var(--sp-1) 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.link-row:last-child {
+  border-bottom: none;
+}
+
+.link-row a {
+  white-space: nowrap;
+}
+
+.link-desc {
+  color: var(--text-2);
+  font-size: var(--fs-md);
+}
+
+/* ------------------------------------------------------------- back to top */
+.back-top {
+  position: fixed;
+  bottom: var(--sp-5);
+  right: var(--sp-5);
+  z-index: var(--z-sticky);
+  width: var(--input-h);
+  height: var(--input-h);
+  background: var(--bg-2);
+}
+
+.back-top[hidden] {
+  display: none;
+}
+
+/* ------------------------------------------------------------------ footer */
+.footer {
+  max-width: var(--app-mwidth);
+  /* was 1400px; now matches the app column */
+  margin: 0 auto;
+  padding: var(--sp-4) var(--sp-6) var(--sp-6);
+  text-align: center;
+}
+
+.footer-link {
+  color: var(--text-3);
+  font-size: var(--fs-sm);
+}
+
+.footer-link:hover {
+  color: var(--text-2);
+}
+
+/* --------------------------------------------------------------------- 404 */
+.notfound {
+  text-align: center;
+  padding: 64px 0;
+}
+
+.notfound-code {
+  font-family: 'Arial Black', Arial, sans-serif;
+  font-weight: 900;
+  font-style: italic;
+  font-size: 64px;
+  color: var(--brand);
+  line-height: 1;
+}
+
+.notfound-text {
+  color: var(--text-2);
+  margin: var(--sp-3) 0 var(--sp-5);
+}
+
+/* ------------------------------------------------------------------ mobile */
+
+@media (max-width: 840px) {
+  #app {
+    padding: var(--sp-1);
+  }
+
+  .topbar-row {
+    padding: var(--sp-2-5) var(--sp-4);
+    gap: var(--sp-2);
+  }
+
+  .search {
+    order: 3;
+    flex-basis: 100%;
+  }
+
+  .controls {
+    order: 4;
+    flex-basis: 100%;
+  }
+
+  .controls .select {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  /* prompts mode: title stacks above the prompt on narrow screens */
+  .prompt-row {
+    flex-wrap: wrap;
+  }
+
+  .prompt-row-title {
+    flex-basis: 100%;
+  }
+
+  /* no thumbnail rail on small screens */
+  .post-rail {
+    display: none;
+  }
+
+  .home-sticky {
+    margin: 0 calc(-1 * var(--sp-4)) var(--sp-3);
+    padding: 0 var(--sp-4);
+    /* padding: var(--sp-2) var(--sp-4); */
+  }
+
+  /* grid stays at least two-up even on small screens; shorter thumbnails
+     so half-width cards keep sane proportions */
+  .post-list.grid {
+    gap: var(--sp-2);
+  }
+
+  .post-card-grid .post-hero {
+    height: 180px;
+  }
+
+  .post-card-grid .post-meta {
+    padding: var(--sp-2);
+  }
+
+  .post-card-grid .post-meta .post-title {
+    font-size: var(--fs-sm);
+  }
+
+  .post-card-grid .post-meta .post-tags .tag {
+    padding: 0 2px;
+    height: 22px;
+  }
+
+  .list-tools {
+    flex-wrap: wrap;
+  }
+
+  .tree-group {
+    gap: var(--sp-5);
+  }
+
+  .tree-tag {
+    flex-basis: 110px;
+  }
+
+  .post-meta {
+    padding: var(--sp-1-5);
+  }
+
+  .post-card {
+    flex-direction: column;
+  }
+
+  .post-hero {
+    flex: none;
+    min-height: 0;
+    height: var(--post-height-short);
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .post-hero.empty {
+    height: 48px;
+  }
+
+  .potd {
+    flex-direction: column;
+  }
+
+  .post-images {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  }
+
+  .lightbox-img {
+    max-width: calc(100vw - 16px);
+    max-height: calc(100vh - 140px);
+  }
+
+  .lightbox-nav.prev {
+    left: var(--sp-2);
+    top: auto;
+    bottom: var(--sp-3);
+    transform: none;
+  }
+
+  .lightbox-nav.next {
+    right: var(--sp-2);
+    top: auto;
+    bottom: var(--sp-3);
+    transform: none;
+  }
+
+  .social {
+    display: none;
+  }
+
+  .post-view {
+    padding: var(--sp-1-5);
+  }
+}
+@media (max-width: 540px) {
+.topbar-row {
+    padding: var(--sp-2-5) var(--sp-1);
+    gap: var(--sp-1);
+  }
+
+  .brand {
+    font-size: var(--fs-md);
+    gap:var(--sp-1);
+  }
+
+  .nav-link {
+    padding: 0 var(--sp-1);
+  }
+  .count {
+    display:none;
+  }
+
+  .home-sticky .home-controls {
+    margin-bottom: 0;
+  }
+
+  /* keep the 44-char address on one line at phone widths */
+  .donate-addr,
+  .donate-link {
+    font-size: var(--fs-xs);
+  }
+
+  .donate-addr {
+    padding: var(--sp-1-5);
+  }
+}
+
+@media (max-width: 400px) {
+  .brand {
+    display:none;
+  }
+}

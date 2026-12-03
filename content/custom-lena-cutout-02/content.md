@@ -1,0 +1,3 @@
+## Result
+
+Lena. Cutout is the face. Original stays in the corner.

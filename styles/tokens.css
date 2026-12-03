@@ -1,0 +1,256 @@
+/* =============================================================================
+   GARDEN theme system — Geist bones (1px borders, 6px radius, 4px spacing
+   scale, no animations, no transitions, no shadows, no gradients).
+   Texture lives only on the page background; every component sits on a solid
+   surface so nothing impedes reading.
+
+   THEME PLUGIN
+   ─ Structural tokens (spacing, radius, type, z-index, layout) are
+     theme-independent and live in :root below.
+   ─ Color tokens live in [data-theme] blocks. "garden" is also declared on
+     :root, so no attribute is needed for the default look.
+   ─ Switch themes with <html data-theme="iris"> or <html data-theme="paper">.
+   ─ Add a theme: copy any [data-theme] block, rename, change values. Every
+     color in the stylesheet resolves through these tokens — nothing else
+     needs editing.
+============================================================================= */
+/* ------------------------------------------------- structural tokens */
+:root {
+  /* layout */
+  --app-mwidth: 1340px;
+  --topbar-h: 52px;
+  /* --topbar-h: 61px; */
+  --hero-thumb: 50%;
+  --post-height: 280px;
+  --list-post-height: 300px;
+  --post-height-short: 200px;
+  --rail-w: 64px;
+  --rail-thumb: 50px;
+  --card-thumb: 56px;
+  /* 4px spacing scale (half-steps kept for the existing 6/10px rhythm) */
+  --sp-1: 4px;
+  --sp-1-5: 6px;
+  --sp-2: 8px;
+  --sp-2-5: 10px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  /* radii */
+  --radius-xs: 3px;
+  --radius-sm: 4px;
+  --radius: 0;
+  /* --radius: 6px; */
+  /* control heights */
+  --ctl-h-sm: 26px;
+  --ctl-h: 32px;
+  --input-h: 30px;
+  /* type scale */
+  --fs-2xs: 10px;
+  --fs-xs: 11px;
+  --fs-sm: 12px;
+  --fs-md: 13px;
+  --fs-base: 14px;
+  --fs-lg: 15px;
+  --fs-xl: 16px;
+  --fs-title: 24px;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", "Segoe UI Mono", Consolas, "Liberation Mono", monospace;
+  /* z-index scale */
+  --z-sticky: 90;
+  --z-topbar: 100;
+  --z-modal: 150;
+  --z-lightbox: 200;
+}
+
+/* ------------------------------------------------- theme: garden (default)
+   PulseChain night garden — deep greens, teal brand, soft violet links. */
+:root,
+[data-theme="garden"] {
+  color-scheme: dark;
+  --page-bg: #000;
+  --bg: #04100a;
+  --bg-2: #071a10;
+  --bg-3: #0b2417;
+  --border: #17402a;
+  --border-strong: #26663f;
+  --text: #e9f5ec;
+  --text-2: #93cf9f;
+  --text-3: #5f9e6d;
+  --accent: #96a8ff;
+  --on-accent: #1b1436;
+  --brand: #00e5a8;
+  --brand-hover: #00c491;
+  --brand-dark: #007a58;
+  --on-brand: #02140c;
+  --danger: #f43b52;
+  --type-profile: #ffae00;
+  --type-mood: #3ddc5a;
+  --overlay: rgba(0, 0, 0, 0.8);
+  --lightbox-bg: rgba(0, 0, 0, 0.92);
+  --scroll-thumb: #3a3d42;
+  --scroll-thumb-hover: #40464f;
+  --scroll-thumb-active: #747981;
+  --scroll-track: #b1b4b4;
+  --scroll-track-hover: #9b9ea1;
+  --scroll-track-active: #cbd5e1;
+  /* halftone grain: tiled SVG dots, tinted per theme */
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Ccircle cx='2' cy='2' r='1' fill='%23134422' fill-opacity='0.55'/%3E%3Ccircle cx='6' cy='6' r='1' fill='%23134422' fill-opacity='0.35'/%3E%3C/svg%3E");
+  --select-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 16 16'%3E%3Cpath d='M4 6l4 4 4-4' stroke='%23a1a1a1' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");
+}
+
+/* ------------------------------------------------- theme: iris
+   Midnight indigo — periwinkle takes over the brand role, mint links. */
+[data-theme="iris"] {
+  color-scheme: dark;
+  --page-bg: #010208;
+  --bg: #070812;
+  --bg-2: #0b0d1d;
+  --bg-3: #121530;
+  --border: #1e2350;
+  --border-strong: #333c86;
+  --text: #ecedfb;
+  --text-2: #a9b0e8;
+  --text-3: #6f77b8;
+  --accent: #7ee2a8;
+  --on-accent: #04170c;
+  --brand: #8fa0ff;
+  --brand-hover: #7688f0;
+  --on-brand: #10142e;
+  --danger: #f4526a;
+  --type-profile: #ffc247;
+  --type-mood: #58e07e;
+  --overlay: rgba(2, 3, 12, 0.82);
+  --lightbox-bg: rgba(2, 3, 12, 0.93);
+  --scroll-thumb: #383e5e;
+  --scroll-thumb-hover: #434a70;
+  --scroll-thumb-active: #6a72a3;
+  --scroll-track: #aab0c9;
+  --scroll-track-hover: #969db8;
+  --scroll-track-active: #c9d0e8;
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Ccircle cx='2' cy='2' r='1' fill='%231c2566' fill-opacity='0.55'/%3E%3Ccircle cx='6' cy='6' r='1' fill='%231c2566' fill-opacity='0.35'/%3E%3C/svg%3E");
+  --select-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 16 16'%3E%3Cpath d='M4 6l4 4 4-4' stroke='%23a1a1a1' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");
+}
+
+/* ------------------------------------------------- theme: paper
+   Vintage botanical print — cream stock, ink greens, letterpress red. */
+[data-theme="paper"] {
+  color-scheme: light;
+  --page-bg: #d9d2bd;
+  --bg: #efe9d8;
+  --bg-2: #f7f2e4;
+  --bg-3: #e5ddc6;
+  --border: #d0c5a4;
+  --border-strong: #a99b72;
+  --text: #23301f;
+  --text-2: #4e6547;
+  --text-3: #7c8f74;
+  --accent: #4353c4;
+  --on-accent: #f2f1fc;
+  --brand: #c31f36;
+  --brand-hover: #a41226;
+  --on-brand: #fdf7ee;
+  --danger: var(--brand);
+  --type-profile: #b57900;
+  --type-mood: #1f8d3c;
+  --overlay: rgba(43, 38, 22, 0.6);
+  --lightbox-bg: rgba(32, 28, 15, 0.9);
+  --scroll-thumb: #8a8168;
+  --scroll-thumb-hover: #6f684f;
+  --scroll-thumb-active: #57503a;
+  --scroll-track: #ddd5bd;
+  --scroll-track-hover: #d2c9ad;
+  --scroll-track-active: #e8e1cc;
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Ccircle cx='2' cy='2' r='1' fill='%23a2946f' fill-opacity='0.5'/%3E%3Ccircle cx='6' cy='6' r='1' fill='%23a2946f' fill-opacity='0.3'/%3E%3C/svg%3E");
+  --select-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 16 16'%3E%3Cpath d='M4 6l4 4 4-4' stroke='%23554e3e' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");
+}
+
+/* ------------------------------------------------------------------- reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  /* modern browsers; "2px" is invalid for scrollbar-width, so: thin */
+  scrollbar-width: thin;
+  scrollbar-color: var(--scroll-thumb) transparent;
+}
+
+/* legacy WebKit scrollbars */
+*::-webkit-scrollbar {
+  width: 2px;
+  height: 4px;
+}
+
+*::-webkit-scrollbar-track {
+  background-color: var(--scroll-track);
+  border-radius: var(--radius-xs);
+}
+
+*::-webkit-scrollbar-track:hover {
+  background-color: var(--scroll-track-hover);
+}
+
+*::-webkit-scrollbar-track:active {
+  background-color: var(--scroll-track-active);
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: var(--scroll-thumb);
+  border-radius: var(--radius-xs);
+  min-height: 40px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: var(--scroll-thumb-hover);
+}
+
+*::-webkit-scrollbar-thumb:active {
+  background-color: var(--scroll-thumb-active);
+}
+
+*::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* stable gutter so the scrollbar appearing/disappearing never shifts layout */
+html {
+  background: var(--bg);
+  scrollbar-gutter: stable;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--fs-base);
+  line-height: 1.6;
+  color: var(--text);
+  background-color: var(--page-bg);
+  background-image: var(--grain);
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+::selection {
+  background: var(--brand);
+  color: var(--on-brand);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+

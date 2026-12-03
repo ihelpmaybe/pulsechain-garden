@@ -2,3 +2,9 @@ node_modules/
 .claude/
 demos/
 temptemp.js
+tmp-*.json
+scripts/_hell_*.py
+scripts/_extract_*.py
+scripts/_slim_*.py
+scripts/_linecounts.py
+scripts/_garden_hell_check.py

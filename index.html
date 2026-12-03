@@ -4,10 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#000">
   <title>PULSECHAIN GARDEN</title>
   <meta name="description" content="PULSECHAIN GARDEN — image &amp; video prompts for Richard Heart, HEX, and PulseChain.">
+  <style>html,body{background:#000}</style>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2300e5a8'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/chrome.css">
+  <link rel="stylesheet" href="styles/cards.css">
+  <link rel="stylesheet" href="styles/views.css">
+  <link rel="stylesheet" href="styles/overlays.css">
 </head>
 <body>
   <header class="topbar" id="topbar">
@@ -21,9 +27,10 @@
         </svg>
       </a>
       <nav class="site-nav">
-        <a class="nav-link" href="#/" data-nav="list">Home</a>
+        <a class="nav-link" href="#/post/custom-image-class-1" data-nav="class">Class</a>
+        <a class="nav-link" href="#/" data-nav="list">Recipes</a>
+        <a class="nav-link" href="#/assets" data-nav="assets">Plates</a>
         <a class="nav-link" href="#/styles" data-nav="styles">Styles</a>
-        <a class="nav-link" href="#/assets" data-nav="assets">Assets</a>
         <a class="nav-link" href="#/memes" data-nav="memes">Memes</a>
         <a class="nav-link" href="#/propaganda" data-nav="propaganda">Propaganda</a>
         <a class="nav-link" href="#/links" data-nav="links">Links</a>
@@ -96,6 +103,6 @@
     <button class="lightbox-nav next" id="lb-next" aria-label="Next image">&#8594;</button>
   </div>
 
-  <script src="app.js"></script>
+  <script type="module" src="app.js"></script>
 </body>
 </html>
