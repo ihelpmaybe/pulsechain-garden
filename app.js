@@ -10,6 +10,7 @@ import {
 import { renderMarkdown } from './js/markdown.js';
 import { setHTML, appendHTML, flashButton as flashButtonDom } from './js/dom.js';
 import { createViews } from './js/views.js';
+import { syncNav } from './js/navChrome.js';
 
 (() => {
   'use strict';
@@ -490,15 +491,7 @@ import { createViews } from './js/views.js';
     pager = null; // stale pagers must not append into detached nodes
     closeLightbox();
     closeTree();
-    const navFor = state.view === 'post' && state.id === 'custom-image-class-1' ? 'class'
-      : (state.view === 'assets' || state.view === 'memes' || state.view === 'cutouts' || state.view === 'propaganda' || state.view === 'logos') ? state.view
-      : (state.view === 'styles' || state.view === 'style') ? 'styles'
-      : state.view === 'links' ? 'links'
-      : (state.view === 'list' || state.view === 'post') ? 'list' : '';
-    document.querySelectorAll('.nav-link').forEach((a) => {
-      a.classList.toggle('active', a.getAttribute('data-nav') === navFor);
-    });
-    document.body.classList.toggle('assets-page', state.view !== 'list' && state.view !== 'post');
+    syncNav(state);
     if (state.view === 'post') {
       renderPost(state.id);
     } else if (state.view === 'assets' || state.view === 'memes' || state.view === 'cutouts' || state.view === 'propaganda' || state.view === 'logos') {
@@ -526,6 +519,9 @@ import { createViews } from './js/views.js';
       renderList(state);
     }
     placeScroll(sameView, yBefore);
+    if (!sameView) {
+      try { app.focus({ preventScroll: true }); } catch { /* ignore */ }
+    }
     trackPageview();
   }
 
@@ -573,15 +569,6 @@ import { createViews } from './js/views.js';
     tags.forEach((t, i) => { map[t] = TAG_COLORS[i % TAG_COLORS.length]; });
     return map;
   }
-
-  /* Groups posts under their primary (first) tag; each group's tag chip
-     toggles its post list. */
-
-
-  /* ------------------------------------------------------------- lightbox */
-
-
-
 
   /* --------------------------------------------------------------- events */
 

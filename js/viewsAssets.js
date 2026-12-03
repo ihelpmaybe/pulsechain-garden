@@ -1,11 +1,9 @@
 /** Garden SPA views — Assets. */
 
-export function createAssetsViews(getEnv) {
-  const env = () => getEnv();
+import { makeUse } from './viewKit.js';
 
-  function use() {
-    return env();
-  }
+export function createAssetsViews(getEnv) {
+  const use = makeUse(getEnv);
 
   function renderAssets(mode) {
     const e = use();

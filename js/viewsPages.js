@@ -1,11 +1,9 @@
 /** Garden SPA views — Pages. */
 
-export function createPagesViews(getEnv) {
-  const env = () => getEnv();
+import { makeUse } from './viewKit.js';
 
-  function use() {
-    return env();
-  }
+export function createPagesViews(getEnv) {
+  const use = makeUse(getEnv);
 
   function renderStyles() {
     const e = use();

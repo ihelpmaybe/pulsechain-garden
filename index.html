@@ -24,8 +24,13 @@
   <link rel="stylesheet" href="styles/cards.css">
   <link rel="stylesheet" href="styles/views.css">
   <link rel="stylesheet" href="styles/overlays.css">
+  <link rel="modulepreload" href="app.js">
+  <link rel="modulepreload" href="js/views.js">
+  <link rel="modulepreload" href="js/helpers.js">
+  <link rel="modulepreload" href="js/dom.js">
 </head>
 <body>
+  <a class="skip-link" href="#app">Skip to content</a>
   <header class="topbar" id="topbar">
     <div class="topbar-row">
       <a class="brand" href="#/" aria-label="PULSECHAIN GARDEN — all posts">
@@ -73,12 +78,21 @@
     </div>
   </header>
 
-  <main id="app">
-    <div class="status" id="status">Loading…</div>
+  <main id="app" tabindex="-1">
+    <div class="status status-boot" id="status" role="status" aria-live="polite">
+      <span class="status-boot-label">Loading garden…</span>
+      <span class="status-boot-bar" aria-hidden="true"></span>
+    </div>
   </main>
 
   <footer class="footer">
-    <a class="footer-link" href="#/privacy">Privacy</a>
+    <nav class="footer-nav" aria-label="Site">
+      <a class="footer-link" href="#/">Recipes</a>
+      <a class="footer-link" href="#/assets">Plates</a>
+      <a class="footer-link" href="#/links">Links</a>
+      <a class="footer-link" href="#/privacy">Privacy</a>
+      <a class="footer-link" href="https://github.com/ihelpmaybe/pulsechain-garden" target="_blank" rel="noopener">GitHub</a>
+    </nav>
   </footer>
 
   <button class="btn btn-icon back-top" id="back-top" hidden aria-label="Back to top" title="Back to top">
