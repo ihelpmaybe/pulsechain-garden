@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T03:14:00.683Z",
+  "generated": "2026-12-03T03:49:11.225Z",
   "posts": [
     {
       "id": "burberry-check-cap",
@@ -9001,9 +9001,9 @@
       "hash": "b5f7a96a386116ee224ffdc96f81d5110164b616c49223d0d807f3e711399e65"
     },
     {
-      "file": "logos/hex-trezor.png",
+      "file": "logos/hex-trezor.webp",
       "category": "logos",
-      "hash": "f5f9a69efe34031516630179d7f7cf2d160b0b53665ecc7ca6968cb3c297a7c3"
+      "hash": "eef77a22b3b010c3c6365a85b08753335c205cebccfe14f6cc45b0c96d7b6154"
     },
     {
       "file": "logos/hex-wordmark-black.webp",
@@ -9011,19 +9011,19 @@
       "hash": "bf33221686ba1848babddfc149b3eae715acedfb1b4406d5f6d388dc2e378733"
     },
     {
-      "file": "logos/hex-wordmark.png",
+      "file": "logos/hex-wordmark.webp",
       "category": "logos",
-      "hash": "e7fcfd7fcf9ab489be07ba341149f83e1e69fc68bcf15ab379221c3643793a68"
+      "hash": "abd855047abfda828953e5d9327fe616033889699903736d25936621e0fc1a09"
     },
     {
-      "file": "logos/hex.png",
+      "file": "logos/hex.webp",
       "category": "logos",
-      "hash": "136108eb1c00b56b92e9799d5b47e4d5a481a14fff57be768d018c4ecb460f4d"
+      "hash": "7372ca5beb280764d93f2909ff8f66a1d5b2c9e4ceb70ba9d213a2623847a8a0"
     },
     {
-      "file": "logos/inc.png",
+      "file": "logos/inc.webp",
       "category": "logos",
-      "hash": "7889e1833cd7aa7813e7257653c88bdb19ce2be5ab8f585bcdab5e8143c98e23"
+      "hash": "939bc4facd99fc965823feb15e45681b425720b4dbfad0136737d205a6d04f52"
     },
     {
       "file": "logos/plsx-coin.webp",
@@ -9031,9 +9031,9 @@
       "hash": "5e2365216710e826ed18342f8a564e80532f333fa87c0dec0908b3565aa9ecf2"
     },
     {
-      "file": "logos/provex.png",
+      "file": "logos/provex.webp",
       "category": "logos",
-      "hash": "e95deca4fbd8c8428d536f2052ebb50d5b6b51a3dadf9775af742b6176414d58"
+      "hash": "47756d276acbbb2d9068a56d59d55cc455bf411824597c6fdc503be2d23561ec"
     },
     {
       "file": "logos/pulse-mark.webp",
@@ -9041,14 +9041,14 @@
       "hash": "8a75eb64cd690ab0e3d688405af252e6e5c36d48a9f61a16af947e194004dec2"
     },
     {
-      "file": "logos/pulsechain-wordmark.png",
+      "file": "logos/pulsechain-wordmark.webp",
       "category": "logos",
-      "hash": "40d27d0bbace7715b071b23b7e2c1ed49ca17afcaa9ab54a3199626e4b1b0d4b"
+      "hash": "72cf6e96c5b3f3c5afbd873842a028c3e17bbb9a9df0216d6a414e3cf7af40c6"
     },
     {
-      "file": "logos/pulsechain.png",
+      "file": "logos/pulsechain.webp",
       "category": "logos",
-      "hash": "cb6078651337a137253f3890fa9b8305f2581b6da0e75644cab8276543e43590"
+      "hash": "26eb324debb212a05647115218fbc9420531f1894eaa654515c978f3139aff22"
     },
     {
       "file": "logos/pulsex-profile.webp",
@@ -9061,9 +9061,9 @@
       "hash": "127652e462b85bb27f121512a0a29773a6af7aff9a62714195fd3ff6b2a5a5ad"
     },
     {
-      "file": "logos/pulsex-trezor.png",
+      "file": "logos/pulsex-trezor.webp",
       "category": "logos",
-      "hash": "6f2430898e262e56909361bec72af00ec2c866da91b66b5cdd02b7fd760b7751"
+      "hash": "636ec287d7c1ead3b1181f446a6f6f77acd0e4eab9f99c09900847f9f3d85720"
     },
     {
       "file": "logos/pulsex-wordmark-black.webp",
@@ -9071,14 +9071,14 @@
       "hash": "2fb345f6f9b5bb15dd31760a26d4f2dda5462f70b080b802deacd63a726dc6d2"
     },
     {
-      "file": "logos/pulsex-wordmark.png",
+      "file": "logos/pulsex-wordmark.webp",
       "category": "logos",
-      "hash": "f198c3566b749e805ea0a059751a0dd93768c71024866f3edb5bd15cbe878e84"
+      "hash": "a1cae510f9be4d900d059ca9f400d3ed73515bd8b66f010a9114e0a0983fd27a"
     },
     {
-      "file": "logos/pulsex.png",
+      "file": "logos/pulsex.webp",
       "category": "logos",
-      "hash": "af949a022499d8d549f87356120eab01e578a8fd6a284a8434d5903fdd4cf18c"
+      "hash": "d09d0161c5dc39c82c19ff5fcfb0489c3cecf863b2d5246a9b570fe4b4018bbc"
     },
     {
       "file": "memes/img-02.webp",
@@ -9200,7 +9200,7 @@
       2048,
       435
     ],
-    "logos/hex-trezor.png": [
+    "logos/hex-trezor.webp": [
       144,
       144
     ],
@@ -9208,15 +9208,15 @@
       2048,
       448
     ],
-    "logos/hex-wordmark.png": [
+    "logos/hex-wordmark.webp": [
       2000,
       438
     ],
-    "logos/hex.png": [
+    "logos/hex.webp": [
       1400,
       1227
     ],
-    "logos/inc.png": [
+    "logos/inc.webp": [
       250,
       250
     ],
@@ -9224,7 +9224,7 @@
       2048,
       2048
     ],
-    "logos/provex.png": [
+    "logos/provex.webp": [
       320,
       320
     ],
@@ -9232,11 +9232,11 @@
       250,
       250
     ],
-    "logos/pulsechain-wordmark.png": [
+    "logos/pulsechain-wordmark.webp": [
       2000,
       310
     ],
-    "logos/pulsechain.png": [
+    "logos/pulsechain.webp": [
       1400,
       1300
     ],
@@ -9248,7 +9248,7 @@
       2048,
       683
     ],
-    "logos/pulsex-trezor.png": [
+    "logos/pulsex-trezor.webp": [
       144,
       144
     ],
@@ -9256,11 +9256,11 @@
       2048,
       721
     ],
-    "logos/pulsex-wordmark.png": [
+    "logos/pulsex-wordmark.webp": [
       2000,
       705
     ],
-    "logos/pulsex.png": [
+    "logos/pulsex.webp": [
       1400,
       1664
     ],

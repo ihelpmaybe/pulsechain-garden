@@ -56,8 +56,7 @@
     <a id="home" href="/">Back to GARDEN</a>
   </div>
   <script>
-    // On github.io project pages the site root is /<repo>/; on the custom
-    // domain (groypergarden.com) the root is simply /.
+    // Project Pages live under /<repo>/; a custom apex domain uses /.
     if (/\.github\.io$/.test(location.hostname)) {
       var seg = location.pathname.split('/')[1];
       if (seg) document.getElementById('home').href = '/' + seg + '/';

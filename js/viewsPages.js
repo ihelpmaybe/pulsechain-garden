@@ -187,8 +187,10 @@ export function createPagesViews(getEnv) {
         <p>Image downloads, zip bundling, and copy-to-clipboard all happen
         entirely in your browser. Nothing is uploaded anywhere.</p>
         <h2>External links</h2>
-        <p>Links to X and other sites are third-party and use their own
+        <p>Links to X, GitHub, and other sites are third-party and use their own
         privacy policies.</p>
+        <h2>Not financial advice</h2>
+        <p>Prompts and images here are creative tools, not investment advice.</p>
       </div>
     </div>`);
   document.title = 'Privacy — PULSECHAIN GARDEN';
