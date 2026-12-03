@@ -1,7 +1,7 @@
 /** Topbar nav + body page-class sync from the current route state. */
 
 export function syncNav(state) {
-  const navFor = state.view === 'post' && state.id === 'custom-image-class-1' ? 'class'
+  const navFor = state.view === 'class' ? 'class'
     : (state.view === 'assets' || state.view === 'memes' || state.view === 'cutouts'
       || state.view === 'propaganda' || state.view === 'logos') ? state.view
     : (state.view === 'styles' || state.view === 'style') ? 'styles'
@@ -16,7 +16,7 @@ export function syncNav(state) {
     else a.removeAttribute('aria-current');
   });
 
-  const gallery = state.view !== 'list' && state.view !== 'post'
+  const gallery = state.view !== 'list' && state.view !== 'post' && state.view !== 'class'
     && state.view !== 'privacy' && state.view !== '404';
   document.body.classList.toggle('assets-page', gallery);
   document.body.dataset.view = state.view || 'list';

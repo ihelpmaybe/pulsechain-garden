@@ -14,6 +14,7 @@ import { syncNav } from './js/navChrome.js';
 import { readHash, listHashFromControls } from './js/hash.js';
 import { createPostCards } from './js/postCards.js';
 import { filteredPosts as filterPosts, isIdentityTagged } from './js/filters.js';
+import { CLASS_POST_ID } from './js/routes.js';
 
 (() => {
   'use strict';
@@ -67,7 +68,8 @@ import { filteredPosts as filterPosts, isIdentityTagged } from './js/filters.js'
     getSourceLabel, authorLink, postOrder,
   } = cards;
 
-  const views = createViews(() => ({
+  let views;
+  views = createViews(() => ({
     app, posts, styles, assets, els, setHTML, escapeHtml, formatDate,
     imageUrl, thumbUrl, isFin, isMult, ICONS, downloadIconBtn, copyIconBtn,
     MARK_NAMES, brandOf, renderMarkdown, flashButton, copyImage,
@@ -77,6 +79,9 @@ import { filteredPosts as filterPosts, isIdentityTagged } from './js/filters.js'
     SOL_ADDRESS, SOL_PROFILE_URL, styleCode, codeChip, typeBadge,
     assetUrl, assetCatLabel, sortAssetCats, ASSET_CAT_LABEL, ASSET_TAG_SKIP,
     STYLE_TYPE_META, tagColorMap, trackPageview,
+    openLightbox: (i) => views.openLightbox(i),
+    updateLightbox: () => views.updateLightbox(),
+    closeLightbox: () => views.closeLightbox(),
     // mutable state (live refs via getter object rebuilt each call)
     get styleTypeFilter() { return styleTypeFilter; },
     set styleTypeFilter(v) { styleTypeFilter = v; },
@@ -323,7 +328,9 @@ import { filteredPosts as filterPosts, isIdentityTagged } from './js/filters.js'
     closeLightbox();
     closeTree();
     syncNav(state);
-    if (state.view === 'post') {
+    if (state.view === 'class') {
+      renderPost(CLASS_POST_ID, { lesson: true });
+    } else if (state.view === 'post') {
       renderPost(state.id);
     } else if (state.view === 'assets' || state.view === 'memes' || state.view === 'cutouts' || state.view === 'propaganda' || state.view === 'logos') {
       if (state.view !== galleryMode) {

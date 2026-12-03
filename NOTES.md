@@ -18,10 +18,12 @@ When we reopen assets:
 Peak the SPA shell: modules, CSS layers, routing chrome, load UX — not asset diet.
 
 Done recently:
-- `js/hash.js`, `js/postCards.js`, `js/filters.js`, `js/navChrome.js`, `js/viewKit.js`
-- `app.js` is wire + events (~700 lines), not the whole SPA
+- `js/hash.js`, `js/postCards.js`, `js/filters.js`, `js/navChrome.js`, `js/viewKit.js`, `js/routes.js`
+- Class is `#/class` (nav + footer), lesson chrome on that route
+- View peel leaks fixed (`PAGE_SIZE`, `REF_SECTIONS`, `isIdentityTagged`, `openLightbox`, dead `save()`)
+- Empty states + scrollable mobile nav
+- `app.js` is wire + events, not the whole SPA
 
 Still open:
-- Slim view env destructure spam in `viewsPosts` / `viewsAssets` / `viewsPages`
-- Class as a first-class route (not a special-cased post id)
+- Further slim mega-destructure in `viewsAssets` / `viewsPages` (posts already slim)
 - Theme switcher UI for iris/paper tokens
