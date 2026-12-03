@@ -270,6 +270,50 @@
   color: var(--text-2);
 }
 
+.footer-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-3) var(--sp-5);
+  justify-content: center;
+  align-items: center;
+  margin-top: var(--sp-3);
+}
+
+.theme-switch {
+  display: inline-flex;
+  gap: 2px;
+  border: 1px solid var(--border);
+  background: var(--bg-3);
+}
+
+.theme-btn {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--text-3);
+  font: inherit;
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  height: 26px;
+  padding: 0 var(--sp-2-5);
+  cursor: pointer;
+}
+
+.theme-btn:hover {
+  color: var(--text);
+}
+
+.theme-btn.active {
+  color: var(--text);
+  background: var(--border);
+}
+
+.footer-disclaimer {
+  margin: 0;
+  color: var(--text-3);
+  font-size: var(--fs-xs);
+}
+
 /* --------------------------------------------------------------------- 404 */
 .notfound {
   text-align: center;

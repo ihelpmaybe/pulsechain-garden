@@ -15,6 +15,7 @@ import { readHash, listHashFromControls } from './js/hash.js';
 import { createPostCards } from './js/postCards.js';
 import { filteredPosts as filterPosts, isIdentityTagged } from './js/filters.js';
 import { CLASS_POST_ID } from './js/routes.js';
+import { wireThemeControls } from './js/theme.js';
 
 (() => {
   'use strict';
@@ -262,9 +263,6 @@ import { CLASS_POST_ID } from './js/routes.js';
     const ib = ASSET_CAT_ORDER.indexOf(b);
     return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib) || a.localeCompare(b);
   });
-
-  const MEME_CATS = new Set(['memes', 'bulk', 'batch']);
-
 
   /* ---------------------------------------------------------- style catalog */
 
@@ -658,6 +656,7 @@ import { CLASS_POST_ID } from './js/routes.js';
   /* ----------------------------------------------------------------- init */
 
   async function init() {
+    wireThemeControls(document);
     try {
       const [manifestRes, potdRes, linksRes] = await Promise.all([
         fetch('content/manifest.json'),

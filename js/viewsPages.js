@@ -8,15 +8,7 @@ export function createPagesViews(getEnv) {
   function renderStyles() {
     const e = use();
     const {
-      app, posts, styles, assets, els, setHTML, escapeHtml, formatDate,
-      imageUrl, thumbUrl, isFin, isMult, ICONS, downloadIconBtn, copyIconBtn,
-      MARK_NAMES, brandOf, renderMarkdown, flashButton, copyImage,
-      tagPill, cardHero, authorLink, getLayout, dimAttrs, postOrder, setupPager,
-      filteredPosts, imagePairs, pairHref, heroSrc, railSrc, isRes, resLetter,
-      promptText, resourceCount, resourceBadge, getSourceLabel, pickPromptOfDay,
-      SOL_ADDRESS, SOL_PROFILE_URL, styleCode, codeChip, typeBadge,
-      assetUrl, assetCatLabel, sortAssetCats, ASSET_CAT_LABEL, ASSET_TAG_SKIP,
-      STYLE_TYPE_META, tagColorMap, trackPageview, picked,
+      app, styles, setHTML, escapeHtml, tagPill, dimAttrs, typeBadge, codeChip,
     } = e;
   const list = e.styleTypeFilter ? styles.filter((s) => s.type === e.styleTypeFilter) : styles;
   const typeButtons = [['', 'All'], ['sref', 'Srefs'], ['profile', 'Profiles'], ['mood', 'Moodboards']]
@@ -60,15 +52,9 @@ export function createPagesViews(getEnv) {
   function renderStyle(id) {
     const e = use();
     const {
-      app, posts, styles, assets, els, setHTML, escapeHtml, formatDate,
-      imageUrl, thumbUrl, isFin, isMult, ICONS, downloadIconBtn, copyIconBtn,
-      MARK_NAMES, brandOf, renderMarkdown, flashButton, copyImage,
-      tagPill, cardHero, authorLink, getLayout, dimAttrs, postOrder, setupPager,
-      filteredPosts, imagePairs, pairHref, heroSrc, railSrc, isRes, resLetter,
-      promptText, resourceCount, resourceBadge, getSourceLabel, pickPromptOfDay,
-      SOL_ADDRESS, SOL_PROFILE_URL, styleCode, codeChip, typeBadge,
-      assetUrl, assetCatLabel, sortAssetCats, ASSET_CAT_LABEL, ASSET_TAG_SKIP,
-      STYLE_TYPE_META, tagColorMap, trackPageview, picked,
+      app, posts, styles, setHTML, escapeHtml, formatDate, isFin,
+      downloadIconBtn, copyIconBtn, tagPill, dimAttrs, renderMarkdown,
+      typeBadge, codeChip,
     } = e;
   const s = styles.find((x) => x.id === id);
   if (!s) { render404(); return; }
@@ -123,15 +109,7 @@ export function createPagesViews(getEnv) {
   function renderLinks() {
     const e = use();
     const {
-      app, posts, styles, assets, els, setHTML, escapeHtml, formatDate,
-      imageUrl, thumbUrl, isFin, isMult, ICONS, downloadIconBtn, copyIconBtn,
-      MARK_NAMES, brandOf, renderMarkdown, flashButton, copyImage,
-      tagPill, cardHero, authorLink, getLayout, dimAttrs, postOrder, setupPager,
-      filteredPosts, imagePairs, pairHref, heroSrc, railSrc, isRes, resLetter,
-      promptText, resourceCount, resourceBadge, getSourceLabel, pickPromptOfDay,
-      SOL_ADDRESS, SOL_PROFILE_URL, styleCode, codeChip, typeBadge,
-      assetUrl, assetCatLabel, sortAssetCats, ASSET_CAT_LABEL, ASSET_TAG_SKIP,
-      STYLE_TYPE_META, tagColorMap, trackPageview, picked,
+      app, setHTML, escapeHtml,
     } = e;
   const row = (l) => `
     <div class="link-row">
@@ -168,15 +146,7 @@ export function createPagesViews(getEnv) {
   function renderPrivacy() {
     const e = use();
     const {
-      app, posts, styles, assets, els, setHTML, escapeHtml, formatDate,
-      imageUrl, thumbUrl, isFin, isMult, ICONS, downloadIconBtn, copyIconBtn,
-      MARK_NAMES, brandOf, renderMarkdown, flashButton, copyImage,
-      tagPill, cardHero, authorLink, getLayout, dimAttrs, postOrder, setupPager,
-      filteredPosts, imagePairs, pairHref, heroSrc, railSrc, isRes, resLetter,
-      promptText, resourceCount, resourceBadge, getSourceLabel, pickPromptOfDay,
-      SOL_ADDRESS, SOL_PROFILE_URL, styleCode, codeChip, typeBadge,
-      assetUrl, assetCatLabel, sortAssetCats, ASSET_CAT_LABEL, ASSET_TAG_SKIP,
-      STYLE_TYPE_META, tagColorMap, trackPageview, picked,
+      app, setHTML,
     } = e;
   setHTML(app, `
     <div class="post-view page-view">
@@ -205,15 +175,7 @@ export function createPagesViews(getEnv) {
   function render404() {
     const e = use();
     const {
-      app, posts, styles, assets, els, setHTML, escapeHtml, formatDate,
-      imageUrl, thumbUrl, isFin, isMult, ICONS, downloadIconBtn, copyIconBtn,
-      MARK_NAMES, brandOf, renderMarkdown, flashButton, copyImage,
-      tagPill, cardHero, authorLink, getLayout, dimAttrs, postOrder, setupPager,
-      filteredPosts, imagePairs, pairHref, heroSrc, railSrc, isRes, resLetter,
-      promptText, resourceCount, resourceBadge, getSourceLabel, pickPromptOfDay,
-      SOL_ADDRESS, SOL_PROFILE_URL, styleCode, codeChip, typeBadge,
-      assetUrl, assetCatLabel, sortAssetCats, ASSET_CAT_LABEL, ASSET_TAG_SKIP,
-      STYLE_TYPE_META, tagColorMap, trackPageview, picked,
+      app, setHTML,
     } = e;
   setHTML(app, `
     <div class="notfound">
@@ -229,15 +191,7 @@ export function createPagesViews(getEnv) {
   function openTree() {
     const e = use();
     const {
-      app, posts, styles, assets, els, setHTML, escapeHtml, formatDate,
-      imageUrl, thumbUrl, isFin, isMult, ICONS, downloadIconBtn, copyIconBtn,
-      MARK_NAMES, brandOf, renderMarkdown, flashButton, copyImage,
-      tagPill, cardHero, authorLink, getLayout, dimAttrs, postOrder, setupPager,
-      filteredPosts, imagePairs, pairHref, heroSrc, railSrc, isRes, resLetter,
-      promptText, resourceCount, resourceBadge, getSourceLabel, pickPromptOfDay,
-      SOL_ADDRESS, SOL_PROFILE_URL, styleCode, codeChip, typeBadge,
-      assetUrl, assetCatLabel, sortAssetCats, ASSET_CAT_LABEL, ASSET_TAG_SKIP,
-      STYLE_TYPE_META, tagColorMap, trackPageview, picked,
+      els, setHTML, escapeHtml, ICONS, postOrder, tagColorMap,
     } = e;
   const colors = tagColorMap();
   const groups = new Map();
@@ -273,15 +227,7 @@ export function createPagesViews(getEnv) {
   function closeTree() {
     const e = use();
     const {
-      app, posts, styles, assets, els, setHTML, escapeHtml, formatDate,
-      imageUrl, thumbUrl, isFin, isMult, ICONS, downloadIconBtn, copyIconBtn,
-      MARK_NAMES, brandOf, renderMarkdown, flashButton, copyImage,
-      tagPill, cardHero, authorLink, getLayout, dimAttrs, postOrder, setupPager,
-      filteredPosts, imagePairs, pairHref, heroSrc, railSrc, isRes, resLetter,
-      promptText, resourceCount, resourceBadge, getSourceLabel, pickPromptOfDay,
-      SOL_ADDRESS, SOL_PROFILE_URL, styleCode, codeChip, typeBadge,
-      assetUrl, assetCatLabel, sortAssetCats, ASSET_CAT_LABEL, ASSET_TAG_SKIP,
-      STYLE_TYPE_META, tagColorMap, trackPageview, picked,
+      els,
     } = e;
   if (els.treeModal.hidden) return;
   els.treeModal.hidden = true;

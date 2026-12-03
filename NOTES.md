@@ -2,7 +2,7 @@
 
 ## Assets / logos (later)
 
-Leave raster cleanup alone for now. Structure work comes first.
+Leave raster cleanup alone for now unless reopened.
 
 When we reopen assets:
 
@@ -13,17 +13,13 @@ When we reopen assets:
   `pulsex-trezor.png`
 - Keep `data/logos/_src/` SVG sources.
 
-## Structure (active)
+## Structure
 
-Peak the SPA shell: modules, CSS layers, routing chrome, load UX — not asset diet.
+Done:
 
-Done recently:
-- `js/hash.js`, `js/postCards.js`, `js/filters.js`, `js/navChrome.js`, `js/viewKit.js`, `js/routes.js`
-- Class is `#/class` (nav + footer), lesson chrome on that route
-- View peel leaks fixed (`PAGE_SIZE`, `REF_SECTIONS`, `isIdentityTagged`, `openLightbox`, dead `save()`)
-- Empty states + scrollable mobile nav
-- `app.js` is wire + events, not the whole SPA
+- Modular SPA (`js/*`, split CSS, Class `#/class`)
+- Hell re-war 2026-12-03: assets tag crash fixed; theme switcher; footer honesty; SEO homepage
 
 Still open:
-- Further slim mega-destructure in `viewsAssets` / `viewsPages` (posts already slim)
-- Theme switcher UI for iris/paper tokens
+
+- Optional logo PNG delete pass (ask first)
