@@ -26,8 +26,8 @@ jobs:
       - name: Assemble static site
         run: |
           mkdir _site
-          cp index.html 404.html app.js styles.css .nojekyll _site/
-          cp -r content data styles _site/
+          cp index.html 404.html app.js styles.css LICENSE .nojekyll _site/
+          cp -r content data styles js _site/
           # keep README for humans browsing the artifact; skip node_modules/scripts/tmp
           test -f README.md && cp README.md _site/ || true
 
