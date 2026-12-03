@@ -35,6 +35,14 @@
 .site-nav {
   display: flex;
   gap: var(--sp-1);
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.site-nav::-webkit-scrollbar {
+  display: none;
 }
 
 .nav-link {
@@ -46,6 +54,8 @@
   color: var(--text-2);
   font-size: var(--fs-md);
   font-weight: 500;
+  flex: 0 0 auto;
+  white-space: nowrap;
 }
 
 .nav-link:hover {
@@ -247,6 +257,40 @@ body.assets-page .controls {
   color: var(--text-2);
   padding: 48px 0;
   text-align: center;
+}
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: 56px 16px;
+  text-align: center;
+  color: var(--text-2);
+}
+.empty-title {
+  margin: 0;
+  color: var(--text);
+  font-size: var(--fs-lg);
+  font-weight: 600;
+}
+.empty-blurb {
+  margin: 0;
+  max-width: 36ch;
+  line-height: 1.45;
+}
+.empty-state .btn {
+  margin-top: var(--sp-2);
+}
+
+.class-kicker {
+  margin: 0 0 var(--sp-1);
+  color: var(--text-2);
+  font-size: var(--fs-sm);
+  letter-spacing: 0.02em;
+}
+.class-lesson .post-title {
+  margin-top: 0;
 }
 
 .status-boot {

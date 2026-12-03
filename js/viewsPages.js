@@ -47,7 +47,10 @@ export function createPagesViews(getEnv) {
     </div>
     ${list.length
       ? `<div class="style-grid">${cards}</div>`
-      : '<div class="status">No style entries yet. Add folders under styles/ and run <code>npm run build</code>.</div>'}`);
+      : `<div class="empty-state" role="status">
+          <p class="empty-title">No styles yet</p>
+          <p class="empty-blurb">Add folders under styles/ and run the build.</p>
+        </div>`}`);
 
   document.title = 'Styles — PULSECHAIN GARDEN';
 }
@@ -151,7 +154,10 @@ export function createPagesViews(getEnv) {
           + section('Tools', e.linksData.tools)
           + section('Resources', e.linksData.resources)
           + section('Social', e.linksData.social)
-        : '<div class="status">No links yet. Add them to <code>content/links.json</code>.</div>'}
+        : `<div class="empty-state" role="status">
+            <p class="empty-title">No links yet</p>
+            <p class="empty-blurb">Add them to content/links.json and rebuild.</p>
+          </div>`}
     </div>`);
 
   document.title = 'Links — PULSECHAIN GARDEN';
@@ -286,67 +292,33 @@ export function createPagesViews(getEnv) {
 
   function openLightbox(index) {
     const e = use();
-    const {
-      app, posts, styles, assets, els, setHTML, escapeHtml, formatDate,
-      imageUrl, thumbUrl, isFin, isMult, ICONS, downloadIconBtn, copyIconBtn,
-      MARK_NAMES, brandOf, renderMarkdown, flashButton, copyImage,
-      tagPill, cardHero, authorLink, getLayout, dimAttrs, postOrder, setupPager,
-      filteredPosts, imagePairs, pairHref, heroSrc, railSrc, isRes, resLetter,
-      promptText, resourceCount, resourceBadge, getSourceLabel, pickPromptOfDay,
-      SOL_ADDRESS, SOL_PROFILE_URL, styleCode, codeChip, typeBadge,
-      assetUrl, assetCatLabel, sortAssetCats, ASSET_CAT_LABEL, ASSET_TAG_SKIP,
-      STYLE_TYPE_META, tagColorMap, trackPageview, picked,
-    } = e;
-  if (!e.lightboxImages.length) return;
-  e.lightboxIndex = index;
-  updateLightbox();
-  els.lightbox.hidden = false;
-  document.body.style.overflow = 'hidden';
-}
-
-
+    const { els } = e;
+    if (!e.lightboxImages.length) return;
+    e.lightboxIndex = index;
+    updateLightbox();
+    els.lightbox.hidden = false;
+    document.body.style.overflow = 'hidden';
+  }
 
   function updateLightbox() {
     const e = use();
-    const {
-      app, posts, styles, assets, els, setHTML, escapeHtml, formatDate,
-      imageUrl, thumbUrl, isFin, isMult, ICONS, downloadIconBtn, copyIconBtn,
-      MARK_NAMES, brandOf, renderMarkdown, flashButton, copyImage,
-      tagPill, cardHero, authorLink, getLayout, dimAttrs, postOrder, setupPager,
-      filteredPosts, imagePairs, pairHref, heroSrc, railSrc, isRes, resLetter,
-      promptText, resourceCount, resourceBadge, getSourceLabel, pickPromptOfDay,
-      SOL_ADDRESS, SOL_PROFILE_URL, styleCode, codeChip, typeBadge,
-      assetUrl, assetCatLabel, sortAssetCats, ASSET_CAT_LABEL, ASSET_TAG_SKIP,
-      STYLE_TYPE_META, tagColorMap, trackPageview, picked,
-    } = e;
-  const src = e.lightboxImages[e.lightboxIndex];
-  els.lbImg.src = src;
-  els.lbDownload.href = src;
-  els.lbCounter.textContent = `${e.lightboxIndex + 1} / ${e.lightboxImages.length}`;
-  els.lbPrev.disabled = e.lightboxIndex === 0;
-  els.lbNext.disabled = e.lightboxIndex === e.lightboxImages.length - 1;
-}
-
-
+    const { els } = e;
+    const src = e.lightboxImages[e.lightboxIndex];
+    els.lbImg.src = src;
+    els.lbDownload.href = src;
+    els.lbCounter.textContent = `${e.lightboxIndex + 1} / ${e.lightboxImages.length}`;
+    els.lbPrev.disabled = e.lightboxIndex === 0;
+    els.lbNext.disabled = e.lightboxIndex === e.lightboxImages.length - 1;
+  }
 
   function closeLightbox() {
     const e = use();
-    const {
-      app, posts, styles, assets, els, setHTML, escapeHtml, formatDate,
-      imageUrl, thumbUrl, isFin, isMult, ICONS, downloadIconBtn, copyIconBtn,
-      MARK_NAMES, brandOf, renderMarkdown, flashButton, copyImage,
-      tagPill, cardHero, authorLink, getLayout, dimAttrs, postOrder, setupPager,
-      filteredPosts, imagePairs, pairHref, heroSrc, railSrc, isRes, resLetter,
-      promptText, resourceCount, resourceBadge, getSourceLabel, pickPromptOfDay,
-      SOL_ADDRESS, SOL_PROFILE_URL, styleCode, codeChip, typeBadge,
-      assetUrl, assetCatLabel, sortAssetCats, ASSET_CAT_LABEL, ASSET_TAG_SKIP,
-      STYLE_TYPE_META, tagColorMap, trackPageview, picked,
-    } = e;
-  if (els.lightbox.hidden) return;
-  els.lightbox.hidden = true;
-  els.lbImg.src = '';
-  document.body.style.overflow = '';
-}
+    const { els } = e;
+    if (els.lightbox.hidden) return;
+    els.lightbox.hidden = true;
+    els.lbImg.src = '';
+    document.body.style.overflow = '';
+  }
 
   return { renderStyles, renderStyle, renderLinks, renderPrivacy, render404, openTree, closeTree, openLightbox, updateLightbox, closeLightbox };
 }

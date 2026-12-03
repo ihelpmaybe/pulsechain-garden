@@ -143,7 +143,6 @@ export function createAssetsViews(getEnv) {
     const start = pairEnds.length;
     const imgs = files.map((f, j) => {
       pairEnds.push(imageUrl(p, f));
-      save();
       return `<img loading="lazy" src="${imageUrl(p, f)}" alt="${escapeHtml(p.title)}" data-lightbox="${start + j}"${dimAttrs(p.dims, f)}>`;
     }).join('');
     return `
@@ -201,9 +200,12 @@ export function createAssetsViews(getEnv) {
   }).join('') : '';
   const gallery = brandGallery || (items
     ? `<div class="masonry">${items}</div>`
-    : assets.length
-      ? '<div class="status">Nothing in this category.</div>'
-      : '<div class="status">No files yet. Drop images into <code>data/assets/</code> or <code>data/memes/</code> and run <code>npm run build</code>.</div>');
+    : `<div class="empty-state" role="status">
+        <p class="empty-title">${assets.length ? 'Nothing in this filter' : 'No files yet'}</p>
+        <p class="empty-blurb">${assets.length
+          ? 'Try another tag or category.'
+          : 'Drop images into data/assets/ or data/memes/ and run the build.'}</p>
+      </div>`);
 
   setHTML(app, `
     <div class="assets-head">

@@ -1,11 +1,19 @@
 /** Hash routing for the garden SPA. */
 
+import { CLASS_POST_ID } from './routes.js';
+
 export function readHash() {
   const hash = location.hash.replace(/^#\/?/, '');
   const [path, query] = hash.split('?');
   const params = new URLSearchParams(query || '');
+  if (path === 'class') {
+    return { view: 'class', id: CLASS_POST_ID };
+  }
   if (path.startsWith('post/')) {
-    return { view: 'post', id: decodeURIComponent(path.slice(5)) };
+    const id = decodeURIComponent(path.slice(5));
+    // old deep links to the class lesson land on the named route
+    if (id === CLASS_POST_ID) return { view: 'class', id: CLASS_POST_ID };
+    return { view: 'post', id };
   }
   if (path === 'assets' || path === 'cutouts') return { view: 'assets' };
   if (path === 'memes') return { view: 'memes' };
