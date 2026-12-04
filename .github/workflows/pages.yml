@@ -28,7 +28,11 @@ jobs:
           mkdir _site
           cp index.html 404.html app.js styles.css LICENSE .nojekyll _site/
           cp -r content data styles js _site/
-          # keep README/NOTES for humans browsing the artifact; skip node_modules/scripts/tmp
+          # Look dials engine (#/engine) — shell + ESM modules
+          cp look-dials-mockup.html _site/
+          mkdir -p _site/scripts
+          cp scripts/look-dials-engine.mjs scripts/look-dials-ui.mjs _site/scripts/
+          # keep README/NOTES for humans browsing the artifact; skip node_modules/tmp
           test -f README.md && cp README.md _site/ || true
           test -f NOTES.md && cp NOTES.md _site/ || true
 
