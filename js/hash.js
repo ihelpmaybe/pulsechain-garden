@@ -23,6 +23,7 @@ export function readHash() {
     return { view: 'style', id: decodeURIComponent(path.slice(6)) };
   }
   if (path === 'links') return { view: 'links' };
+  if (path === 'engine') return { view: 'engine' };
   if (path === 'privacy') return { view: 'privacy' };
   if (path !== '') return { view: '404' };
   return {

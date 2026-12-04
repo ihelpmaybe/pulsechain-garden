@@ -10,7 +10,9 @@
     "manifest": "node scripts/build-manifest.mjs",
     "build": "node scripts/optimize-images.mjs && node scripts/build-manifest.mjs",
     "placeholders": "node scripts/generate-placeholders.mjs",
-    "serve": "node scripts/serve.mjs"
+    "serve": "node scripts/serve.mjs",
+    "sim:dials": "node scripts/sim-look-dials.mjs",
+    "sim:dials:heavy": "node scripts/sim-look-dials.mjs 25000"
   },
   "devDependencies": {
     "sharp": "0.35.6"
