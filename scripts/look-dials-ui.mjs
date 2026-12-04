@@ -4,6 +4,9 @@ import {
   assemble, byId, pickBestLogo, bestBridge, bridgePhrase,
   picksFromState, resolveHarmony
 } from "./look-dials-engine.mjs";
+import {
+  HOLIDAY_POOL, assembleHoliday
+} from "./look-dials-holiday-engine.mjs";
 
 const HAND = 12; // denser three-column hands
 const LEARN_KEY = "garden-look-dual-learn";
@@ -21,6 +24,8 @@ const state = {
   mood: null,
   location: null,
   aspect: "1-1",
+  holiday: "christmas",
+  engineTab: "look", // look | holiday
   layout: 0,
   reimagine: false,
   logos: false,
@@ -118,6 +123,57 @@ function fillYearSelect() {
     if (item.id === state.year) opt.selected = true;
     sel.appendChild(opt);
   }
+}
+
+function fillHolidayGrid() {
+  const el = document.getElementById("holidays");
+  if (!el) return;
+  el.innerHTML = "";
+  for (const item of HOLIDAY_POOL) {
+    const b = document.createElement("button");
+    b.type = "button";
+    const on = state.holiday === item.id;
+    b.className = "chip holiday" + (on ? " on" : "");
+    b.setAttribute("role", "option");
+    b.setAttribute("aria-selected", on ? "true" : "false");
+    b.title = item.label + " — " + item.example;
+    const lab = document.createElement("span");
+    lab.className = "hol-lab";
+    lab.textContent = item.label;
+    const ex = document.createElement("span");
+    ex.className = "hol-ex";
+    ex.textContent = item.example;
+    b.appendChild(lab);
+    b.appendChild(ex);
+    b.addEventListener("click", () => {
+      state.holiday = item.id;
+      render();
+    });
+    el.appendChild(b);
+  }
+}
+
+function setEngineTab(tab) {
+  state.engineTab = tab === "holiday" ? "holiday" : "look";
+  const title = document.getElementById("engine-title");
+  const tag = document.getElementById("engine-tag");
+  const dial = document.getElementById("dial-holiday");
+  const pill = document.getElementById("pill-holiday");
+  const onHoliday = state.engineTab === "holiday";
+  if (title) title.textContent = onHoliday ? "Pulse Garden · Holiday engine" : "Pulse Garden · Look dials";
+  if (tag) {
+    tag.textContent = onHoliday
+      ? "Holiday · same dials + season pack"
+      : "Engine · RNG redeals chips · you pick after";
+  }
+  if (dial) dial.hidden = !onHoliday;
+  if (pill) pill.hidden = !onHoliday;
+  document.querySelectorAll("[data-engine-tab]").forEach((btn) => {
+    const on = btn.getAttribute("data-engine-tab") === state.engineTab;
+    btn.classList.toggle("on", on);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+  render();
 }
 
 function fillAspectGrid() {
@@ -298,10 +354,12 @@ function fillGrid(el, hand, key) {
 }
 
 function promptText() {
-  return assemble(state, {
+  const opts = {
     layoutId: LAYOUTS[state.layout].id,
     learnMap: loadLearn()
-  });
+  };
+  if (state.engineTab === "holiday") return assembleHoliday(state, opts);
+  return assemble(state, opts);
 }
 
 function render() {
@@ -315,6 +373,9 @@ function render() {
   document.getElementById("sum-color").textContent = labelOrDash(COLOR_POOL, state.color);
   document.getElementById("sum-mood").textContent = labelOrDash(MOOD_POOL, state.mood);
   document.getElementById("sum-location").textContent = labelOrDash(LOCATION_POOL, state.location);
+  const hol = byId(HOLIDAY_POOL, state.holiday);
+  const sumHol = document.getElementById("sum-holiday");
+  if (sumHol) sumHol.textContent = hol ? hol.label : "pick";
   const asp = byId(ASPECT_POOL, state.aspect);
   document.getElementById("sum-aspect").textContent = asp ? asp.label : "pick";
   document.getElementById("sum-layout").textContent = LAYOUTS[state.layout].label;
@@ -342,6 +403,7 @@ function render() {
   fillYearSelect();
   fillLogoGrid();
   fillAspectGrid();
+  if (state.engineTab === "holiday") fillHolidayGrid();
   fillGrid(document.getElementById("styles"), hands.style, "style");
   fillGrid(document.getElementById("colors"), hands.color, "color");
   fillGrid(document.getElementById("moods"), hands.mood, "mood");
@@ -370,16 +432,28 @@ function redealAspect() {
   state.aspect = next;
 }
 
+function redealHoliday() {
+  let next = HOLIDAY_POOL[Math.floor(Math.random() * HOLIDAY_POOL.length)].id;
+  if (HOLIDAY_POOL.length > 1) {
+    while (next === state.holiday) next = HOLIDAY_POOL[Math.floor(Math.random() * HOLIDAY_POOL.length)].id;
+  }
+  state.holiday = next;
+}
+
 function redeal(key) {
   if (key === "year") redealYear();
   else if (key === "logo") redealLogo();
   else if (key === "aspect") redealAspect();
+  else if (key === "holiday") redealHoliday();
   else redealHand(key);
   render();
 }
 
 document.querySelectorAll("[data-redeal]").forEach((btn) => {
   btn.addEventListener("click", () => redeal(btn.getAttribute("data-redeal")));
+});
+document.querySelectorAll("[data-engine-tab]").forEach((btn) => {
+  btn.addEventListener("click", () => setEngineTab(btn.getAttribute("data-engine-tab")));
 });
 document.getElementById("year-select").addEventListener("change", (e) => {
   state.year = e.target.value;

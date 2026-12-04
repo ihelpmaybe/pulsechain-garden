@@ -41,11 +41,17 @@
     }
     header.brand {
       display: flex;
-      align-items: baseline;
+      align-items: flex-start;
       justify-content: space-between;
       gap: 12px;
       border-bottom: 1px solid var(--line);
       padding-bottom: 12px;
+    }
+    header.brand .brand-left {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      min-width: 0;
     }
     header.brand h1 {
       margin: 0;
@@ -53,7 +59,50 @@
       font-weight: 650;
       letter-spacing: -0.02em;
     }
-    header.brand .tag { color: var(--muted); font-size: 0.85rem; }
+    header.brand .tag { color: var(--muted); font-size: 0.85rem; white-space: nowrap; }
+    .engine-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .engine-tabs button {
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+    .engine-tabs button.on {
+      background: var(--accent-dim);
+      border-color: var(--accent);
+      color: #f3e6ff;
+    }
+    .grid.holidays {
+      grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+      gap: 6px;
+    }
+    button.chip.holiday {
+      padding: 8px 8px;
+      min-height: 52px;
+      gap: 3px;
+      grid-template-rows: auto auto;
+      align-content: center;
+    }
+    button.chip.holiday .hol-lab {
+      font-size: 15px;
+      font-weight: 700;
+      color: #ececec;
+      line-height: 1.2;
+    }
+    button.chip.holiday.on .hol-lab { color: #f3e6ff; }
+    button.chip.holiday .hol-ex {
+      font-size: 12px;
+      font-weight: 600;
+      color: #8a8a8a;
+      line-height: 1.2;
+    }
+    button.chip.holiday.on .hol-ex { color: #cfc0db; }
+    #dial-holiday[hidden],
+    #pill-holiday[hidden] { display: none !important; }
     .dial, .craft, .out, .strip {
       background: var(--panel);
       border: 1px solid var(--line);
@@ -353,11 +402,18 @@
 <body>
   <div class="wrap">
     <header class="brand">
-      <h1>Pulse Garden · Look dials</h1>
-      <span class="tag">Engine · RNG redeals chips · you pick after</span>
+      <div class="brand-left">
+        <h1 id="engine-title">Pulse Garden · Look dials</h1>
+        <nav class="engine-tabs" aria-label="Engine mode">
+          <button type="button" data-engine-tab="look" class="on" aria-pressed="true">Look dials</button>
+          <button type="button" data-engine-tab="holiday" aria-pressed="false">Holiday</button>
+        </nav>
+      </div>
+      <span class="tag" id="engine-tag">Engine · RNG redeals chips · you pick after</span>
     </header>
 
     <div class="strip">
+      <span class="pill" id="pill-holiday" hidden>Holiday <strong id="sum-holiday">—</strong></span>
       <span class="pill">Year <strong id="sum-year">—</strong></span>
       <span class="pill">Style <strong id="sum-style">—</strong></span>
       <span class="pill">Color <strong id="sum-color">—</strong></span>
@@ -369,6 +425,20 @@
       <span class="pill">Logo <strong id="sum-logo">—</strong></span>
       <span class="pill">Duals <strong id="sum-duals">—</strong></span>
       <span class="pill">HD <strong id="sum-hd">—</strong></span>
+    </div>
+
+    <div class="dial" id="dial-holiday" hidden>
+      <div class="dial-head">
+        <div>
+          <div class="who">You pick</div>
+          <h3>Holiday</h3>
+        </div>
+        <div class="actions">
+          <button type="button" data-redeal="holiday">RNG</button>
+        </div>
+      </div>
+      <p class="hint">Season and culture pack — caption is a real-world read. Same style/color/mood dials below.</p>
+      <div class="grid holidays" id="holidays" role="listbox" aria-label="Holiday"></div>
     </div>
 
     <div class="dials-2">
