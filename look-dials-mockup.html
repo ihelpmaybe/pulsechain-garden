@@ -158,6 +158,53 @@
       grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
       gap: 4px;
     }
+    .grid.aspects {
+      grid-template-columns: repeat(auto-fill, minmax(118px, 1fr));
+      gap: 6px;
+    }
+    .chip.aspect {
+      padding: 8px 6px 6px;
+      min-height: 0;
+      gap: 5px;
+      grid-template-rows: auto auto auto;
+      align-content: center;
+    }
+    .chip.aspect .asp-frame {
+      width: 100%;
+      max-width: 72px;
+      height: 44px;
+      margin: 0 auto;
+      display: grid;
+      place-items: center;
+      background: #070707;
+      border-radius: 4px;
+      border: 1px solid #2a2a2a;
+    }
+    .chip.aspect .asp-box {
+      background: linear-gradient(145deg, #3a1f4a 0%, #1a0a22 55%, #0a1218 100%);
+      border: 1px solid #c45cff;
+      border-radius: 2px;
+      box-shadow: 0 0 0 1px rgba(196, 92, 255, 0.15);
+      max-width: 90%;
+      max-height: 90%;
+    }
+    .chip.aspect.on .asp-box {
+      border-color: #e0b0ff;
+      box-shadow: 0 0 8px rgba(196, 92, 255, 0.35);
+    }
+    .chip.aspect .asp-ratio {
+      font-size: 0.72rem;
+      font-weight: 650;
+      color: #ececec;
+      letter-spacing: 0.02em;
+    }
+    .chip.aspect.on .asp-ratio { color: #f3e6ff; }
+    .chip.aspect .asp-ex {
+      font-size: 0.58rem;
+      color: #8a8a8a;
+      line-height: 1.2;
+    }
+    .chip.aspect.on .asp-ex { color: #cfc0db; }
     .chip {
       background: var(--chip);
       border: 1px solid var(--line);
@@ -310,6 +357,7 @@
       <span class="pill">Color <strong id="sum-color">—</strong></span>
       <span class="pill">Mood <strong id="sum-mood">—</strong></span>
       <span class="pill">Location <strong id="sum-location">—</strong></span>
+      <span class="pill">Aspect <strong id="sum-aspect">—</strong></span>
       <span class="pill">Prompt shape <strong id="sum-layout">—</strong></span>
       <span class="pill">Subject <strong id="sum-subject">—</strong></span>
       <span class="pill">Logo <strong id="sum-logo">—</strong></span>
@@ -406,6 +454,20 @@
       </div>
       <p class="hint">Where the scene lives — cities, coasts, nature, myth landmarks.</p>
       <div class="grid locations" id="locations"></div>
+    </div>
+
+    <div class="dial">
+      <div class="dial-head">
+        <div>
+          <div class="who">You pick</div>
+          <h3>6 · Aspect</h3>
+        </div>
+        <div class="actions">
+          <button type="button" data-redeal="aspect">RNG</button>
+        </div>
+      </div>
+      <p class="hint">Frame shape for the gen tool — box shows the ratio; caption is a real-world use.</p>
+      <div class="grid aspects" id="aspects" role="listbox" aria-label="Aspect ratio"></div>
     </div>
 
     <div class="out" id="out-panel">

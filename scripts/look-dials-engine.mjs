@@ -492,6 +492,25 @@ export const LOCATION_POOL = [
   { id: "observatory", label: "Mountain observatory", dual: ["dome telescope", "clear night"], line: "mountain observatory, dome telescope and clear night, cosmic calm", family: "nature" }
 ];
 
+/**
+ * Frame aspect — ratio string for gen tools + compose cue.
+ * `ratio` is CSS aspect-ratio (w / h). `example` is the chip caption.
+ */
+export const ASPECT_POOL = [
+  { id: "1-1", label: "1:1", ratio: "1 / 1", dual: ["square frame", "centered read"], line: "aspect 1:1 square frame, centered composition read", example: "Avatar · album · feed post", family: "square" },
+  { id: "5-4", label: "5:4", ratio: "5 / 4", dual: ["near-square", "large format"], line: "aspect 5:4 near-square, large-format still", example: "Large-format print · gallery", family: "square" },
+  { id: "4-5", label: "4:5", ratio: "4 / 5", dual: ["tall feed", "portrait crop"], line: "aspect 4:5 tall portrait feed crop", example: "Instagram portrait", family: "portrait" },
+  { id: "3-4", label: "3:4", ratio: "3 / 4", dual: ["classic portrait", "print upright"], line: "aspect 3:4 classic portrait frame", example: "Classic portrait print", family: "portrait" },
+  { id: "2-3", label: "2:3", ratio: "2 / 3", dual: ["35mm portrait", "poster tall"], line: "aspect 2:3 thirty-five-millimeter portrait / poster tall", example: "35mm still · poster", family: "portrait" },
+  { id: "9-16", label: "9:16", ratio: "9 / 16", dual: ["phone vertical", "story frame"], line: "aspect 9:16 full-phone vertical / story frame", example: "Story · TikTok · Reels", family: "portrait" },
+  { id: "1-2", label: "1:2", ratio: "1 / 2", dual: ["tall banner", "skinny vertical"], line: "aspect 1:2 tall skinny banner", example: "Tall phone banner · ad", family: "portrait" },
+  { id: "4-3", label: "4:3", ratio: "4 / 3", dual: ["classic screen", "presentation"], line: "aspect 4:3 classic screen / presentation frame", example: "Presentation · classic TV", family: "landscape" },
+  { id: "3-2", label: "3:2", ratio: "3 / 2", dual: ["DSLR landscape", "photo print"], line: "aspect 3:2 DSLR landscape / photo print", example: "DSLR landscape · print", family: "landscape" },
+  { id: "16-9", label: "16:9", ratio: "16 / 9", dual: ["widescreen", "cinematic TV"], line: "aspect 16:9 widescreen cinematic / YouTube frame", example: "YouTube · cinema TV", family: "landscape" },
+  { id: "2-1", label: "2:1", ratio: "2 / 1", dual: ["wide banner", "header crop"], line: "aspect 2:1 wide banner / site header crop", example: "Wide banner · header", family: "wide" },
+  { id: "21-9", label: "21:9", ratio: "21 / 9", dual: ["ultrawide cinema", "anamorphic"], line: "aspect 21:9 ultrawide cinema / anamorphic frame", example: "Ultrawide cinema", family: "wide" }
+];
+
 
 export const COLOR_POOL = [
   { id: "saturated", label: "Extra saturated", dual: ["punchy chroma", "bold contrast"], line: "extra-saturated color, punchy chroma, bold contrast", family: "chroma" },
@@ -1254,7 +1273,8 @@ export function picksFromState(state) {
     s: byId(STYLE_POOL, state.style),
     c: byId(COLOR_POOL, state.color),
     m: byId(MOOD_POOL, state.mood),
-    l: byId(LOCATION_POOL, state.location)
+    l: byId(LOCATION_POOL, state.location),
+    a: byId(ASPECT_POOL, state.aspect)
   };
 }
 
@@ -1269,6 +1289,12 @@ export function assemble(state, opts = {}) {
   let style = dialPhrase(p.s, "line", duals) || "pick a style";
   let color = dialPhrase(p.c, "line", duals) || "pick a color treatment";
   let mood = dialPhrase(p.m, "line", duals) || "pick a mood";
+  // Always keep the numeric ratio in the prompt — gen tools need it more than flavor duals
+  let aspect = "";
+  if (p.a) {
+    const flavor = duals ? (dualOf(p.a) || p.a.line) : (p.a.line || dualOf(p.a));
+    aspect = "aspect " + p.a.label + (flavor ? ", " + flavor : "");
+  }
   const setting = place ? era + ". Location: " + place : era;
 
   // If harmony demotes color under mono/blueprint primary, rewrite color line
@@ -1294,6 +1320,7 @@ export function assemble(state, opts = {}) {
     const positive = [
       subjectLine,
       "Setting: " + setting + ".",
+      aspect ? "Aspect: " + aspect + "." : "",
       cam ? "Camera: " + cam + "." : "",
       lit ? "Lighting: " + lit + "." : "",
       "Style: " + style + ".",
@@ -1313,6 +1340,7 @@ export function assemble(state, opts = {}) {
             ? "Reimagine this person in a totally new scene and pose from the attached reference."
             : "Reference plate subject lock.",
           setting + ".",
+          aspect ? aspect + "." : "",
           cam ? cam + "." : "",
           lit ? lit + "." : "",
           style + ".",
@@ -1334,6 +1362,7 @@ export function assemble(state, opts = {}) {
             : "- Subject: attached reference plate (keep identity)",
           "- Setting: " + setting
         ];
+        if (aspect) rows.push("- Aspect: " + aspect);
         if (cam) rows.push("- Camera: " + cam);
         if (lit) rows.push("- Lighting: " + lit);
         rows.push("- Style: " + style, "- Color: " + color, "- Mood: " + mood);
@@ -1349,6 +1378,7 @@ export function assemble(state, opts = {}) {
       }
 
       const blocks = ["SUBJECT\n" + subjectLine, "SETTING\n" + setting];
+      if (aspect) blocks.push("ASPECT\n" + aspect);
       if (cam) blocks.push("CAMERA\n" + cam);
       if (lit) blocks.push("LIGHTING\n" + lit);
       blocks.push("STYLE\n" + style, "COLOR\n" + color, "MOOD\n" + mood);
@@ -1462,6 +1492,7 @@ export function randomState(rng = Math.random) {
     color: pick(COLOR_POOL).id,
     mood: pick(MOOD_POOL).id,
     location: rng() > 0.25 ? pick(LOCATION_POOL).id : null,
+    aspect: pick(ASPECT_POOL).id,
     reimagine: rng() > 0.3,
     logos: rng() > 0.4,
     duals: true,
