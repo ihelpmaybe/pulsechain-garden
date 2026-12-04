@@ -6,6 +6,7 @@ export function syncNav(state) {
       || state.view === 'propaganda' || state.view === 'logos') ? state.view
     : (state.view === 'styles' || state.view === 'style') ? 'styles'
     : state.view === 'links' ? 'links'
+    : state.view === 'engine' ? 'engine'
     : (state.view === 'list' || state.view === 'post') ? 'list'
     : '';
 
@@ -17,7 +18,8 @@ export function syncNav(state) {
   });
 
   const gallery = state.view !== 'list' && state.view !== 'post' && state.view !== 'class'
-    && state.view !== 'privacy' && state.view !== '404';
+    && state.view !== 'privacy' && state.view !== '404' && state.view !== 'engine';
   document.body.classList.toggle('assets-page', gallery);
+  document.body.classList.toggle('engine-page', state.view === 'engine');
   document.body.dataset.view = state.view || 'list';
 }

@@ -119,7 +119,7 @@ import { getLayout, dimAttrs } from './js/layout.js';
   }));
   const {
     renderList, renderPost, renderAssets, renderStyles, renderStyle,
-    renderLinks, renderPrivacy, render404, openTree, closeTree,
+    renderLinks, renderPrivacy, render404, renderEngine, openTree, closeTree,
     openLightbox, updateLightbox, closeLightbox,
   } = views;
 
@@ -348,6 +348,8 @@ import { getLayout, dimAttrs } from './js/layout.js';
       renderStyle(state.id);
     } else if (state.view === 'links') {
       renderLinks();
+    } else if (state.view === 'engine') {
+      renderEngine();
     } else if (state.view === 'privacy') {
       renderPrivacy();
     } else if (state.view === '404') {

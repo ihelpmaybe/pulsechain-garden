@@ -634,3 +634,24 @@
   margin-top: var(--sp-3);
 }
 
+/* Look dials engine (#/engine) — full-bleed iframe under site chrome */
+.look-dials-page {
+  margin: 0 calc(-1 * var(--sp-4, 16px));
+  min-height: calc(100vh - 140px);
+}
+
+.look-dials-frame {
+  display: block;
+  width: 100%;
+  min-height: calc(100vh - 140px);
+  height: calc(100vh - 120px);
+  border: 0;
+  background: #000;
+}
+
+body.engine-page #app {
+  max-width: none;
+  padding-left: 0;
+  padding-right: 0;
+}
+
