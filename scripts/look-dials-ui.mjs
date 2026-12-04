@@ -5,7 +5,7 @@ import {
   picksFromState, resolveHarmony
 } from "./look-dials-engine.mjs";
 import {
-  HOLIDAY_POOL, assembleHoliday
+  HOLIDAY_POOL, assembleHoliday, holidayDialMatch, dealMatchedHand
 } from "./look-dials-holiday-engine.mjs";
 
 const HAND = 12; // denser three-column hands
@@ -92,10 +92,53 @@ function poolFor(key) {
 function redealHand(key) {
   const pool = poolFor(key);
   const prevIds = (hands[key] || []).map((x) => x.id);
+  // On Holiday tab, Style/Color/Mood (and Location) redeals stay biased to the holiday pack
+  if (
+    state.engineTab === "holiday" &&
+    (key === "style" || key === "color" || key === "mood" || key === "location")
+  ) {
+    const m = holidayDialMatch(state.holiday);
+    const prefer =
+      key === "style" ? m.styles
+        : key === "color" ? m.colors
+          : key === "mood" ? m.moods
+            : m.locations;
+    hands[key] = dealMatchedHand(pool, prefer, HAND, prevIds);
+    if (prefer && prefer.length) {
+      state[key] = prefer[Math.floor(Math.random() * prefer.length)];
+    } else {
+      const hand = hands[key];
+      state[key] = hand.length ? hand[Math.floor(Math.random() * hand.length)].id : null;
+    }
+    return;
+  }
   hands[key] = deal(pool, prevIds);
   // RNG also picks one chip from the new hand (not just reshuffles blanks)
   const hand = hands[key];
   state[key] = hand.length ? hand[Math.floor(Math.random() * hand.length)].id : null;
+}
+
+/** Sync Style / Color / Mood (/ Location) chips to the selected holiday. */
+function applyHolidayMatch(opts = {}) {
+  const toast = opts.toast !== false;
+  const m = holidayDialMatch(state.holiday);
+  if (m.style) state.style = m.style;
+  if (m.color) state.color = m.color;
+  if (m.mood) state.mood = m.mood;
+  if (m.location) state.location = m.location;
+  hands.style = dealMatchedHand(STYLE_POOL, m.styles, HAND);
+  hands.color = dealMatchedHand(COLOR_POOL, m.colors, HAND);
+  hands.mood = dealMatchedHand(MOOD_POOL, m.moods, HAND);
+  if (m.locations && m.locations.length) {
+    hands.location = dealMatchedHand(LOCATION_POOL, m.locations, HAND);
+  }
+  if (toast) {
+    const hol = byId(HOLIDAY_POOL, state.holiday);
+    flashToast(
+      (hol ? hol.label : "Holiday") + " → matched style / color / mood",
+      1600
+    );
+  }
 }
 
 function labelOrDash(pool, id) {
@@ -147,6 +190,7 @@ function fillHolidayGrid() {
     b.appendChild(ex);
     b.addEventListener("click", () => {
       state.holiday = item.id;
+      applyHolidayMatch();
       render();
     });
     el.appendChild(b);
@@ -154,6 +198,7 @@ function fillHolidayGrid() {
 }
 
 function setEngineTab(tab) {
+  const prev = state.engineTab;
   state.engineTab = tab === "holiday" ? "holiday" : "look";
   const title = document.getElementById("engine-title");
   const tag = document.getElementById("engine-tag");
@@ -163,7 +208,7 @@ function setEngineTab(tab) {
   if (title) title.textContent = onHoliday ? "Pulse Garden · Holiday engine" : "Pulse Garden · Look dials";
   if (tag) {
     tag.textContent = onHoliday
-      ? "Holiday · same dials + season pack"
+      ? "Holiday · dials auto-match the season pack"
       : "Engine · RNG redeals chips · you pick after";
   }
   if (dial) dial.hidden = !onHoliday;
@@ -173,6 +218,7 @@ function setEngineTab(tab) {
     btn.classList.toggle("on", on);
     btn.setAttribute("aria-pressed", on ? "true" : "false");
   });
+  if (onHoliday && prev !== "holiday") applyHolidayMatch();
   render();
 }
 
@@ -438,6 +484,7 @@ function redealHoliday() {
     while (next === state.holiday) next = HOLIDAY_POOL[Math.floor(Math.random() * HOLIDAY_POOL.length)].id;
   }
   state.holiday = next;
+  applyHolidayMatch({ toast: true });
 }
 
 function redeal(key) {
