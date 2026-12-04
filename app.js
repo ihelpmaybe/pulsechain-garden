@@ -69,6 +69,23 @@ import { wireThemeControls } from './js/theme.js';
     getSourceLabel, authorLink, postOrder,
   } = cards;
 
+  /* Donation details (kept for env / optional donate surface). */
+  const SOL_ADDRESS = '9X8pCgb1vZbD8Y3jgpNUqAeeJRmoXPXpgRVRm85JbuCv';
+  const SOL_PROFILE_URL = 'https://pump.fun/profile/golemporium';
+
+  const getLayout = () => {
+    try {
+      const v = localStorage.getItem('garden-layout');
+      return ['grid', 'masonry', 'prompts'].includes(v) ? v : 'list';
+    } catch { return 'list'; }
+  };
+
+  /* width/height from build-time dims — reserves aspect ratio before load. */
+  const dimAttrs = (dims, key) => {
+    const d = dims && dims[key];
+    return d ? ` width="${d[0]}" height="${d[1]}"` : '';
+  };
+
   let views;
   views = createViews(() => ({
     app, posts, styles, assets, els, setHTML, escapeHtml, formatDate,
