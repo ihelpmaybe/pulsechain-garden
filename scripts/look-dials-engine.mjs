@@ -106,6 +106,8 @@ export function avoidLine(state = {}, p = null) {
   if (fam === "paint" || fam === "period" || fam === "lost") parts.push(AVOID_PAINT);
   if (fam === "graphic" || fam === "chroma" || fam === "3d") parts.push(AVOID_GRAPHIC);
   if (state.logos) parts.push(AVOID_LOGO_HD);
+  // Holiday mode — injected by look-dials-holiday-engine (string or prebuilt)
+  if (state.holidayMode && state.holidayAvoid) parts.push(state.holidayAvoid);
   return uniqCsv(...parts);
 }
 
@@ -1313,6 +1315,7 @@ export function assemble(state, opts = {}) {
   const cam = cameraDual(p);
   const lit = lightingDual(p, harmony);
   const fin = finishDual(p, state);
+  const holidayLine = opts.holidayPhrase || "";
   const avoid = avoidLine(state, p);
   const subjectLine = lock;
 
@@ -1320,6 +1323,7 @@ export function assemble(state, opts = {}) {
     const positive = [
       subjectLine,
       "Setting: " + setting + ".",
+      holidayLine ? "Holiday: " + holidayLine + "." : "",
       aspect ? "Aspect: " + aspect + "." : "",
       cam ? "Camera: " + cam + "." : "",
       lit ? "Lighting: " + lit + "." : "",
@@ -1340,6 +1344,7 @@ export function assemble(state, opts = {}) {
             ? "Reimagine this person in a totally new scene and pose from the attached reference."
             : "Reference plate subject lock.",
           setting + ".",
+          holidayLine ? holidayLine + "." : "",
           aspect ? aspect + "." : "",
           cam ? cam + "." : "",
           lit ? lit + "." : "",
@@ -1362,6 +1367,7 @@ export function assemble(state, opts = {}) {
             : "- Subject: attached reference plate (keep identity)",
           "- Setting: " + setting
         ];
+        if (holidayLine) rows.push("- Holiday: " + holidayLine);
         if (aspect) rows.push("- Aspect: " + aspect);
         if (cam) rows.push("- Camera: " + cam);
         if (lit) rows.push("- Lighting: " + lit);
@@ -1378,6 +1384,7 @@ export function assemble(state, opts = {}) {
       }
 
       const blocks = ["SUBJECT\n" + subjectLine, "SETTING\n" + setting];
+      if (holidayLine) blocks.push("HOLIDAY\n" + holidayLine);
       if (aspect) blocks.push("ASPECT\n" + aspect);
       if (cam) blocks.push("CAMERA\n" + cam);
       if (lit) blocks.push("LIGHTING\n" + lit);
