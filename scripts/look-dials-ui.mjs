@@ -1,6 +1,6 @@
 /** Look dials mockup UI — thin shell over look-dials-engine. */
 import {
-  YEARS, STYLE_POOL, COLOR_POOL, MOOD_POOL, LOCATION_POOL, LOGO_CUES,
+  YEARS, STYLE_POOL, COLOR_POOL, MOOD_POOL, LOCATION_POOL, ASPECT_POOL, LOGO_CUES,
   assemble, byId, pickBestLogo, bestBridge, bridgePhrase,
   picksFromState, resolveHarmony
 } from "./look-dials-engine.mjs";
@@ -20,6 +20,7 @@ const state = {
   color: null,
   mood: null,
   location: null,
+  aspect: "1-1",
   layout: 0,
   reimagine: false,
   logos: false,
@@ -116,6 +117,52 @@ function fillYearSelect() {
     opt.textContent = item.label;
     if (item.id === state.year) opt.selected = true;
     sel.appendChild(opt);
+  }
+}
+
+function fillAspectGrid() {
+  const el = document.getElementById("aspects");
+  if (!el) return;
+  el.innerHTML = "";
+  for (const item of ASPECT_POOL) {
+    const b = document.createElement("button");
+    b.type = "button";
+    const on = state.aspect === item.id;
+    b.className = "chip aspect" + (on ? " on" : "");
+    b.setAttribute("role", "option");
+    b.setAttribute("aria-selected", on ? "true" : "false");
+    b.title = item.label + " — " + item.example;
+    const frame = document.createElement("span");
+    frame.className = "asp-frame";
+    const box = document.createElement("span");
+    box.className = "asp-box";
+    box.style.aspectRatio = item.ratio;
+    // Fit preview inside fixed frame: landscape max width, portrait max height
+    const [rw, rh] = item.ratio.split("/").map((x) => Number(String(x).trim()));
+    if (rw && rh) {
+      if (rw >= rh) {
+        box.style.width = "88%";
+        box.style.height = "auto";
+      } else {
+        box.style.height = "88%";
+        box.style.width = "auto";
+      }
+    }
+    frame.appendChild(box);
+    const ratio = document.createElement("span");
+    ratio.className = "asp-ratio";
+    ratio.textContent = item.label;
+    const ex = document.createElement("span");
+    ex.className = "asp-ex";
+    ex.textContent = item.example;
+    b.appendChild(frame);
+    b.appendChild(ratio);
+    b.appendChild(ex);
+    b.addEventListener("click", () => {
+      state.aspect = item.id;
+      render();
+    });
+    el.appendChild(b);
   }
 }
 
@@ -268,6 +315,8 @@ function render() {
   document.getElementById("sum-color").textContent = labelOrDash(COLOR_POOL, state.color);
   document.getElementById("sum-mood").textContent = labelOrDash(MOOD_POOL, state.mood);
   document.getElementById("sum-location").textContent = labelOrDash(LOCATION_POOL, state.location);
+  const asp = byId(ASPECT_POOL, state.aspect);
+  document.getElementById("sum-aspect").textContent = asp ? asp.label : "pick";
   document.getElementById("sum-layout").textContent = LAYOUTS[state.layout].label;
   document.getElementById("sum-subject").textContent = state.reimagine ? "Reimagine" : "Plate lock";
   document.getElementById("sum-logo").textContent = state.logos
@@ -292,6 +341,7 @@ function render() {
   document.getElementById("prompt").value = promptText();
   fillYearSelect();
   fillLogoGrid();
+  fillAspectGrid();
   fillGrid(document.getElementById("styles"), hands.style, "style");
   fillGrid(document.getElementById("colors"), hands.color, "color");
   fillGrid(document.getElementById("moods"), hands.mood, "mood");
@@ -312,9 +362,18 @@ function redealLogo() {
   state.logoId = next.id;
 }
 
+function redealAspect() {
+  let next = ASPECT_POOL[Math.floor(Math.random() * ASPECT_POOL.length)].id;
+  if (ASPECT_POOL.length > 1) {
+    while (next === state.aspect) next = ASPECT_POOL[Math.floor(Math.random() * ASPECT_POOL.length)].id;
+  }
+  state.aspect = next;
+}
+
 function redeal(key) {
   if (key === "year") redealYear();
   else if (key === "logo") redealLogo();
+  else if (key === "aspect") redealAspect();
   else redealHand(key);
   render();
 }
