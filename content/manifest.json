@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T03:49:11.225Z",
+  "generated": "2026-12-05T12:00:28.417Z",
   "posts": [
     {
       "id": "burberry-check-cap",
@@ -6634,6 +6634,372 @@
       "content": "## Result\n\nLena. Cutout is the face. Original stays in the corner."
     },
     {
+      "id": "custom-rh-fashion-stills-1",
+      "title": "Richard — fashion stills",
+      "tags": [
+        "custom",
+        "richard-heart",
+        "richard",
+        "img-ref",
+        "fashion",
+        "model"
+      ],
+      "date": "2026-12-04",
+      "images": [
+        "fin-01.webp",
+        "fin-02.webp"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "ref-01.webp",
+          "ref-02.webp",
+          "ref-03.webp",
+          "ref-04.webp",
+          "ref-05.webp",
+          "ref-06.webp",
+          "ref-07.webp",
+          "ref-08.webp",
+          "ref-09.webp",
+          "ref-10.webp"
+        ]
+      },
+      "dims": {
+        "fin-01.webp": [
+          1365,
+          2048
+        ],
+        "fin-02.webp": [
+          887,
+          2048
+        ],
+        "img-ref/ref-01.webp": [
+          2048,
+          1365
+        ],
+        "img-ref/ref-02.webp": [
+          2048,
+          1365
+        ],
+        "img-ref/ref-03.webp": [
+          2048,
+          1365
+        ],
+        "img-ref/ref-04.webp": [
+          1365,
+          2048
+        ],
+        "img-ref/ref-05.webp": [
+          2048,
+          1365
+        ],
+        "img-ref/ref-06.webp": [
+          1365,
+          2048
+        ],
+        "img-ref/ref-07.webp": [
+          1365,
+          2048
+        ],
+        "img-ref/ref-08.webp": [
+          1365,
+          2048
+        ],
+        "img-ref/ref-09.webp": [
+          1365,
+          2048
+        ],
+        "img-ref/ref-10.webp": [
+          793,
+          1796
+        ]
+      },
+      "hashes": {
+        "fin-01.webp": "cbe84b967a5ecf9f65a287092ec6956f0e8656ff9a548ba264dc670472e92254",
+        "fin-02.webp": "bef9de51f71f68106a5b28b42a93ab069936ede095d662666359c2859179605f"
+      },
+      "content": "## Result\n\nClean Richard Heart **photo plates** for face / body / outfit locks — studio and lifestyle angles, plus fashion cutouts.\n\n## How to use\n\n1. Attach 1–3 of these as **img-ref** locks (do not rely on the name alone).\n2. Prefer a face close + one full-body fashion plate.\n3. Assets filter → **Img refs** has the same pack for quick grab.\n\n## Notes\n\n- Real-photo refs beat meme art for likeness.\n- Pair with the model-kit face-lock block when prompting."
+    },
+    {
+      "id": "custom-rh-flex-drop-1",
+      "title": "Richard — flex drop",
+      "tags": [
+        "custom",
+        "richard-heart",
+        "richard",
+        "img-ref",
+        "fashion"
+      ],
+      "date": "2026-12-04",
+      "images": [
+        "fin-01.webp",
+        "fin-02.webp",
+        "fin-03.webp"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "ref-01.webp",
+          "ref-02.webp",
+          "ref-03.webp",
+          "ref-04.webp",
+          "ref-05.webp",
+          "ref-06.webp",
+          "ref-07.webp",
+          "ref-08.webp",
+          "ref-09.webp",
+          "ref-10.webp",
+          "ref-11.webp",
+          "ref-12.webp",
+          "ref-13.webp",
+          "ref-14.webp",
+          "ref-15.webp",
+          "ref-16.webp",
+          "ref-17.webp",
+          "ref-18.webp",
+          "ref-19.webp",
+          "ref-20.webp",
+          "ref-21.webp",
+          "ref-22.webp",
+          "ref-23.webp",
+          "ref-24.webp",
+          "ref-25.webp"
+        ]
+      },
+      "dims": {
+        "fin-01.webp": [
+          680,
+          383
+        ],
+        "fin-02.webp": [
+          383,
+          680
+        ],
+        "fin-03.webp": [
+          615,
+          1018
+        ],
+        "img-ref/ref-01.webp": [
+          383,
+          680
+        ],
+        "img-ref/ref-02.webp": [
+          383,
+          680
+        ],
+        "img-ref/ref-03.webp": [
+          510,
+          680
+        ],
+        "img-ref/ref-04.webp": [
+          510,
+          680
+        ],
+        "img-ref/ref-05.webp": [
+          382,
+          680
+        ],
+        "img-ref/ref-06.webp": [
+          343,
+          680
+        ],
+        "img-ref/ref-07.webp": [
+          383,
+          680
+        ],
+        "img-ref/ref-08.webp": [
+          553,
+          680
+        ],
+        "img-ref/ref-09.webp": [
+          270,
+          360
+        ],
+        "img-ref/ref-10.webp": [
+          204,
+          680
+        ],
+        "img-ref/ref-11.webp": [
+          680,
+          453
+        ],
+        "img-ref/ref-12.webp": [
+          587,
+          680
+        ],
+        "img-ref/ref-13.webp": [
+          608,
+          1020
+        ],
+        "img-ref/ref-14.webp": [
+          615,
+          1018
+        ],
+        "img-ref/ref-15.webp": [
+          510,
+          680
+        ],
+        "img-ref/ref-16.webp": [
+          680,
+          510
+        ],
+        "img-ref/ref-17.webp": [
+          680,
+          481
+        ],
+        "img-ref/ref-18.webp": [
+          680,
+          383
+        ],
+        "img-ref/ref-19.webp": [
+          608,
+          1023
+        ],
+        "img-ref/ref-20.webp": [
+          680,
+          680
+        ],
+        "img-ref/ref-21.webp": [
+          510,
+          680
+        ],
+        "img-ref/ref-22.webp": [
+          680,
+          323
+        ],
+        "img-ref/ref-23.webp": [
+          270,
+          360
+        ],
+        "img-ref/ref-24.webp": [
+          607,
+          1024
+        ],
+        "img-ref/ref-25.webp": [
+          607,
+          1024
+        ]
+      },
+      "hashes": {
+        "fin-01.webp": "c6f7af61e3e302d7a8160d594e3bb79df534ea849282b5ae5d40f94c72658a38",
+        "fin-02.webp": "505b3de9f6a4362c908b48dedb3229284c0687ed81708a21c56886c4c7f1f6a2",
+        "fin-03.webp": "bbc9534a11890e24217abedeb935c8e3f1e2bccc2f2c4b21c9dbabdea0e15c82"
+      },
+      "content": "## Result\n\nRichard Heart lifestyle / fashion photo drop for face + outfit locks.\n\n## How to use\n\n1. Attach 1–3 plates as img-ref.\n2. Prefer clear face plates for likeness; full-body for outfit/pose.\n\n## Notes\n\n- Operator drop 2026-12-04. Product-only screenshots omitted."
+    },
+    {
+      "id": "custom-rh-flex-drop-2",
+      "title": "Richard — flex drop 2",
+      "tags": [
+        "custom",
+        "richard-heart",
+        "richard",
+        "img-ref",
+        "fashion"
+      ],
+      "date": "2026-12-04",
+      "images": [
+        "fin-01.webp",
+        "fin-02.webp",
+        "fin-03.webp"
+      ],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "drop-01.webp",
+          "drop-02.webp",
+          "drop-03.webp",
+          "drop-04.webp",
+          "drop-05.webp",
+          "drop-06.webp",
+          "drop-07.webp",
+          "drop-08.webp",
+          "drop-09.webp",
+          "drop-10.webp",
+          "drop-11.webp",
+          "drop-12.webp",
+          "drop-13.webp",
+          "drop-14.webp"
+        ]
+      },
+      "dims": {
+        "fin-01.webp": [
+          510,
+          680
+        ],
+        "fin-02.webp": [
+          314,
+          680
+        ],
+        "fin-03.webp": [
+          334,
+          680
+        ],
+        "img-ref/drop-01.webp": [
+          314,
+          680
+        ],
+        "img-ref/drop-02.webp": [
+          496,
+          680
+        ],
+        "img-ref/drop-03.webp": [
+          510,
+          680
+        ],
+        "img-ref/drop-04.webp": [
+          334,
+          680
+        ],
+        "img-ref/drop-05.webp": [
+          383,
+          680
+        ],
+        "img-ref/drop-06.webp": [
+          553,
+          680
+        ],
+        "img-ref/drop-07.webp": [
+          450,
+          680
+        ],
+        "img-ref/drop-08.webp": [
+          541,
+          680
+        ],
+        "img-ref/drop-09.webp": [
+          616,
+          1024
+        ],
+        "img-ref/drop-10.webp": [
+          383,
+          680
+        ],
+        "img-ref/drop-11.webp": [
+          680,
+          680
+        ],
+        "img-ref/drop-12.webp": [
+          354,
+          680
+        ],
+        "img-ref/drop-13.webp": [
+          304,
+          680
+        ],
+        "img-ref/drop-14.webp": [
+          383,
+          680
+        ]
+      },
+      "hashes": {
+        "fin-01.webp": "e6a797b98e50a405a61e6721ff0db06c22665d17db3d3920bee96220c1df40ea",
+        "fin-02.webp": "37a847454b60bb0c7f2d4419e71aade023645c91d6784f18c8e02b15884108d8",
+        "fin-03.webp": "7bdc956b233b1c36aaf3c4eda7af5a5a5dc16bd8893807bb7f3d855e69b77114"
+      },
+      "content": "## Result\n\nSecond Richard Heart fashion / lifestyle drop. Encoded for max fidelity from the source files.\n\n## How to use\n\n1. Attach 1–3 as img-ref for face/outfit lock.\n2. Prefer clear-face plates over prop-only shots.\n\n## Notes\n\n- Sources kept under `raw/` at original bytes.\n- WebP encode quality 95 (no upscale). Twitter-sized sources stay native resolution."
+    },
+    {
       "id": "custom-rh-hex-frog-1",
       "title": "RH HEX frog — luxury mascot",
       "tags": [
@@ -6791,6 +7157,55 @@
         "img-01.webp": "a8e6489cdeb901ba0e8976a1af7a6aa6ac4efd72f5ece39846d8948fb213947c"
       },
       "content": "## Result\n\nBatch drop for PulseChain Garden."
+    },
+    {
+      "id": "custom-rh-web-refs-1",
+      "title": "Richard — web refs",
+      "tags": [
+        "custom",
+        "richard-heart",
+        "richard",
+        "img-ref"
+      ],
+      "date": "2026-12-04",
+      "images": [
+        "fin-01.webp",
+        "fin-02.webp",
+        "img-01.webp",
+        "img-02.webp",
+        "img-03.webp"
+      ],
+      "hero": "50% 50%",
+      "dims": {
+        "fin-01.webp": [
+          800,
+          600
+        ],
+        "fin-02.webp": [
+          819,
+          1024
+        ],
+        "img-01.webp": [
+          1920,
+          1080
+        ],
+        "img-02.webp": [
+          300,
+          296
+        ],
+        "img-03.webp": [
+          419,
+          420
+        ]
+      },
+      "hashes": {
+        "fin-01.webp": "fad911355fb9fcb9c72fac0648cae3c7bcfa983b64a4c9d613b6dd656c3ccf4a",
+        "fin-02.webp": "d746a67db6873df7d9dc5db0a134702b5f4bac8621ad95b21f0a8b068d79d873",
+        "img-01.webp": "ec28c7637783176c8c9425d8caa62db9c7fa175413ae197417d15970d03025b2",
+        "img-02.webp": "ce278eb889d64eddb6156bf2e554029fe882d47a4537e86c8a2bf9e6c70ce037",
+        "img-03.webp": "3a1ccc600f3367f0c8125a83639786c7fdd43e9034859fc24483cf0d9f280e3d"
+      },
+      "content": "## Result\n\nPublic-web Richard Heart photo plates for likeness locks (stage, studio, top-hat, outdoor).\n\n## How to use\n\n1. Attach 1–3 as img-ref.\n2. Prefer clean face plates over editorial collage art.\n\n## Notes\n\n- Harvested from public press / wiki mirrors 2026-12-04.\n- Treat as refs, not exclusive stock."
     },
     {
       "id": "custom-rhpepe-meme-70",
@@ -8866,6 +9281,156 @@
   ],
   "assets": [
     {
+      "file": "_orphan-renumber/img-01.webp",
+      "category": "_orphan-renumber",
+      "hash": "6a3023a5c0262c265600f672b7153cac45a268bb1805ceccb7a971d382b61d61"
+    },
+    {
+      "file": "_orphan-renumber/img-02.webp",
+      "category": "_orphan-renumber",
+      "hash": "1eddf2b7a1b9dd435c9f2c39133cdaf77a6c74db71345ca1bb9a74295f5b2cd5"
+    },
+    {
+      "file": "_orphan-renumber/img-03.webp",
+      "category": "_orphan-renumber",
+      "hash": "98ac3a33be8e43e4cf270054db56fb81d5ad135e2f91a6be9ff089fea105f398"
+    },
+    {
+      "file": "_orphan-renumber/img-04.webp",
+      "category": "_orphan-renumber",
+      "hash": "b5f7a96a386116ee224ffdc96f81d5110164b616c49223d0d807f3e711399e65"
+    },
+    {
+      "file": "_orphan-renumber/img-05.webp",
+      "category": "_orphan-renumber",
+      "hash": "bce884723229b0054a6b4ae449b26e4c4be8f7f7f7c2814e2d1bad991e60602d"
+    },
+    {
+      "file": "_orphan-renumber/img-06.webp",
+      "category": "_orphan-renumber",
+      "hash": "eef77a22b3b010c3c6365a85b08753335c205cebccfe14f6cc45b0c96d7b6154"
+    },
+    {
+      "file": "_orphan-renumber/img-07.webp",
+      "category": "_orphan-renumber",
+      "hash": "bf33221686ba1848babddfc149b3eae715acedfb1b4406d5f6d388dc2e378733"
+    },
+    {
+      "file": "_orphan-renumber/img-08.webp",
+      "category": "_orphan-renumber",
+      "hash": "a1d0234afc03b918f0c447cc2d36b06f06f630bbc27fb9ebf63cf10f60231a4b"
+    },
+    {
+      "file": "_orphan-renumber/img-09.webp",
+      "category": "_orphan-renumber",
+      "hash": "abd855047abfda828953e5d9327fe616033889699903736d25936621e0fc1a09"
+    },
+    {
+      "file": "_orphan-renumber/img-10.webp",
+      "category": "_orphan-renumber",
+      "hash": "50517960f661b7ceeb0e69bffb7919864f75c726dfdb901b015698fdaa778d90"
+    },
+    {
+      "file": "_orphan-renumber/img-11.webp",
+      "category": "_orphan-renumber",
+      "hash": "7372ca5beb280764d93f2909ff8f66a1d5b2c9e4ceb70ba9d213a2623847a8a0"
+    },
+    {
+      "file": "_orphan-renumber/img-12.webp",
+      "category": "_orphan-renumber",
+      "hash": "1805dc7a64b91ca0e0d669b65ea17ce696964f22897d8b30e22d13a092fde847"
+    },
+    {
+      "file": "_orphan-renumber/img-13.webp",
+      "category": "_orphan-renumber",
+      "hash": "939bc4facd99fc965823feb15e45681b425720b4dbfad0136737d205a6d04f52"
+    },
+    {
+      "file": "_orphan-renumber/img-14.webp",
+      "category": "_orphan-renumber",
+      "hash": "5e2365216710e826ed18342f8a564e80532f333fa87c0dec0908b3565aa9ecf2"
+    },
+    {
+      "file": "_orphan-renumber/img-15.webp",
+      "category": "_orphan-renumber",
+      "hash": "d07243c6617420c3fd57932ae161f6c7b1dc0ac78b7c94e1888064ed61399bee"
+    },
+    {
+      "file": "_orphan-renumber/img-16.webp",
+      "category": "_orphan-renumber",
+      "hash": "47756d276acbbb2d9068a56d59d55cc455bf411824597c6fdc503be2d23561ec"
+    },
+    {
+      "file": "_orphan-renumber/img-17.webp",
+      "category": "_orphan-renumber",
+      "hash": "8a75eb64cd690ab0e3d688405af252e6e5c36d48a9f61a16af947e194004dec2"
+    },
+    {
+      "file": "_orphan-renumber/img-18.webp",
+      "category": "_orphan-renumber",
+      "hash": "55c1cfb2f99fc50045004d3f3ea819f2d7faa00cce694cc4a37b978d6b99ce3a"
+    },
+    {
+      "file": "_orphan-renumber/img-19.webp",
+      "category": "_orphan-renumber",
+      "hash": "72cf6e96c5b3f3c5afbd873842a028c3e17bbb9a9df0216d6a414e3cf7af40c6"
+    },
+    {
+      "file": "_orphan-renumber/img-20.webp",
+      "category": "_orphan-renumber",
+      "hash": "0dd5f8efdff591b102c89716ea0bd97c1f5146263baeceb14c18fea36cd361f9"
+    },
+    {
+      "file": "_orphan-renumber/img-21.webp",
+      "category": "_orphan-renumber",
+      "hash": "26eb324debb212a05647115218fbc9420531f1894eaa654515c978f3139aff22"
+    },
+    {
+      "file": "_orphan-renumber/img-22.webp",
+      "category": "_orphan-renumber",
+      "hash": "284c49f8da18e10658013f653bc4aba3f54a0b97b9a08a0dc609926ae33086a3"
+    },
+    {
+      "file": "_orphan-renumber/img-23.webp",
+      "category": "_orphan-renumber",
+      "hash": "127652e462b85bb27f121512a0a29773a6af7aff9a62714195fd3ff6b2a5a5ad"
+    },
+    {
+      "file": "_orphan-renumber/img-24.webp",
+      "category": "_orphan-renumber",
+      "hash": "84c2a60f7078592d538d85d28d764a4764dc4a5de8708350cb8c09544aeb0d39"
+    },
+    {
+      "file": "_orphan-renumber/img-25.webp",
+      "category": "_orphan-renumber",
+      "hash": "636ec287d7c1ead3b1181f446a6f6f77acd0e4eab9f99c09900847f9f3d85720"
+    },
+    {
+      "file": "_orphan-renumber/img-26.webp",
+      "category": "_orphan-renumber",
+      "hash": "2fb345f6f9b5bb15dd31760a26d4f2dda5462f70b080b802deacd63a726dc6d2"
+    },
+    {
+      "file": "_orphan-renumber/img-27.webp",
+      "category": "_orphan-renumber",
+      "hash": "d11f50e4e0827dddfc92407342dd15c9d5b0a350c5072518263c9475ad103969"
+    },
+    {
+      "file": "_orphan-renumber/img-28.webp",
+      "category": "_orphan-renumber",
+      "hash": "a1cae510f9be4d900d059ca9f400d3ed73515bd8b66f010a9114e0a0983fd27a"
+    },
+    {
+      "file": "_orphan-renumber/img-29.webp",
+      "category": "_orphan-renumber",
+      "hash": "218a1fbca094c43cd8df707c363e8743b08d8a6bb3d7bf7d568f0d169864e26a"
+    },
+    {
+      "file": "_orphan-renumber/img-30.webp",
+      "category": "_orphan-renumber",
+      "hash": "636ec287d7c1ead3b1181f446a6f6f77acd0e4eab9f99c09900847f9f3d85720"
+    },
+    {
       "file": "bulk/img-10.webp",
       "category": "bulk",
       "hash": "72aec18f4fe2e48872dbd51629063cda5f933ef1a62967bc70d83a7dfe6e7285"
@@ -8981,6 +9546,326 @@
       "hash": "0454487128878bb80e90b92efa9a65960b0777e6dfa9e6d70661a3eef394c4b0"
     },
     {
+      "file": "img-ref/img-01.webp",
+      "category": "img-ref",
+      "hash": "a7426195a9e3a12f407e97f086412343e891708872ece21749ecf23f4e913554"
+    },
+    {
+      "file": "img-ref/img-02.webp",
+      "category": "img-ref",
+      "hash": "cbe84b967a5ecf9f65a287092ec6956f0e8656ff9a548ba264dc670472e92254"
+    },
+    {
+      "file": "img-ref/img-03.webp",
+      "category": "img-ref",
+      "hash": "05d84ea05d797753711f39d1a3ee0049b0fa658b9feb0d375ac30a55cf7912dc"
+    },
+    {
+      "file": "img-ref/img-04.webp",
+      "category": "img-ref",
+      "hash": "c3608e6cf96e07e527eea23b37372cc8ed366afeb10aecbc3cee43c75ae09b61"
+    },
+    {
+      "file": "img-ref/img-05.webp",
+      "category": "img-ref",
+      "hash": "7f7509c4f7fb5c637d1e6da187641856cbbf1399b9b4aaae2547e0b43c0f7107"
+    },
+    {
+      "file": "img-ref/img-06.webp",
+      "category": "img-ref",
+      "hash": "cb9f0a1c5cbc84c60ffdff2882e9f5d66b47c7648569cf3c7ebab42436875a3f"
+    },
+    {
+      "file": "img-ref/img-07.webp",
+      "category": "img-ref",
+      "hash": "afa4a97141a135a0614cea925485bde37eb4a1956e18bb6cb7b62b6cb8a90bec"
+    },
+    {
+      "file": "img-ref/img-08.webp",
+      "category": "img-ref",
+      "hash": "622f97e23f96dd7e2a2eed1d46426954f1a7ac890aca7f44a253035ff8621dd8"
+    },
+    {
+      "file": "img-ref/img-09.webp",
+      "category": "img-ref",
+      "hash": "b81fbe1a99e8edeb73048c681f0a77bb480cefc624fd57bce506314ca8428c98"
+    },
+    {
+      "file": "img-ref/img-10.webp",
+      "category": "img-ref",
+      "hash": "bf3e1d3e1b3397b4c27d76ca0fdf0d05361cbf9085fe728aedef6d5470e928c8"
+    },
+    {
+      "file": "img-ref/img-11.webp",
+      "category": "img-ref",
+      "hash": "e7ea06ee19a2e4d4823500b3efe2964d4ceb2fcb86ea823e2b7be80bd97fd7a9"
+    },
+    {
+      "file": "img-ref/img-12.webp",
+      "category": "img-ref",
+      "hash": "bef9de51f71f68106a5b28b42a93ab069936ede095d662666359c2859179605f"
+    },
+    {
+      "file": "img-ref/img-13.webp",
+      "category": "img-ref",
+      "hash": "1ac81ce877daf2036ad65f454dd1f2c10403d92dfe52373014fe788ded1c51a0"
+    },
+    {
+      "file": "img-ref/img-14.webp",
+      "category": "img-ref",
+      "hash": "5d7b6827eaa49d5e9ad5708117087ff98e7dd8fd9b8ec34d6e7a88caccb02a80"
+    },
+    {
+      "file": "img-ref/img-15.webp",
+      "category": "img-ref",
+      "hash": "932d3f6e375c69cacbf08a0a3da71020944739e050007334eef5edeeaaff7f26"
+    },
+    {
+      "file": "img-ref/img-16.webp",
+      "category": "img-ref",
+      "hash": "939e9b8fb58de212aa972a89b0a20c5edc87a2445d2992f5f658f26a8cb03c18"
+    },
+    {
+      "file": "img-ref/img-17.webp",
+      "category": "img-ref",
+      "hash": "13d6f6cf75b5b940b521ea12f9a86191938c38d93d1c84a50bdeafa2290492c1"
+    },
+    {
+      "file": "img-ref/img-18.webp",
+      "category": "img-ref",
+      "hash": "e99e34ec1f83f2e4e9e9365e9528f04176c23e5e97069d721bc8a21507c535f7"
+    },
+    {
+      "file": "img-ref/img-19.webp",
+      "category": "img-ref",
+      "hash": "10f4679762bf6eeb4b3af871257eeba9dfb2da9a7ea8f700be0cba66ce1f36d0"
+    },
+    {
+      "file": "img-ref/img-20.webp",
+      "category": "img-ref",
+      "hash": "ec28c7637783176c8c9425d8caa62db9c7fa175413ae197417d15970d03025b2"
+    },
+    {
+      "file": "img-ref/img-21.webp",
+      "category": "img-ref",
+      "hash": "fad911355fb9fcb9c72fac0648cae3c7bcfa983b64a4c9d613b6dd656c3ccf4a"
+    },
+    {
+      "file": "img-ref/img-22.webp",
+      "category": "img-ref",
+      "hash": "ce278eb889d64eddb6156bf2e554029fe882d47a4537e86c8a2bf9e6c70ce037"
+    },
+    {
+      "file": "img-ref/img-23.webp",
+      "category": "img-ref",
+      "hash": "3a1ccc600f3367f0c8125a83639786c7fdd43e9034859fc24483cf0d9f280e3d"
+    },
+    {
+      "file": "img-ref/img-24.webp",
+      "category": "img-ref",
+      "hash": "4b0c007d1f19fd3fe67d81bca73a18418dc7af7a964b2d7dc80557c1d4e1293c"
+    },
+    {
+      "file": "img-ref/img-25.webp",
+      "category": "img-ref",
+      "hash": "d746a67db6873df7d9dc5db0a134702b5f4bac8621ad95b21f0a8b068d79d873"
+    },
+    {
+      "file": "img-ref/img-26.webp",
+      "category": "img-ref",
+      "hash": "a0a7eb2773a7f5a5c8db3aaa50923c6e87c3729a898cc2592763c9da6057ae85"
+    },
+    {
+      "file": "img-ref/img-27.webp",
+      "category": "img-ref",
+      "hash": "505b3de9f6a4362c908b48dedb3229284c0687ed81708a21c56886c4c7f1f6a2"
+    },
+    {
+      "file": "img-ref/img-28.webp",
+      "category": "img-ref",
+      "hash": "8478ad8c575ecd85994ea9b81e360d19f04d9df2a607fd6954d2d706f3b74980"
+    },
+    {
+      "file": "img-ref/img-29.webp",
+      "category": "img-ref",
+      "hash": "08c1b4087cc38867de8d6497f5f60db1313ccef622eb2ccd21fa19aaf7d4ff53"
+    },
+    {
+      "file": "img-ref/img-30.webp",
+      "category": "img-ref",
+      "hash": "f7beca69f668f63b6594fb33f76d525c24354669691d8e25f4b620ca021c0812"
+    },
+    {
+      "file": "img-ref/img-31.webp",
+      "category": "img-ref",
+      "hash": "e6175c08223758eb975abd9e11a87ae6fe70d6d82419816a032e2a3803571325"
+    },
+    {
+      "file": "img-ref/img-32.webp",
+      "category": "img-ref",
+      "hash": "420abd18de6277113d6c73f7c9325ecb3479791d2849b4c5294f4583f182b311"
+    },
+    {
+      "file": "img-ref/img-33.webp",
+      "category": "img-ref",
+      "hash": "e8e5459bd34fa4a4954b483f3a17640d20f3d5b6e8fe166eea2a7ccfa7d26eab"
+    },
+    {
+      "file": "img-ref/img-34.webp",
+      "category": "img-ref",
+      "hash": "0af94b5fa887b01fc1862386602e61488d4866b67c06fa62e733d4f8cd1fed97"
+    },
+    {
+      "file": "img-ref/img-35.webp",
+      "category": "img-ref",
+      "hash": "011f36d47d62716b500b346766d066f2fbf65dbd068662df58590121a536ec5b"
+    },
+    {
+      "file": "img-ref/img-36.webp",
+      "category": "img-ref",
+      "hash": "d2db02c54b051f858b7c7a813d23cfbf17502a9781cb64a3e9b99a9406f97014"
+    },
+    {
+      "file": "img-ref/img-37.webp",
+      "category": "img-ref",
+      "hash": "c6788047545e5d065d453586d22c291c80615ab13a6dd81e3b60f1cc9f4dd7d9"
+    },
+    {
+      "file": "img-ref/img-38.webp",
+      "category": "img-ref",
+      "hash": "4665506b7590c692ef8cb4f66b6c205b63a0687788de4687f4d58a42dcb1bf75"
+    },
+    {
+      "file": "img-ref/img-39.webp",
+      "category": "img-ref",
+      "hash": "bbc9534a11890e24217abedeb935c8e3f1e2bccc2f2c4b21c9dbabdea0e15c82"
+    },
+    {
+      "file": "img-ref/img-40.webp",
+      "category": "img-ref",
+      "hash": "30432fa2570caa341409d6681c184b7d74ab7ece1c69ecb5adb0ea8c4aae188c"
+    },
+    {
+      "file": "img-ref/img-41.webp",
+      "category": "img-ref",
+      "hash": "579a7bee8c18a08223cc49db7df60cf2a773475de31f4e696a27c13d22a8a0a4"
+    },
+    {
+      "file": "img-ref/img-42.webp",
+      "category": "img-ref",
+      "hash": "ff2286cf4d437657d0dceaf8ffa3d3c4d3715165eac4975cbf17dce53a77f368"
+    },
+    {
+      "file": "img-ref/img-43.webp",
+      "category": "img-ref",
+      "hash": "c6f7af61e3e302d7a8160d594e3bb79df534ea849282b5ae5d40f94c72658a38"
+    },
+    {
+      "file": "img-ref/img-44.webp",
+      "category": "img-ref",
+      "hash": "7550e74fd2bd0028c61c5dd2c33b80a6e9fdc84489fb41e903c8b2f725eae420"
+    },
+    {
+      "file": "img-ref/img-45.webp",
+      "category": "img-ref",
+      "hash": "6849ec208389087480942ba2a6f61c57873ee554a7dd1feae2db4e8672f5e92d"
+    },
+    {
+      "file": "img-ref/img-46.webp",
+      "category": "img-ref",
+      "hash": "bb298973f0912c7c8c776769f1f9b8f5af01bc2c212e520409018091e0119540"
+    },
+    {
+      "file": "img-ref/img-47.webp",
+      "category": "img-ref",
+      "hash": "1b7b702e0e9c4384f26543f73005522492f015e11fcd26b3d33501e2ec50e1fb"
+    },
+    {
+      "file": "img-ref/img-48.webp",
+      "category": "img-ref",
+      "hash": "c12bff72609ee86176949ba2558fc2481fcf4fbdaa571550bde0a12d554ef743"
+    },
+    {
+      "file": "img-ref/img-49.webp",
+      "category": "img-ref",
+      "hash": "9be7f31103f38fe9c193aae28287def8b99014e252859b4eb33543856e6c9bea"
+    },
+    {
+      "file": "img-ref/img-50.webp",
+      "category": "img-ref",
+      "hash": "5c2bf03fc84d9f2840dea5410f692697c2c6bceb3112d696c4e306cd4ac876e1"
+    },
+    {
+      "file": "img-ref/img-51.webp",
+      "category": "img-ref",
+      "hash": "37a847454b60bb0c7f2d4419e71aade023645c91d6784f18c8e02b15884108d8"
+    },
+    {
+      "file": "img-ref/img-52.webp",
+      "category": "img-ref",
+      "hash": "45052b9322f22c8340ff5206bf2f06ab8fd871f4bad6d270b59490945784b0a7"
+    },
+    {
+      "file": "img-ref/img-53.webp",
+      "category": "img-ref",
+      "hash": "e6a797b98e50a405a61e6721ff0db06c22665d17db3d3920bee96220c1df40ea"
+    },
+    {
+      "file": "img-ref/img-54.webp",
+      "category": "img-ref",
+      "hash": "7bdc956b233b1c36aaf3c4eda7af5a5a5dc16bd8893807bb7f3d855e69b77114"
+    },
+    {
+      "file": "img-ref/img-55.webp",
+      "category": "img-ref",
+      "hash": "3ea7318f8120778d3314dbf656e7cbc137a860e5ffb605f3f59962d372fe5cbb"
+    },
+    {
+      "file": "img-ref/img-56.webp",
+      "category": "img-ref",
+      "hash": "f3745c8298bc6e6d291959eff37d5e0b0eff565f537796a12f5ee7ec9b5a708e"
+    },
+    {
+      "file": "img-ref/img-57.webp",
+      "category": "img-ref",
+      "hash": "15114ffeb9ed78528a1f6b258db4e2757fed7535fddfcb297fc1857f8769c574"
+    },
+    {
+      "file": "img-ref/img-58.webp",
+      "category": "img-ref",
+      "hash": "459a22ff307a3120f66c30f2779e6c123bc7bf0fce0933dbc15d9d9033b26e05"
+    },
+    {
+      "file": "img-ref/img-59.webp",
+      "category": "img-ref",
+      "hash": "3a6d58c6d68505e353d9a41aab0a0c58d3904440173482ac6fd39528b858f69a"
+    },
+    {
+      "file": "img-ref/img-60.webp",
+      "category": "img-ref",
+      "hash": "5292994d841ce9c0cedd9b84f73a93ec8de434b46a8bf980f222daba0a7457ad"
+    },
+    {
+      "file": "img-ref/img-61.webp",
+      "category": "img-ref",
+      "hash": "00625355947693e2a7820a10c4ae99318a98bb8bd145465b8ab5441001645295"
+    },
+    {
+      "file": "img-ref/img-62.webp",
+      "category": "img-ref",
+      "hash": "ee860b7a3d1eeef2687060346cd81319a6ce440ddddc0927bba5f5c485d8e7e4"
+    },
+    {
+      "file": "img-ref/img-63.webp",
+      "category": "img-ref",
+      "hash": "f81d72296b9b64577c5c4c0d25d42a4ddd1a7ffbd9c4e29e83b481fce730592b"
+    },
+    {
+      "file": "img-ref/img-64.webp",
+      "category": "img-ref",
+      "hash": "92dbb59da006fb957d9ecadf8e681731d07a9af8bd1c83405fad856fb6df304e"
+    },
+    {
       "file": "logos/hex-coin.webp",
       "category": "logos",
       "hash": "6a3023a5c0262c265600f672b7153cac45a268bb1805ceccb7a971d382b61d61"
@@ -9078,7 +9963,7 @@
     {
       "file": "logos/pulsex.webp",
       "category": "logos",
-      "hash": "d09d0161c5dc39c82c19ff5fcfb0489c3cecf863b2d5246a9b570fe4b4018bbc"
+      "hash": "636ec287d7c1ead3b1181f446a6f6f77acd0e4eab9f99c09900847f9f3d85720"
     },
     {
       "file": "memes/img-02.webp",
@@ -9092,6 +9977,126 @@
     }
   ],
   "assetDims": {
+    "_orphan-renumber/img-01.webp": [
+      1500,
+      1500
+    ],
+    "_orphan-renumber/img-02.webp": [
+      1024,
+      900
+    ],
+    "_orphan-renumber/img-03.webp": [
+      2048,
+      493
+    ],
+    "_orphan-renumber/img-04.webp": [
+      2048,
+      435
+    ],
+    "_orphan-renumber/img-05.webp": [
+      144,
+      144
+    ],
+    "_orphan-renumber/img-06.webp": [
+      144,
+      144
+    ],
+    "_orphan-renumber/img-07.webp": [
+      2048,
+      448
+    ],
+    "_orphan-renumber/img-08.webp": [
+      2000,
+      438
+    ],
+    "_orphan-renumber/img-09.webp": [
+      2000,
+      438
+    ],
+    "_orphan-renumber/img-10.webp": [
+      1400,
+      1227
+    ],
+    "_orphan-renumber/img-11.webp": [
+      1400,
+      1227
+    ],
+    "_orphan-renumber/img-12.webp": [
+      250,
+      250
+    ],
+    "_orphan-renumber/img-13.webp": [
+      250,
+      250
+    ],
+    "_orphan-renumber/img-14.webp": [
+      2048,
+      2048
+    ],
+    "_orphan-renumber/img-15.webp": [
+      320,
+      320
+    ],
+    "_orphan-renumber/img-16.webp": [
+      320,
+      320
+    ],
+    "_orphan-renumber/img-17.webp": [
+      250,
+      250
+    ],
+    "_orphan-renumber/img-18.webp": [
+      2000,
+      310
+    ],
+    "_orphan-renumber/img-19.webp": [
+      2000,
+      310
+    ],
+    "_orphan-renumber/img-20.webp": [
+      1400,
+      1300
+    ],
+    "_orphan-renumber/img-21.webp": [
+      1400,
+      1300
+    ],
+    "_orphan-renumber/img-22.webp": [
+      1920,
+      1920
+    ],
+    "_orphan-renumber/img-23.webp": [
+      2048,
+      683
+    ],
+    "_orphan-renumber/img-24.webp": [
+      144,
+      144
+    ],
+    "_orphan-renumber/img-25.webp": [
+      144,
+      144
+    ],
+    "_orphan-renumber/img-26.webp": [
+      2048,
+      721
+    ],
+    "_orphan-renumber/img-27.webp": [
+      2000,
+      705
+    ],
+    "_orphan-renumber/img-28.webp": [
+      2000,
+      705
+    ],
+    "_orphan-renumber/img-29.webp": [
+      1400,
+      1664
+    ],
+    "_orphan-renumber/img-30.webp": [
+      144,
+      144
+    ],
     "bulk/img-10.webp": [
       1024,
       1024
@@ -9184,6 +10189,262 @@
       1024,
       1024
     ],
+    "img-ref/img-01.webp": [
+      510,
+      680
+    ],
+    "img-ref/img-02.webp": [
+      1365,
+      2048
+    ],
+    "img-ref/img-03.webp": [
+      2048,
+      1365
+    ],
+    "img-ref/img-04.webp": [
+      2048,
+      1365
+    ],
+    "img-ref/img-05.webp": [
+      2048,
+      1365
+    ],
+    "img-ref/img-06.webp": [
+      1365,
+      2048
+    ],
+    "img-ref/img-07.webp": [
+      1365,
+      2048
+    ],
+    "img-ref/img-08.webp": [
+      1365,
+      2048
+    ],
+    "img-ref/img-09.webp": [
+      2048,
+      1365
+    ],
+    "img-ref/img-10.webp": [
+      1365,
+      2048
+    ],
+    "img-ref/img-11.webp": [
+      1365,
+      2048
+    ],
+    "img-ref/img-12.webp": [
+      887,
+      2048
+    ],
+    "img-ref/img-13.webp": [
+      793,
+      1796
+    ],
+    "img-ref/img-14.webp": [
+      1200,
+      628
+    ],
+    "img-ref/img-15.webp": [
+      800,
+      952
+    ],
+    "img-ref/img-16.webp": [
+      1280,
+      720
+    ],
+    "img-ref/img-17.webp": [
+      1080,
+      1920
+    ],
+    "img-ref/img-18.webp": [
+      256,
+      256
+    ],
+    "img-ref/img-19.webp": [
+      960,
+      540
+    ],
+    "img-ref/img-20.webp": [
+      1920,
+      1080
+    ],
+    "img-ref/img-21.webp": [
+      800,
+      600
+    ],
+    "img-ref/img-22.webp": [
+      300,
+      296
+    ],
+    "img-ref/img-23.webp": [
+      419,
+      420
+    ],
+    "img-ref/img-24.webp": [
+      1300,
+      776
+    ],
+    "img-ref/img-25.webp": [
+      819,
+      1024
+    ],
+    "img-ref/img-26.webp": [
+      383,
+      680
+    ],
+    "img-ref/img-27.webp": [
+      383,
+      680
+    ],
+    "img-ref/img-28.webp": [
+      510,
+      680
+    ],
+    "img-ref/img-29.webp": [
+      510,
+      680
+    ],
+    "img-ref/img-30.webp": [
+      382,
+      680
+    ],
+    "img-ref/img-31.webp": [
+      343,
+      680
+    ],
+    "img-ref/img-32.webp": [
+      383,
+      680
+    ],
+    "img-ref/img-33.webp": [
+      553,
+      680
+    ],
+    "img-ref/img-34.webp": [
+      270,
+      360
+    ],
+    "img-ref/img-35.webp": [
+      204,
+      680
+    ],
+    "img-ref/img-36.webp": [
+      680,
+      453
+    ],
+    "img-ref/img-37.webp": [
+      587,
+      680
+    ],
+    "img-ref/img-38.webp": [
+      608,
+      1020
+    ],
+    "img-ref/img-39.webp": [
+      615,
+      1018
+    ],
+    "img-ref/img-40.webp": [
+      510,
+      680
+    ],
+    "img-ref/img-41.webp": [
+      680,
+      510
+    ],
+    "img-ref/img-42.webp": [
+      680,
+      481
+    ],
+    "img-ref/img-43.webp": [
+      680,
+      383
+    ],
+    "img-ref/img-44.webp": [
+      608,
+      1023
+    ],
+    "img-ref/img-45.webp": [
+      680,
+      680
+    ],
+    "img-ref/img-46.webp": [
+      510,
+      680
+    ],
+    "img-ref/img-47.webp": [
+      680,
+      323
+    ],
+    "img-ref/img-48.webp": [
+      270,
+      360
+    ],
+    "img-ref/img-49.webp": [
+      607,
+      1024
+    ],
+    "img-ref/img-50.webp": [
+      607,
+      1024
+    ],
+    "img-ref/img-51.webp": [
+      314,
+      680
+    ],
+    "img-ref/img-52.webp": [
+      496,
+      680
+    ],
+    "img-ref/img-53.webp": [
+      510,
+      680
+    ],
+    "img-ref/img-54.webp": [
+      334,
+      680
+    ],
+    "img-ref/img-55.webp": [
+      383,
+      680
+    ],
+    "img-ref/img-56.webp": [
+      553,
+      680
+    ],
+    "img-ref/img-57.webp": [
+      450,
+      680
+    ],
+    "img-ref/img-58.webp": [
+      541,
+      680
+    ],
+    "img-ref/img-59.webp": [
+      616,
+      1024
+    ],
+    "img-ref/img-60.webp": [
+      383,
+      680
+    ],
+    "img-ref/img-61.webp": [
+      680,
+      680
+    ],
+    "img-ref/img-62.webp": [
+      354,
+      680
+    ],
+    "img-ref/img-63.webp": [
+      304,
+      680
+    ],
+    "img-ref/img-64.webp": [
+      383,
+      680
+    ],
     "logos/hex-coin.webp": [
       1500,
       1500
@@ -9261,8 +10522,8 @@
       705
     ],
     "logos/pulsex.webp": [
-      1400,
-      1664
+      144,
+      144
     ],
     "memes/img-02.webp": [
       1200,

@@ -331,7 +331,7 @@ import { getLayout, dimAttrs } from './js/layout.js';
       renderPost(CLASS_POST_ID, { lesson: true });
     } else if (state.view === 'post') {
       renderPost(state.id);
-    } else if (state.view === 'assets' || state.view === 'memes' || state.view === 'cutouts' || state.view === 'propaganda' || state.view === 'logos') {
+    } else if (state.view === 'assets' || state.view === 'memes' || state.view === 'cutouts' || state.view === 'propaganda' || state.view === 'logos' || state.view === 'originals' || state.view === 'upscales') {
       if (state.view !== galleryMode) {
         galleryMode = state.view;
         assetCategoryFilter = '';

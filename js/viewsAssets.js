@@ -19,15 +19,21 @@ export function createAssetsViews(getEnv) {
   const cutoutPage = mode === 'cutouts';
   const promoPage = mode === 'propaganda';
   const logoPage = mode === 'logos';
+  const originalPage = mode === 'originals';
+  const upscalePage = mode === 'upscales';
   const pool = cutoutPage
     ? assets.filter((a) => a.category === 'cutouts')
     : promoPage
       ? assets.filter((a) => a.category === 'propaganda' || a.category === 'logos')
       : logoPage
         ? assets.filter((a) => a.category === 'logos')
-        : assets.filter((a) => MEME_CATS.has(a.category) === memePage && a.category !== 'propaganda' && a.category !== 'logos');
+        : originalPage
+          ? assets.filter((a) => a.category === 'img-ref')
+          : upscalePage
+            ? []
+            : assets.filter((a) => MEME_CATS.has(a.category) === memePage && a.category !== 'propaganda' && a.category !== 'logos');
   const categories = sortAssetCats([...new Set(pool.map((a) => a.category))]);
-  if (memePage || mode === 'assets' || promoPage) e.assetCategoryFilter = '';
+  if (memePage || mode === 'assets' || promoPage || originalPage || upscalePage) e.assetCategoryFilter = '';
   if (e.assetCategoryFilter && !categories.includes(e.assetCategoryFilter)) e.assetCategoryFilter = '';
   const list = e.assetCategoryFilter ? pool.filter((a) => a.category === e.assetCategoryFilter) : pool;
 
@@ -52,6 +58,10 @@ export function createAssetsViews(getEnv) {
     ...soloRecords.flatMap((r) => personTags(r.post)),
   ])].filter((t) => t !== 'richard-heart').sort();
   const memePosts = memePage ? posts.filter((p) => (p.tags || []).includes('meme') && (p.images || []).some((f) => !f.includes('/'))) : [];
+  const upscalePosts = upscalePage
+    ? posts.filter((p) => (p.tags || []).includes('richard-heart')
+      && (p.images || []).some((f) => isFin(f) && !f.includes('/')))
+    : [];
   const memeTags = [...new Set(memePosts.flatMap((p) => personTags(p)))].sort();
   if (memePage && e.assetTagFilter && e.assetTagFilter !== 'untagged' && !memeTags.includes(e.assetTagFilter)) e.assetTagFilter = '';
   if (!memePage && e.assetTagFilter && e.assetTagFilter !== 'untagged' && !assetTags.includes(e.assetTagFilter)) e.assetTagFilter = '';
@@ -134,8 +144,9 @@ export function createAssetsViews(getEnv) {
     : e.assetTagFilter === 'untagged' ? memePosts.filter((p) => !personTags(p).length)
     : e.assetTagFilter ? memePosts.filter((p) => (p.tags || []).includes(e.assetTagFilter))
     : memePosts;
-  const memeCards = memeList.map((p) => {
-    const files = (p.images || []).filter((f) => !f.includes('/'));
+  const upscaleList = upscalePage ? upscalePosts : [];
+  const remasterCards = (upscalePage ? upscaleList : memeList).map((p) => {
+    const files = (p.images || []).filter((f) => !f.includes('/') && (upscalePage ? isFin(f) : true));
     if (!files.length) return '';
     const start = pairEnds.length;
     const imgs = files.map((f, j) => {
@@ -148,6 +159,8 @@ export function createAssetsViews(getEnv) {
       <figcaption class="asset-cap">${escapeHtml(p.title)}</figcaption>
     </figure>`;
   }).join('');
+  const memeCards = upscalePage ? '' : remasterCards;
+  const upscaleCards = upscalePage ? remasterCards : '';
   const zip = [];
   const pushZip = (path, name) => { if (path) zip.push({ path, name }); };
   for (const r of shownPairs) {
@@ -158,14 +171,27 @@ export function createAssetsViews(getEnv) {
   for (const p of memeList) {
     for (const f of (p.images || []).filter((f) => !f.includes('/'))) pushZip(imageUrl(p, f), `${p.id}/${f}`);
   }
+  for (const p of upscaleList) {
+    for (const f of (p.images || []).filter((f) => isFin(f) && !f.includes('/'))) {
+      pushZip(imageUrl(p, f), `${p.id}/${f}`);
+    }
+  }
   for (const a of visible) {
     if (consumed.has(a.file) || loose.includes(a)) pushZip(assetUrl(a.file), a.file);
   }
   e.zipTargets = zip;
-  e.zipName = memePage ? 'garden-memes.zip' : promoPage ? 'garden-propaganda.zip' : 'garden-assets.zip';
+  e.zipName = memePage
+    ? 'garden-memes.zip'
+    : promoPage
+      ? 'garden-propaganda.zip'
+      : originalPage
+        ? 'garden-originals.zip'
+        : upscalePage
+          ? 'garden-upscales.zip'
+          : 'garden-assets.zip';
   e.lightboxImages = [...pairEnds, ...loose.map((a) => assetUrl(a.file))];
 
-  const catButtons = mode !== 'assets' && !memePage && !promoPage && categories.length > 1 ? ['', ...categories].map((c) =>
+  const catButtons = mode !== 'assets' && !memePage && !promoPage && !originalPage && !upscalePage && categories.length > 1 ? ['', ...categories].map((c) =>
     `<button class="btn btn-sm${e.assetCategoryFilter === c ? ' active-filter' : ''}" data-asset-category="${escapeHtml(c)}">${c ? escapeHtml(assetCatLabel(c)) : 'All'}</button>`
   ).join('') : '';
   const TAG_LABELS = { rhpepe: 'RHpepe' };
@@ -190,36 +216,57 @@ export function createAssetsViews(getEnv) {
     </figure>`;
   };
   const looseCards = loose.map(assetCard).join('');
-  const items = pairCards + soloCards + stackedLoose.join('') + memeCards + looseCards;
+  const items = pairCards + soloCards + stackedLoose.join('') + memeCards + upscaleCards + looseCards;
   const brandGallery = promoPage ? ['HEX', 'PulseChain', 'PulseX', 'ProveX', 'Incentive', 'Posters'].map((title) => {
     const cards = loose.map(assetCard).filter((_, i) => brandOf(loose[i].file) === title).join('');
     return cards ? `<section class="brand-block"><h2>${title}</h2><div class="masonry">${cards}</div></section>` : '';
   }).join('') : '';
+  const fileCount = shownPairs.length + shownSolos.length + stackedLoose.length + loose.length
+    + memeList.length + upscaleList.reduce((n, p) => n + (p.images || []).filter((f) => isFin(f) && !f.includes('/')).length, 0);
   const gallery = brandGallery || (items
     ? `<div class="masonry">${items}</div>`
     : `<div class="empty-state" role="status">
-        <p class="empty-title">${assets.length ? 'Nothing in this filter' : 'No files yet'}</p>
-        <p class="empty-blurb">${assets.length
+        <p class="empty-title">${assets.length || upscalePosts.length ? 'Nothing in this filter' : 'No files yet'}</p>
+        <p class="empty-blurb">${assets.length || upscalePosts.length
           ? 'Try another tag or category.'
           : 'Drop images into data/assets/ or data/memes/ and run the build.'}</p>
       </div>`);
 
+  const pageTitle = logoPage
+    ? 'Logos'
+    : promoPage
+      ? 'Propaganda'
+      : cutoutPage
+        ? 'Cutouts'
+        : memePage
+          ? 'Memes'
+          : originalPage
+            ? 'Originals'
+            : upscalePage
+              ? 'Upscales'
+              : 'Plates';
+  const pageBlurb = logoPage
+    ? 'Marks and icons.'
+    : promoPage
+      ? 'Official marks from HEX, PulseChain, PulseX, and ProveX, then the posters.'
+      : cutoutPage
+        ? 'Subject pulled off its background. Each one links back to the photo it came from.'
+        : memePage
+          ? 'Finished jokes and the community dump. Not the plates you attach to a prompt.'
+          : originalPage
+            ? 'Source Richard Heart photo plates — the refs you attach before the remaster.'
+            : upscalePage
+              ? 'Remastered finals — fashion, flex, frog, suits, and web-ref upscales.'
+              : 'Cutouts. The small picture in the corner is the original.';
+
   setHTML(app, `
     <div class="assets-head">
       <div class="assets-lede">
-        <h1 class="assets-title">${logoPage ? 'Logos' : promoPage ? 'Propaganda' : cutoutPage ? 'Cutouts' : memePage ? 'Memes' : 'Plates'}</h1>
-        <p class="assets-blurb">${logoPage
-          ? 'Marks and icons.'
-          : promoPage
-          ? 'Official marks from HEX, PulseChain, PulseX, and ProveX, then the posters.'
-          : cutoutPage
-          ? 'Subject pulled off its background. Each one links back to the photo it came from.'
-          : memePage
-          ? 'Finished jokes and the community dump. Not the plates you attach to a prompt.'
-          : 'Cutouts. The small picture in the corner is the original.'}</p>
+        <h1 class="assets-title">${pageTitle}</h1>
+        <p class="assets-blurb">${pageBlurb}</p>
       </div>
       <div class="assets-toolbar">
-        <div class="count">${shownPairs.length + shownSolos.length + stackedLoose.length + loose.length + memeList.length} file${shownPairs.length + shownSolos.length + stackedLoose.length + loose.length + memeList.length === 1 ? '' : 's'}</div>
+        <div class="count">${fileCount} file${fileCount === 1 ? '' : 's'}</div>
         ${tagButtons ? `<div class="list-actions">${tagButtons}</div>` : ''}
         ${catButtons ? `<div class="list-actions">${catButtons}</div>` : ''}
         ${(mode === 'assets' || memePage) ? `<div class="sort-bar">
@@ -237,7 +284,7 @@ export function createAssetsViews(getEnv) {
     </div>
     ${gallery}`);
 
-  document.title = `${logoPage ? 'Logos' : promoPage ? 'Propaganda' : cutoutPage ? 'Cutouts' : memePage ? 'Memes' : 'Plates'} — PULSECHAIN GARDEN`;
+  document.title = `${pageTitle} — PULSECHAIN GARDEN`;
   if (e.selectMode) {
     app.querySelectorAll('[data-pick]').forEach((fig) => {
       fig.classList.toggle('is-picked', picked.has(fig.getAttribute('data-pick')));
