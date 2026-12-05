@@ -62,10 +62,11 @@
   gap: var(--sp-4);
 }
 
-/* grid layout: full-width thumbnail on top, title + tags only */
+/* grid layout: full-width thumbnail on top, title + tags only.
+   auto-fill so wide panels use the right half (not a fixed 2-up). */
 .post-list.grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
   gap: var(--sp-3);
 }
 

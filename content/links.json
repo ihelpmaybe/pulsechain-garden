@@ -79,8 +79,33 @@
     },
     {
       "name": "HEX Watch",
-      "url": "https://github.com/ihelpmaybe/HEX-watch",
+      "url": "https://ihelpmaybe.github.io/HEX-watch/",
       "desc": "Stake watcher"
+    },
+    {
+      "name": "HSI Watch",
+      "url": "https://ihelpmaybe.github.io/HSI-watch/",
+      "desc": "Hedron HSI + auctions"
+    },
+    {
+      "name": "HEX TV Guide",
+      "url": "https://ihelpmaybe.github.io/hex-tv-guide/",
+      "desc": "Who is live on HEX / Pulse"
+    },
+    {
+      "name": "PulseTape",
+      "url": "https://ihelpmaybe.github.io/pulsetape/",
+      "desc": "Markets board + HEX lineage"
+    },
+    {
+      "name": "From The Bottom",
+      "url": "https://ihelpmaybe.github.io/thebestchart-archive/",
+      "desc": "Live HEX / Pulse chart"
+    },
+    {
+      "name": "Surveys",
+      "url": "https://ihelpmaybe.github.io/surveys/",
+      "desc": "Forms + teaching decks"
     }
   ],
   "tools": [

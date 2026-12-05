@@ -30,3 +30,8 @@ Finish PulseChain Garden for real — it looks “done” on Pages but is not.
 # CONTEXT
 Operator 2026-12-02: “probably not finished… add prompts… add links… push commits… Tagash/togosh.”
 Local `git status` showed many modified tags + huge untracked content + deleted `data/bulk` assets.
+
+
+## Closed 2026-12-04
+Content/manifest already synced (378 posts). Quality face pass shipped in working tree (grid width, links, dead SOL, favicon). Push pending operator.
+

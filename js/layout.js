@@ -3,9 +3,9 @@
 export const getLayout = () => {
   try {
     const v = localStorage.getItem('garden-layout');
-    return ['grid', 'masonry', 'prompts'].includes(v) ? v : 'list';
+    return ['grid', 'masonry', 'prompts', 'list'].includes(v) ? v : 'grid';
   } catch {
-    return 'list';
+    return 'grid';
   }
 };
 
