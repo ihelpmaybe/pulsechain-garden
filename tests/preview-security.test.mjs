@@ -63,7 +63,9 @@ before(async () => {
   await put(path.join(root, 'data', 'empty.png'), Buffer.alloc(0));
   await put(path.join(sibling, 'outside.png'), 'sibling fixture');
   await mkdir(path.join(root, 'data', 'directory.png'));
+  await mkdir(path.join(root, 'scripts'), { recursive: true });
   await copyFile(new URL('../scripts/serve.mjs', import.meta.url), path.join(root, 'scripts', 'serve.mjs'));
+  await copyFile(new URL('../scripts/apply-sort.mjs', import.meta.url), path.join(root, 'scripts', 'apply-sort.mjs'));
   child = spawn(process.execPath, [path.join(root, 'scripts', 'serve.mjs')], {
     cwd: tmp, env: { ...process.env, PORT: '0' }, stdio: ['ignore', 'pipe', 'inherit'], windowsHide: true,
   });
@@ -166,11 +168,11 @@ test('accepts the two local authorities only at the listening port', async () =>
   }
 });
 
-test('declines write methods and advertises GET and HEAD', async () => {
+test('declines write methods and advertises GET, HEAD, and local POST sort', async () => {
   for (const method of ['POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS', 'TRACE']) {
     const res = await request('/index.html', { method });
     assert.equal(res.status, 405, method);
-    assert.equal(res.headers.allow, 'GET, HEAD');
+    assert.equal(res.headers.allow, 'GET, HEAD, POST');
   }
   assert.equal((await request('/index.html')).body.toString(), 'index.html');
 });

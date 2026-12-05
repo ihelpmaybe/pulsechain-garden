@@ -53,7 +53,7 @@ export function createPagesViews(getEnv) {
     const e = use();
     const {
       app, posts, styles, setHTML, escapeHtml, formatDate, isFin,
-      downloadIconBtn, copyIconBtn, tagPill, dimAttrs, renderMarkdown,
+      downloadIconBtn, copyIconBtn, lightboxAttrs, tagPill, dimAttrs, renderMarkdown,
       typeBadge, codeChip,
     } = e;
   const s = styles.find((x) => x.id === id);
@@ -67,7 +67,7 @@ export function createPagesViews(getEnv) {
   const images = s.images.length
     ? `<div class="post-images">${s.images.map((f, i) => `
         <figure class="post-image-item${isFin(f) ? ' fin' : ''}">
-          <img loading="lazy" src="${imgUrl(f)}" alt="${escapeHtml(s.title)} sample ${i + 1}" data-lightbox="${i}"${dimAttrs(s.dims, f)}>
+          <img loading="lazy" src="${imgUrl(f)}" alt="${escapeHtml(s.title)} sample ${i + 1}" ${lightboxAttrs(i)}${dimAttrs(s.dims, f)}>
           <div class="img-actions">
             ${downloadIconBtn(imgUrl(f), true)}
             ${copyIconBtn(imgUrl(f), true)}
@@ -156,7 +156,10 @@ export function createPagesViews(getEnv) {
         <p>PULSECHAIN GARDEN is a static site. It sets no cookies and has no accounts,
         forms, or comment systems.</p>
         <h2>Analytics</h2>
-        <p>No third-party analytics. Local browsing only unless you host it.</p>
+        <p>Garden itself sets no cookies and has no accounts. On the public hub
+        host (<code>ihelpmaybe.github.io</code>), a first-party visit counter from
+        the same org may load so the operator can see roughly how many people
+        open the site. No ad networks. No third-party trackers.</p>
         <h2>Downloads and clipboard</h2>
         <p>Image downloads, zip bundling, and copy-to-clipboard all happen
         entirely in your browser. Nothing is uploaded anywhere.</p>
@@ -240,10 +243,12 @@ export function createPagesViews(getEnv) {
     const e = use();
     const { els } = e;
     if (!e.lightboxImages.length) return;
+    e.lightboxRestore = document.activeElement;
     e.lightboxIndex = index;
     updateLightbox();
     els.lightbox.hidden = false;
     document.body.style.overflow = 'hidden';
+    queueMicrotask(() => els.lbClose?.focus());
   }
 
   function updateLightbox() {
@@ -252,6 +257,11 @@ export function createPagesViews(getEnv) {
     const src = e.lightboxImages[e.lightboxIndex];
     els.lbImg.src = src;
     els.lbDownload.href = src;
+    const trigger = document.querySelector(`[data-lightbox="${e.lightboxIndex}"]`);
+    const fromThumb = trigger?.getAttribute('alt')?.trim();
+    els.lbImg.alt = fromThumb
+      || decodeURIComponent((src.split('/').pop() || 'image').split('?')[0])
+      || `Image ${e.lightboxIndex + 1}`;
     els.lbCounter.textContent = `${e.lightboxIndex + 1} / ${e.lightboxImages.length}`;
     els.lbPrev.disabled = e.lightboxIndex === 0;
     els.lbNext.disabled = e.lightboxIndex === e.lightboxImages.length - 1;
@@ -263,7 +273,13 @@ export function createPagesViews(getEnv) {
     if (els.lightbox.hidden) return;
     els.lightbox.hidden = true;
     els.lbImg.src = '';
+    els.lbImg.alt = '';
     document.body.style.overflow = '';
+    const restore = e.lightboxRestore;
+    e.lightboxRestore = null;
+    if (restore && typeof restore.focus === 'function') {
+      try { restore.focus(); } catch { /* detached */ }
+    }
   }
 
   return { renderStyles, renderStyle, renderLinks, renderPrivacy, render404, openTree, closeTree, openLightbox, updateLightbox, closeLightbox };

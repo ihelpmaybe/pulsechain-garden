@@ -14,22 +14,32 @@ const host = '127.0.0.1';
 const entries = new Map([
   ['index.html', 'text/html; charset=utf-8'],
   ['404.html', 'text/html; charset=utf-8'],
+  ['look-dials-mockup.html', 'text/html; charset=utf-8'],
   ['styles.css', 'text/css; charset=utf-8'],
   ['app.js', 'text/javascript; charset=utf-8'],
   ['content/manifest.json', 'application/json; charset=utf-8'],
   ['content/prompt-of-day.json', 'application/json; charset=utf-8'],
   ['content/links.json', 'application/json; charset=utf-8'],
+  ['scripts/look-dials-ui.mjs', 'text/javascript; charset=utf-8'],
+  ['scripts/look-dials-engine.mjs', 'text/javascript; charset=utf-8'],
+  ['scripts/look-dials-holiday-engine.mjs', 'text/javascript; charset=utf-8'],
 ]);
-const imageDirs = new Set(['content', 'data', 'styles']);
+const imageDirs = new Set(['data', 'styles']);
 const images = new Map([
   ['.webp', 'image/webp'], ['.png', 'image/png'], ['.jpg', 'image/jpeg'],
   ['.jpeg', 'image/jpeg'], ['.gif', 'image/gif'], ['.avif', 'image/avif'],
   ['.svg', 'image/svg+xml'],
 ]);
+// Recipe media only — no SVG/HTML/JSON sidecars under content/.
+const contentImages = new Map([
+  ['.webp', 'image/webp'], ['.png', 'image/png'], ['.jpg', 'image/jpeg'],
+  ['.jpeg', 'image/jpeg'], ['.gif', 'image/gif'], ['.avif', 'image/avif'],
+]);
 const dirTypes = new Map([
   ['js', new Map([['.js', 'text/javascript; charset=utf-8']])],
   ['styles', new Map([['.css', 'text/css; charset=utf-8'], ...images])],
-  ['content', new Map([['.json', 'application/json; charset=utf-8'], ...images])],
+  // JSON only via `entries` (manifest / potd / links) — not author.md sidecars.
+  ['content', contentImages],
   ['data', images],
 ]);
 
@@ -39,6 +49,7 @@ const policy = [
   "script-src 'self' 'sha256-XizR6KwMhL0hnOeNFDOxC0936dOtSKw4ozH/f+s0mjY=' 'sha256-XZfdydmsqfF2ZBBsfDnZ3rJ1ZIl0W9vOwkiP9K10gJQ=' https://ihelpmaybe.github.io",
   "style-src 'self' 'unsafe-inline'", "img-src 'self' data: https://ihelpmaybe.github.io",
   "connect-src 'self' https://ihelpmaybe.github.io",
+  "frame-src 'self'",
   "base-uri 'none'", "object-src 'none'", "form-action 'none'", "frame-ancestors 'none'",
 ].join('; ');
 
