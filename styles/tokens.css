@@ -17,7 +17,8 @@
 /* ------------------------------------------------- structural tokens */
 :root {
   /* layout */
-  --app-mwidth: 1340px;
+  /* Wide desks: fill usable width; still capped so line length stays sane */
+  --app-mwidth: min(1760px, calc(100vw - 48px));
   --topbar-h: 52px;
   /* --topbar-h: 61px; */
   --hero-thumb: 50%;

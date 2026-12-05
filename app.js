@@ -70,10 +70,6 @@ import { getLayout, dimAttrs } from './js/layout.js';
     getSourceLabel, authorLink, postOrder,
   } = cards;
 
-  /* Donation details (kept for env / optional donate surface). */
-  const SOL_ADDRESS = '9X8pCgb1vZbD8Y3jgpNUqAeeJRmoXPXpgRVRm85JbuCv';
-  const SOL_PROFILE_URL = 'https://pump.fun/profile/golemporium';
-
   let views;
   views = createViews(() => ({
     app, posts, styles, assets, els, setHTML, escapeHtml, formatDate,
@@ -82,7 +78,7 @@ import { getLayout, dimAttrs } from './js/layout.js';
     tagPill, cardHero, authorLink, getLayout, dimAttrs, postOrder, setupPager,
     filteredPosts, imagePairs, pairHref, heroSrc, railSrc, isRes, resLetter,
     promptText, resourceCount, resourceBadge, getSourceLabel, pickPromptOfDay,
-    SOL_ADDRESS, SOL_PROFILE_URL, styleCode, codeChip, typeBadge,
+    styleCode, codeChip, typeBadge,
     assetUrl, assetCatLabel, sortAssetCats, ASSET_CAT_LABEL, ASSET_TAG_SKIP,
     STYLE_TYPE_META, tagColorMap, trackPageview,
     openLightbox: (i) => views.openLightbox(i),
