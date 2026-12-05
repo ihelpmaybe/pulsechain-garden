@@ -24,13 +24,21 @@ const imageDirs = new Set(['content', 'data', 'styles']);
 const images = new Map([
   ['.webp', 'image/webp'], ['.png', 'image/png'], ['.jpg', 'image/jpeg'],
   ['.jpeg', 'image/jpeg'], ['.gif', 'image/gif'], ['.avif', 'image/avif'],
+  ['.svg', 'image/svg+xml'],
+]);
+const dirTypes = new Map([
+  ['js', new Map([['.js', 'text/javascript; charset=utf-8']])],
+  ['styles', new Map([['.css', 'text/css; charset=utf-8'], ...images])],
+  ['content', new Map([['.json', 'application/json; charset=utf-8'], ...images])],
+  ['data', images],
 ]);
 
-// The only inline script is the fixed project-page home link in 404.html.
+// Inline theme boot (index) + project-page home link (404). Visit pixel from hub.
 const policy = [
   "default-src 'none'",
-  "script-src 'self' 'sha256-XZfdydmsqfF2ZBBsfDnZ3rJ1ZIl0W9vOwkiP9K10gJQ='",
-  "style-src 'self' 'unsafe-inline'", "img-src 'self' data:", "connect-src 'self'",
+  "script-src 'self' 'sha256-XizR6KwMhL0hnOeNFDOxC0936dOtSKw4ozH/f+s0mjY=' 'sha256-XZfdydmsqfF2ZBBsfDnZ3rJ1ZIl0W9vOwkiP9K10gJQ=' https://ihelpmaybe.github.io",
+  "style-src 'self' 'unsafe-inline'", "img-src 'self' data: https://ihelpmaybe.github.io",
+  "connect-src 'self' https://ihelpmaybe.github.io",
   "base-uri 'none'", "object-src 'none'", "form-action 'none'", "frame-ancestors 'none'",
 ].join('; ');
 
@@ -52,8 +60,10 @@ function publicFile(target) {
       /^(?:con|prn|aux|nul|conin\$|conout\$|com[0-9¹²³]|lpt[0-9¹²³]) *(?:\.|$)/i.test(part))) return null;
 
   const name = parts.join('/');
+  const ext = path.extname(parts.at(-1)).toLowerCase();
   const type = entries.get(name) ||
-    (imageDirs.has(parts[0]) && parts.length > 1 && images.get(path.extname(parts.at(-1)).toLowerCase()));
+    (parts.length > 1 && dirTypes.get(parts[0])?.get(ext)) ||
+    (imageDirs.has(parts[0]) && parts.length > 1 && images.get(ext));
   return type ? { parts, type } : null;
 }
 
