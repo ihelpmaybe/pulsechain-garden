@@ -27,6 +27,7 @@ export function createPostsViews(getEnv) {
     const parts = [];
 
     parts.push(`
+    <h1 class="visually-hidden">PulseChain Garden prompts</h1>
     <aside class="inspire-tip" role="note">
       <a href="${CLASS_HREF}">Class</a>
       — plate, then the look, then the prompt.
@@ -60,10 +61,10 @@ export function createPostsViews(getEnv) {
         <div class="list-actions">
           <button class="btn btn-sm" data-tree>Tree</button>
           <div class="layout-toggle" role="group" aria-label="Layout">
-            <button class="btn btn-sm${layout === 'list' ? ' active' : ''}" data-layout="list">List</button>
-            <button class="btn btn-sm${layout === 'grid' ? ' active' : ''}" data-layout="grid">Grid</button>
-            <button class="btn btn-sm${layout === 'masonry' ? ' active' : ''}" data-layout="masonry">Masonry</button>
-            <button class="btn btn-sm${layout === 'prompts' ? ' active' : ''}" data-layout="prompts">Prompts</button>
+            <button class="btn btn-sm${layout === 'list' ? ' active' : ''}" data-layout="list" aria-pressed="${layout === 'list'}">List</button>
+            <button class="btn btn-sm${layout === 'grid' ? ' active' : ''}" data-layout="grid" aria-pressed="${layout === 'grid'}">Grid</button>
+            <button class="btn btn-sm${layout === 'masonry' ? ' active' : ''}" data-layout="masonry" aria-pressed="${layout === 'masonry'}">Masonry</button>
+            <button class="btn btn-sm${layout === 'prompts' ? ' active' : ''}" data-layout="prompts" aria-pressed="${layout === 'prompts'}">Prompts</button>
           </div>
         </div>
       </div>
@@ -191,7 +192,7 @@ export function createPostsViews(getEnv) {
     const e = use();
     const {
       app, posts, setHTML, escapeHtml, formatDate, imageUrl, thumbUrl,
-      isFin, isMult, downloadIconBtn, copyIconBtn, tagPill, authorLink,
+      isFin, isMult, downloadIconBtn, copyIconBtn, lightboxAttrs, tagPill, authorLink,
       dimAttrs, postOrder, imagePairs, pairHref, isRes, resLetter,
       renderMarkdown, openLightbox,
     } = e;
@@ -221,7 +222,7 @@ export function createPostsViews(getEnv) {
     const figure = (file, alt, i, extra, badge, styleAttr, imgStyle, variant) => `
     <figure class="post-image-item${extra || ''}"${styleAttr || ''}>
       ${badge || ''}
-      <img loading="lazy" src="${variant ? thumbUrl(p, file) : imageUrl(p, file)}" alt="${escapeHtml(alt)}" data-lightbox="${i}"${variant === 'thumb' ? ' width="320" height="320"' : dimAttrs(p.dims, file)}${imgStyle || ''}>
+      <img loading="lazy" src="${variant ? thumbUrl(p, file) : imageUrl(p, file)}" alt="${escapeHtml(alt)}" ${lightboxAttrs(i)}${variant === 'thumb' ? ' width="320" height="320"' : dimAttrs(p.dims, file)}${imgStyle || ''}>
       <div class="img-actions">
         ${pairFor(file)}
         ${downloadIconBtn(imageUrl(p, file), true)}

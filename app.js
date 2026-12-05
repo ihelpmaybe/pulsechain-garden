@@ -4,7 +4,7 @@
 import { MARK_NAMES, brandOf } from './js/brandMarks.js';
 import {
   escapeHtml, formatDate, imageUrl, thumbUrl, isFin, isMult,
-  ICONS, downloadIconBtn, copyIconBtn,
+  ICONS, downloadIconBtn, copyIconBtn, lightboxAttrs,
 } from './js/helpers.js';
 import { renderMarkdown } from './js/markdown.js';
 import { setHTML, appendHTML, flashButton as flashButtonDom } from './js/dom.js';
@@ -62,6 +62,7 @@ import { trackPageview } from './js/trackPageview.js';
   let promptOfDay = null;
   let lightboxImages = [];
   let lightboxIndex = 0;
+  let lightboxRestore = null;
   let zipTargets = [];
   let zipName = 'images.zip';
 
@@ -91,7 +92,7 @@ import { trackPageview } from './js/trackPageview.js';
   let views;
   views = createViews(() => ({
     app, posts, styles, assets, els, setHTML, escapeHtml, formatDate,
-    imageUrl, thumbUrl, isFin, isMult, ICONS, downloadIconBtn, copyIconBtn,
+    imageUrl, thumbUrl, isFin, isMult, ICONS, downloadIconBtn, copyIconBtn, lightboxAttrs,
     MARK_NAMES, brandOf, renderMarkdown, flashButton, copyImage,
     tagPill, cardHero, authorLink, getLayout, dimAttrs, postOrder, setupPager,
     filteredPosts, imagePairs, pairHref, heroSrc, railSrc, isRes, resLetter,
@@ -125,6 +126,8 @@ import { trackPageview } from './js/trackPageview.js';
     set lightboxImages(v) { lightboxImages = v; },
     get lightboxIndex() { return lightboxIndex; },
     set lightboxIndex(v) { lightboxIndex = v; },
+    get lightboxRestore() { return lightboxRestore; },
+    set lightboxRestore(v) { lightboxRestore = v; },
     get zipTargets() { return zipTargets; },
     set zipTargets(v) { zipTargets = v; },
     get zipName() { return zipName; },
@@ -388,6 +391,14 @@ import { trackPageview } from './js/trackPageview.js';
   });
 
   app.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      const lb = e.target.closest('[data-lightbox]');
+      if (lb && app.contains(lb)) {
+        e.preventDefault();
+        openLightbox(Number(lb.getAttribute('data-lightbox')));
+        return;
+      }
+    }
     if (e.key === 'Enter') {
       const card = e.target.closest('[data-post]');
       if (card) location.hash = `#/post/${encodeURIComponent(card.getAttribute('data-post'))}`;
@@ -421,9 +432,22 @@ import { trackPageview } from './js/trackPageview.js';
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && els.lightbox.hidden) { closeTree(); return; }
     if (els.lightbox.hidden) return;
-    if (e.key === 'Escape') closeLightbox();
-    if (e.key === 'ArrowLeft' && lightboxIndex > 0) { lightboxIndex--; updateLightbox(); }
-    if (e.key === 'ArrowRight' && lightboxIndex < lightboxImages.length - 1) { lightboxIndex++; updateLightbox(); }
+    if (e.key === 'Escape') { e.preventDefault(); closeLightbox(); return; }
+    if (e.key === 'ArrowLeft' && lightboxIndex > 0) { lightboxIndex--; updateLightbox(); return; }
+    if (e.key === 'ArrowRight' && lightboxIndex < lightboxImages.length - 1) { lightboxIndex++; updateLightbox(); return; }
+    if (e.key === 'Tab') {
+      const nodes = [...els.lightbox.querySelectorAll('button:not([disabled]), a[href]')];
+      if (!nodes.length) return;
+      const first = nodes[0];
+      const last = nodes[nodes.length - 1];
+      if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault();
+        first.focus();
+      }
+    }
   });
 
   async function init() {
@@ -465,7 +489,7 @@ import { trackPageview } from './js/trackPageview.js';
 
       renderRoute();
     } catch (err) {
-      setHTML(app, `<div class="status">Failed to load content: ${escapeHtml(err.message)}.<br>
+      setHTML(app, `<div class="status" role="alert">Failed to load content: ${escapeHtml(err.message)}.<br>
         Run <code>npm run build</code> to generate <code>content/manifest.json</code>.</div>`);
     }
   }

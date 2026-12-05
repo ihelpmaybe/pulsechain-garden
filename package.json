@@ -12,6 +12,7 @@
     "build": "node scripts/optimize-images.mjs && node scripts/build-manifest.mjs",
     "placeholders": "node scripts/generate-placeholders.mjs",
     "serve": "node scripts/serve.mjs",
+    "test": "node --test tests/preview-security.test.mjs",
     "sim:dials": "node scripts/sim-look-dials.mjs",
     "sim:dials:heavy": "node scripts/sim-look-dials.mjs 25000"
   },

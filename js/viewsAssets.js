@@ -12,7 +12,7 @@ export function createAssetsViews(getEnv) {
     const e = use();
     const {
       app, posts, assets, setHTML, escapeHtml, imageUrl, isFin,
-      downloadIconBtn, copyIconBtn, MARK_NAMES, brandOf, dimAttrs,
+      downloadIconBtn, copyIconBtn, lightboxAttrs, MARK_NAMES, brandOf, dimAttrs,
       imagePairs, assetUrl, assetCatLabel, sortAssetCats, picked,
     } = e;
   const memePage = mode === 'memes';
@@ -89,8 +89,8 @@ export function createAssetsViews(getEnv) {
     pairEnds.push(cutoutSrc, sourceSrc);
     return `
     <figure class="masonry-item pair-stack" data-pick="post:${escapeHtml(cutoutPost.id)}">
-      <img loading="lazy" src="${cutoutSrc}" alt="${escapeHtml(pair.cutout.title)}" data-lightbox="${cutoutI}"${dimAttrs(cutoutPost.dims, pair.cutout.file)}>
-      <img class="orig-peek" loading="lazy" src="${sourceSrc}" alt="${escapeHtml(pair.asset.title)} original" data-lightbox="${cutoutI + 1}">
+      <img loading="lazy" src="${cutoutSrc}" alt="${escapeHtml(pair.cutout.title)}" ${lightboxAttrs(cutoutI)}${dimAttrs(cutoutPost.dims, pair.cutout.file)}>
+      <img class="orig-peek" loading="lazy" src="${sourceSrc}" alt="${escapeHtml(pair.asset.title)} original" ${lightboxAttrs(cutoutI + 1)}>
       <figcaption class="asset-cap">${escapeHtml(pair.asset.title)}</figcaption>
     </figure>`;
   }).join('');
@@ -102,7 +102,7 @@ export function createAssetsViews(getEnv) {
     pairEnds.push(src);
     return `
     <figure class="masonry-item pair-stack" data-pick="post:${escapeHtml(r.post.id)}">
-      <img loading="lazy" src="${src}" alt="${escapeHtml(r.post.title)}" data-lightbox="${i}"${dimAttrs(r.post.dims, r.file)}>
+      <img loading="lazy" src="${src}" alt="${escapeHtml(r.post.title)}" ${lightboxAttrs(i)}${dimAttrs(r.post.dims, r.file)}>
       <figcaption class="asset-cap">${escapeHtml(r.post.title)}</figcaption>
     </figure>`;
   }).join('');
@@ -133,8 +133,8 @@ export function createAssetsViews(getEnv) {
       pairEnds.push(assetUrl(slot.fin.file), assetUrl(slot.img.file));
       stackedLoose.push(`
     <figure class="masonry-item pair-stack" data-pick="file:${escapeHtml(slot.fin.file)}" data-mate="${escapeHtml(slot.img.file)}">
-      <img loading="lazy" src="${assetUrl(slot.fin.file)}" alt="${escapeHtml(assetCatLabel(slot.fin.category))} cutout" data-lightbox="${i}"${dimAttrs(e.assetDims, slot.fin.file)}>
-      <img class="orig-peek" loading="lazy" src="${assetUrl(slot.img.file)}" alt="${escapeHtml(assetCatLabel(slot.img.category))} original" data-lightbox="${i + 1}">
+      <img loading="lazy" src="${assetUrl(slot.fin.file)}" alt="${escapeHtml(assetCatLabel(slot.fin.category))} cutout" ${lightboxAttrs(i)}${dimAttrs(e.assetDims, slot.fin.file)}>
+      <img class="orig-peek" loading="lazy" src="${assetUrl(slot.img.file)}" alt="${escapeHtml(assetCatLabel(slot.img.category))} original" ${lightboxAttrs(i + 1)}>
       <figcaption class="asset-cap">${escapeHtml(assetCatLabel(slot.fin.category))}</figcaption>
     </figure>`);
     }
@@ -151,7 +151,7 @@ export function createAssetsViews(getEnv) {
     const start = pairEnds.length;
     const imgs = files.map((f, j) => {
       pairEnds.push(imageUrl(p, f));
-      return `<img loading="lazy" src="${imageUrl(p, f)}" alt="${escapeHtml(p.title)}" data-lightbox="${start + j}"${dimAttrs(p.dims, f)}>`;
+      return `<img loading="lazy" src="${imageUrl(p, f)}" alt="${escapeHtml(p.title)}" ${lightboxAttrs(start + j)}${dimAttrs(p.dims, f)}>`;
     }).join('');
     return `
     <figure class="masonry-item pair-stack" data-pick="post:${escapeHtml(p.id)}">
@@ -207,7 +207,7 @@ export function createAssetsViews(getEnv) {
     const cap = promoPage ? (MARK_NAMES[base] || base) : assetCatLabel(a.category);
     return `
     <figure class="masonry-item${isFin(base) ? ' fin' : ''}" data-pick="file:${escapeHtml(a.file)}">
-      <img loading="lazy" src="${assetUrl(a.file)}" alt="${escapeHtml(cap)}" data-lightbox="${pairEnds.length + i}"${dimAttrs(e.assetDims, a.file)}>
+      <img loading="lazy" src="${assetUrl(a.file)}" alt="${escapeHtml(cap)}" ${lightboxAttrs(pairEnds.length + i)}${dimAttrs(e.assetDims, a.file)}>
       <figcaption class="asset-cap">${escapeHtml(cap)}</figcaption>
       <div class="img-actions">
         ${downloadIconBtn(assetUrl(a.file), true)}
