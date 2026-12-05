@@ -16,6 +16,8 @@ export function readHash() {
     return { view: 'post', id };
   }
   if (path === 'assets' || path === 'cutouts') return { view: 'assets' };
+  if (path === 'originals') return { view: 'originals' };
+  if (path === 'upscales') return { view: 'upscales' };
   if (path === 'memes') return { view: 'memes' };
   if (path === 'propaganda' || path === 'logos') return { view: 'propaganda' };
   if (path === 'styles') return { view: 'styles' };
