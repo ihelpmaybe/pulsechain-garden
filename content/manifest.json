@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T12:00:28.417Z",
+  "generated": "2026-12-05T12:48:11.662Z",
   "posts": [
     {
       "id": "burberry-check-cap",
@@ -6906,20 +6906,20 @@
       "hero": "50% 50%",
       "refs": {
         "img-ref": [
-          "drop-01.webp",
-          "drop-02.webp",
-          "drop-03.webp",
-          "drop-04.webp",
-          "drop-05.webp",
-          "drop-06.webp",
-          "drop-07.webp",
-          "drop-08.webp",
-          "drop-09.webp",
-          "drop-10.webp",
-          "drop-11.webp",
-          "drop-12.webp",
-          "drop-13.webp",
-          "drop-14.webp"
+          "ref-01.webp",
+          "ref-02.webp",
+          "ref-03.webp",
+          "ref-04.webp",
+          "ref-05.webp",
+          "ref-06.webp",
+          "ref-07.webp",
+          "ref-08.webp",
+          "ref-09.webp",
+          "ref-10.webp",
+          "ref-11.webp",
+          "ref-12.webp",
+          "ref-13.webp",
+          "ref-14.webp"
         ]
       },
       "dims": {
@@ -6935,59 +6935,59 @@
           334,
           680
         ],
-        "img-ref/drop-01.webp": [
+        "img-ref/ref-01.webp": [
           314,
           680
         ],
-        "img-ref/drop-02.webp": [
+        "img-ref/ref-02.webp": [
           496,
           680
         ],
-        "img-ref/drop-03.webp": [
+        "img-ref/ref-03.webp": [
           510,
           680
         ],
-        "img-ref/drop-04.webp": [
+        "img-ref/ref-04.webp": [
           334,
           680
         ],
-        "img-ref/drop-05.webp": [
+        "img-ref/ref-05.webp": [
           383,
           680
         ],
-        "img-ref/drop-06.webp": [
+        "img-ref/ref-06.webp": [
           553,
           680
         ],
-        "img-ref/drop-07.webp": [
+        "img-ref/ref-07.webp": [
           450,
           680
         ],
-        "img-ref/drop-08.webp": [
+        "img-ref/ref-08.webp": [
           541,
           680
         ],
-        "img-ref/drop-09.webp": [
+        "img-ref/ref-09.webp": [
           616,
           1024
         ],
-        "img-ref/drop-10.webp": [
+        "img-ref/ref-10.webp": [
           383,
           680
         ],
-        "img-ref/drop-11.webp": [
+        "img-ref/ref-11.webp": [
           680,
           680
         ],
-        "img-ref/drop-12.webp": [
+        "img-ref/ref-12.webp": [
           354,
           680
         ],
-        "img-ref/drop-13.webp": [
+        "img-ref/ref-13.webp": [
           304,
           680
         ],
-        "img-ref/drop-14.webp": [
+        "img-ref/ref-14.webp": [
           383,
           680
         ]
@@ -10445,83 +10445,123 @@
       383,
       680
     ],
-    "logos/hex-coin.webp": [
+    "logos/img-01.webp": [
       1500,
       1500
     ],
-    "logos/hex-mark.webp": [
+    "logos/img-02.webp": [
       1024,
       900
     ],
-    "logos/hex-pink.webp": [
+    "logos/img-03.webp": [
       2048,
       493
     ],
-    "logos/hex-sticker.webp": [
+    "logos/img-04.webp": [
       2048,
       435
     ],
-    "logos/hex-trezor.webp": [
+    "logos/img-05.webp": [
       144,
       144
     ],
-    "logos/hex-wordmark-black.webp": [
+    "logos/img-06.webp": [
+      144,
+      144
+    ],
+    "logos/img-07.webp": [
       2048,
       448
     ],
-    "logos/hex-wordmark.webp": [
+    "logos/img-08.webp": [
       2000,
       438
     ],
-    "logos/hex.webp": [
+    "logos/img-09.webp": [
+      2000,
+      438
+    ],
+    "logos/img-10.webp": [
       1400,
       1227
     ],
-    "logos/inc.webp": [
+    "logos/img-11.webp": [
+      1400,
+      1227
+    ],
+    "logos/img-12.webp": [
       250,
       250
     ],
-    "logos/plsx-coin.webp": [
+    "logos/img-13.webp": [
+      250,
+      250
+    ],
+    "logos/img-14.webp": [
       2048,
       2048
     ],
-    "logos/provex.webp": [
+    "logos/img-15.webp": [
       320,
       320
     ],
-    "logos/pulse-mark.webp": [
+    "logos/img-16.webp": [
+      320,
+      320
+    ],
+    "logos/img-17.webp": [
       250,
       250
     ],
-    "logos/pulsechain-wordmark.webp": [
+    "logos/img-18.webp": [
       2000,
       310
     ],
-    "logos/pulsechain.webp": [
+    "logos/img-19.webp": [
+      2000,
+      310
+    ],
+    "logos/img-20.webp": [
       1400,
       1300
     ],
-    "logos/pulsex-profile.webp": [
+    "logos/img-21.webp": [
+      1400,
+      1300
+    ],
+    "logos/img-22.webp": [
       1920,
       1920
     ],
-    "logos/pulsex-sticker.webp": [
+    "logos/img-23.webp": [
       2048,
       683
     ],
-    "logos/pulsex-trezor.webp": [
+    "logos/img-24.webp": [
       144,
       144
     ],
-    "logos/pulsex-wordmark-black.webp": [
+    "logos/img-25.webp": [
+      144,
+      144
+    ],
+    "logos/img-26.webp": [
       2048,
       721
     ],
-    "logos/pulsex-wordmark.webp": [
+    "logos/img-27.webp": [
       2000,
       705
     ],
-    "logos/pulsex.webp": [
+    "logos/img-28.webp": [
+      2000,
+      705
+    ],
+    "logos/img-29.webp": [
+      1400,
+      1664
+    ],
+    "logos/img-30.webp": [
       144,
       144
     ],

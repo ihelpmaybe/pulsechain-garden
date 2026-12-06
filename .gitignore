@@ -14,6 +14,8 @@ scripts/_garden_hell_check.py
 scripts/_peel_*.py
 scripts/_og_meta.mjs
 scripts/_curl_live.mjs
+scripts/_check_renumber.mjs
+scripts/_fix_manifest_logos.mjs
 # Source dumps kept local; Garden ships webp plates + fins
 **/raw/
 
