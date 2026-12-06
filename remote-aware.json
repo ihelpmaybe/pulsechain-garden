@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "pulsechain-garden",
+  "name": "PulseChain Garden",
+  "visit_slug": "garden",
+  "public": true,
+  "repo": "https://github.com/ihelpmaybe/pulsechain-garden",
+  "faces": [
+    { "role": "hub", "url": "https://ihelpmaybe.github.io/pulsechain-garden/" }
+  ],
+  "health_url": null,
+  "dependabot": true,
+  "package_dirs": ["."],
+  "footer": true,
+  "analytics": true,
+  "sealed": false,
+  "notes": "Static SPA recipe gallery. Look dials (#/engine) are client-only — no always-on generation server. Pages deploy from this repo."
+}

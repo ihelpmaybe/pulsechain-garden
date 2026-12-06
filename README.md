@@ -1,28 +1,30 @@
-# PULSECHAIN GARDEN
+# PulseChain Garden
 
 **https://ihelpmaybe.github.io/pulsechain-garden/**
 
-Local fork of [prompt-site](https://github.com/egoprry/prompt-site) (the engine behind groypergarden.com), rebranded for **Richard Heart / HEX / PulseChain** image & video prompts. Not financial advice.
+Static gallery of image and video **prompt recipes** for Richard Heart / HEX / PulseChain. Fork of [prompt-site](https://github.com/egoprry/prompt-site). Not financial advice.
 
-Static SPA. No framework. Drop folders in `content/`, run `npm run build`, serve.
+No app server. No wallet connect. Look dials (`#/engine`) run in the browser only.
 
 ## Quick start
 
 ```bash
+git clone https://github.com/ihelpmaybe/pulsechain-garden.git
+cd pulsechain-garden
 npm install
 npm run build
 npm run serve
 ```
 
-Opens at http://127.0.0.1:4173 (local preview serves the site shell, public JSON and raster images).
+Opens at http://127.0.0.1:4173
 
-## Add a post
+## Add a recipe
 
 ```bash
 npm run new
 ```
 
-Or manually create `content/<slug>/` with `title.md`, `tags.md`, `content.md` (plus optional `date.md`, `hero.md`, images). Then `npm run build`.
+Or create `content/<slug>/` with `title.md`, `tags.md`, `content.md` (optional `date.md`, `hero.md`, images), then `npm run build`.
 
 ## Layout
 
@@ -30,21 +32,26 @@ Or manually create `content/<slug>/` with `title.md`, `tags.md`, `content.md` (p
 |---|---|
 | `content/` | Prompt posts + `links.json` + `prompt-of-day.json` |
 | `styles/` (catalog) | Midjourney sref/profile/mood entries |
-| `styles/*.css` | Split site CSS (tokens, chrome, cards, views, overlays) |
-| `data/` | Asset gallery images (logos as WebP) |
+| `styles/*.css` | Site CSS |
+| `data/` | Asset gallery images |
 | `app.js` + `js/` | Modular SPA shell |
+| `teach/` | Course, speech, slides path |
 | `LICENSE` | MIT |
 
 ## Brand
 
-- Name: **PULSECHAIN GARDEN**
+- Public name: **PulseChain Garden** (wordmark may render as `PULSECHAIN GARDEN`)
+- Visit / analytics slug: `garden`
 - Accent: Pulse teal (`#00e5a8`)
-- Upstream groyper content removed — seed only RH/Pulse starters
+
+## Teach
+
+See [teach/COURSE.md](./teach/COURSE.md). Rebuild slides from the vault `presentations/` deck builder when maintainers update the class.
 
 ## Updates
 
 **No silent upgrades.** Exact npm pins + intentional PRs. See [UPDATES.md](./UPDATES.md).
 
-## Follow-ups
+## Security
 
-Asset/logo cleanup is deferred. See [NOTES.md](./NOTES.md). Active work is site structure.
+See [SECURITY.md](./SECURITY.md). Contributions: [CONTRIBUTING.md](./CONTRIBUTING.md).

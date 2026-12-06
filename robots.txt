@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ihelpmaybe.github.io/pulsechain-garden/sitemap.xml
