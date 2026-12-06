@@ -26,15 +26,20 @@ jobs:
       - name: Assemble static site
         run: |
           mkdir _site
-          cp index.html 404.html app.js styles.css LICENSE .nojekyll _site/
-          cp -r content data styles js _site/
-          # Look dials engine (#/engine) — shell + ESM modules
+          cp index.html 404.html app.js LICENSE .nojekyll _site/
+          test -f styles.css && cp styles.css _site/ || true
+          cp robots.txt sitemap.xml og.png remote-aware.json _site/
+          cp -r content data styles js teach _site/
+          # Look dials engine (#/engine) — shell + ESM modules + peeled packs
           cp look-dials-mockup.html _site/
           mkdir -p _site/scripts
           cp scripts/look-dials-engine.mjs scripts/look-dials-ui.mjs scripts/look-dials-holiday-engine.mjs _site/scripts/
+          cp -r scripts/look-dials _site/scripts/
           # keep README/NOTES for humans browsing the artifact; skip node_modules/tmp
           test -f README.md && cp README.md _site/ || true
           test -f NOTES.md && cp NOTES.md _site/ || true
+          test -f SECURITY.md && cp SECURITY.md _site/ || true
+          test -f CONTRIBUTING.md && cp CONTRIBUTING.md _site/ || true
 
       - uses: actions/configure-pages@v5
 
