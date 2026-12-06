@@ -41,7 +41,7 @@ jobs:
           test -f SECURITY.md && cp SECURITY.md _site/ || true
           test -f CONTRIBUTING.md && cp CONTRIBUTING.md _site/ || true
 
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
 
       - uses: actions/upload-pages-artifact@v3
         with:
