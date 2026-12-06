@@ -13,6 +13,7 @@ scripts/_linecounts.py
 scripts/_garden_hell_check.py
 scripts/_peel_*.py
 scripts/_og_meta.mjs
+scripts/_curl_live.mjs
 # Source dumps kept local; Garden ships webp plates + fins
 **/raw/
 
