@@ -215,10 +215,26 @@
   height: 0;
 }
 
-/* stable gutter so the scrollbar appearing/disappearing never shifts layout */
+/* stable gutter so the scrollbar appearing/disappearing never shifts layout.
+   Off on fold-cover / narrow phones — stable gutter alone can push scrollWidth
+   past the viewport and fail overflow-x checks. */
 html {
   background: var(--bg);
   scrollbar-gutter: stable;
+}
+
+@media (max-width: 420px) {
+  html {
+    scrollbar-gutter: auto;
+  }
+
+  :root {
+    --app-mwidth: min(1760px, calc(100vw - 16px));
+  }
+
+  body {
+    overflow-x: hidden;
+  }
 }
 
 body {

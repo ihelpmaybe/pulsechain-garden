@@ -1,11 +1,15 @@
 /* ------------------------------------------------------------------ topbar */
 .topbar {
   position: sticky;
-  height: var(--topbar-h);
+  min-height: var(--topbar-h);
+  height: auto;
   top: 0;
   z-index: var(--z-topbar);
   background: var(--bg);
   border-bottom: 1px solid var(--border);
+  max-width: 100%;
+  overflow-x: clip;
+  box-sizing: border-box;
 }
 
 .topbar-row {
@@ -15,6 +19,8 @@
   gap: var(--sp-3);
   flex-wrap: wrap;
   padding: var(--sp-3) var(--sp-6);
+  max-width: 100%;
+  box-sizing: border-box;
 }
 
 .brand {
@@ -37,6 +43,7 @@
   gap: var(--sp-1);
   flex: 1 1 auto;
   min-width: 0;
+  max-width: 100%;
   overflow-x: auto;
   scrollbar-width: none;
   -ms-overflow-style: none;
