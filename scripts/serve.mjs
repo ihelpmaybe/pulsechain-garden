@@ -15,6 +15,9 @@ const entries = new Map([
   ['index.html', 'text/html; charset=utf-8'],
   ['404.html', 'text/html; charset=utf-8'],
   ['look-dials-mockup.html', 'text/html; charset=utf-8'],
+  ['robots.txt', 'text/plain; charset=utf-8'],
+  ['sitemap.xml', 'application/xml; charset=utf-8'],
+  ['og.png', 'image/png'],
   ['styles.css', 'text/css; charset=utf-8'],
   ['app.js', 'text/javascript; charset=utf-8'],
   ['content/manifest.json', 'application/json; charset=utf-8'],
@@ -24,6 +27,7 @@ const entries = new Map([
   ['scripts/look-dials-engine.mjs', 'text/javascript; charset=utf-8'],
   ['scripts/look-dials-holiday-engine.mjs', 'text/javascript; charset=utf-8'],
 ]);
+const lookDialsMod = 'text/javascript; charset=utf-8';
 const imageDirs = new Set(['data', 'styles']);
 const images = new Map([
   ['.webp', 'image/webp'], ['.png', 'image/png'], ['.jpg', 'image/jpeg'],
@@ -72,6 +76,15 @@ function publicFile(target) {
 
   const name = parts.join('/');
   const ext = path.extname(parts.at(-1)).toLowerCase();
+  // Peeled look-dials modules (barrel imports) — only this subfolder of scripts/.
+  if (
+    parts.length === 3 &&
+    parts[0] === 'scripts' &&
+    parts[1] === 'look-dials' &&
+    ext === '.mjs'
+  ) {
+    return { parts, type: lookDialsMod };
+  }
   const type = entries.get(name) ||
     (parts.length > 1 && dirTypes.get(parts[0])?.get(ext)) ||
     (imageDirs.has(parts[0]) && parts.length > 1 && images.get(ext));

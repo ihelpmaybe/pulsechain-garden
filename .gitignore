@@ -3,11 +3,16 @@ node_modules/
 demos/
 temptemp.js
 tmp-*.json
+_incoming/
+_codex/
+teach/_viewport/
 scripts/_hell_*.py
 scripts/_extract_*.py
 scripts/_slim_*.py
 scripts/_linecounts.py
 scripts/_garden_hell_check.py
+scripts/_peel_*.py
+scripts/_og_meta.mjs
 # Source dumps kept local; Garden ships webp plates + fins
 **/raw/
 

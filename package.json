@@ -2,7 +2,7 @@
   "name": "pulsechain-garden",
   "version": "1.0.0",
   "private": true,
-  "description": "PULSECHAIN GARDEN — static SPA for Richard Heart / HEX / PulseChain image prompts (fork of prompt-site)",
+  "description": "PulseChain Garden — static SPA for Richard Heart / HEX / PulseChain image prompt recipes (fork of prompt-site)",
   "license": "MIT",
   "type": "module",
   "scripts": {
