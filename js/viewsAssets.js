@@ -195,13 +195,16 @@ export function createAssetsViews(getEnv) {
     (p.images || [])
       .filter((f) => isFin(f) && !f.includes('/'))
       .map((f) => {
-        const mate = pairMap[`${p.id}/${f}`];
-        const sourcePost = mate
-          ? posts.find((x) => x.id === mate.sourcePost)
-          : null;
-        const peek = sourcePost && mate?.sourceFile
-          ? { post: sourcePost, file: mate.sourceFile }
-          : null;
+        // Prefer same-pack remaster frame (img-ref/ref-NN for fin-NN) as corner original.
+        const m = String(f).match(/^fin-(\d+)\.webp$/i);
+        const refFile = m ? `img-ref/ref-${m[1]}.webp` : null;
+        const hasRef = refFile && ((p.refs && p.refs['img-ref']) || []).includes(refFile.split('/').pop());
+        let peek = hasRef ? { post: p, file: refFile } : null;
+        if (!peek) {
+          const mate = pairMap[`${p.id}/${f}`];
+          const sourcePost = mate ? posts.find((x) => x.id === mate.sourcePost) : null;
+          if (sourcePost && mate?.sourceFile) peek = { post: sourcePost, file: mate.sourceFile };
+        }
         return postPlateCard(p, f, p.title, peek);
       })
   ).join('');
@@ -308,7 +311,7 @@ export function createAssetsViews(getEnv) {
           : originalPage
             ? 'Source photos for the remaster drop — attach these as img-ref locks.'
             : upscalePage
-              ? 'Remaster finals from the GPT drop. Source peeks stay off until each remaster is paired for real.'
+              ? 'Remaster cutout plates. Corner peek is the full remaster before the cut.'
               : 'Cutout plates only. Corner peek is the original photo.';
 
   setHTML(app, `

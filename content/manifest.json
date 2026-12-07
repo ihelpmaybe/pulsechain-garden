@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T17:52:10.641Z",
+  "generated": "2026-12-07T18:16:49.435Z",
   "posts": [
     {
       "id": "burberry-check-cap",
@@ -7179,6 +7179,17 @@
         "fin-07.webp"
       ],
       "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "ref-01.webp",
+          "ref-02.webp",
+          "ref-03.webp",
+          "ref-04.webp",
+          "ref-05.webp",
+          "ref-06.webp",
+          "ref-07.webp"
+        ]
+      },
       "dims": {
         "fin-01.webp": [
           1024,
@@ -7207,16 +7218,44 @@
         "fin-07.webp": [
           1448,
           1086
+        ],
+        "img-ref/ref-01.webp": [
+          1024,
+          1536
+        ],
+        "img-ref/ref-02.webp": [
+          839,
+          1875
+        ],
+        "img-ref/ref-03.webp": [
+          1670,
+          942
+        ],
+        "img-ref/ref-04.webp": [
+          1672,
+          941
+        ],
+        "img-ref/ref-05.webp": [
+          1088,
+          1446
+        ],
+        "img-ref/ref-06.webp": [
+          825,
+          1907
+        ],
+        "img-ref/ref-07.webp": [
+          1448,
+          1086
         ]
       },
       "hashes": {
-        "fin-01.webp": "ed6309ca74a1e16b43da314f115f41274faf5007321799174329c26012ede5a3",
-        "fin-02.webp": "3460dccdcd577068ca18287486411b8770f002c5272f1ead5d0d41502fdcd8c0",
-        "fin-03.webp": "bce55381afe3ad4d68f7fbb9930720905f7e6be413d5bf4c91ecf4600971c8e7",
-        "fin-04.webp": "f911eeaffdac12efd0895b0f425106421a11080637d8826bf7c2457e136ea60b",
-        "fin-05.webp": "5871de22b7cbe5a15726dc342da63c2f34c21dbfa556a7083269b56b2e750652",
-        "fin-06.webp": "9a60836ecb0163195bea22fd64a82322f98705196ba16d006bfa49cdc29c01f2",
-        "fin-07.webp": "13471972da0f96dd262a4473542eaf8a2f1865120f58bed75777ea8b00422b50"
+        "fin-01.webp": "71ae613d7b65877aac75fbf3dc09e4919595215c10744e75965a4664c095eaa5",
+        "fin-02.webp": "244e529cb67437ba9c1d79666566c7288f582382b6b6a6bf6a01f8bbe2acfdeb",
+        "fin-03.webp": "177c115d38482689cfb5d1c48786736b737f706a9243c559fe6d308682d759c0",
+        "fin-04.webp": "9b5197c90e3b5d9451b00424b222a45102f3d416840754faa624a7546dc7c4e5",
+        "fin-05.webp": "859d189ae4edf0c7124416c8ecd13b2019d9711b961a88889a5cd0c48a323ec7",
+        "fin-06.webp": "6d9c05f09dfccd5d2a3f281a1758c0939af64d5bcd27639270756de923543469",
+        "fin-07.webp": "4a27654976c65180dda3d5d13156ef818b8a6c58c58ef5d6f3c44d5bd0c85f24"
       },
       "content": "## Result\n\nGPT remaster finals from the Dec 5 browser-run drop (remasters 1–7).\n\n## How to use\n\n1. These are the finished remasters — not source plates.\n2. For face/outfit lock, prefer **Originals** (source refs), then attach a remaster only when you want the finished look.\n\n## Notes\n\n- Encoded WebP quality 95, long edge capped at 2048.\n- Source drop kept under `_codex/rh-upscale/browser-run/` (local)."
     },
@@ -7241,6 +7280,17 @@
         "fin-07.webp"
       ],
       "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "ref-01.webp",
+          "ref-02.webp",
+          "ref-03.webp",
+          "ref-04.webp",
+          "ref-05.webp",
+          "ref-06.webp",
+          "ref-07.webp"
+        ]
+      },
       "dims": {
         "fin-01.webp": [
           941,
@@ -7269,16 +7319,44 @@
         "fin-07.webp": [
           1080,
           1457
+        ],
+        "img-ref/ref-01.webp": [
+          941,
+          1672
+        ],
+        "img-ref/ref-02.webp": [
+          1254,
+          1254
+        ],
+        "img-ref/ref-03.webp": [
+          942,
+          1670
+        ],
+        "img-ref/ref-04.webp": [
+          890,
+          1767
+        ],
+        "img-ref/ref-05.webp": [
+          1254,
+          1254
+        ],
+        "img-ref/ref-06.webp": [
+          1165,
+          1350
+        ],
+        "img-ref/ref-07.webp": [
+          1080,
+          1457
         ]
       },
       "hashes": {
-        "fin-01.webp": "606da87bc49cd32edcf3fdf8da1adbc4906a3653192e3be73d5e0b81cc3e81ec",
-        "fin-02.webp": "7a21177af629f4167e2da79888d19989411be0c88477a292b1ed3c42bc8a9d02",
-        "fin-03.webp": "ee2c271f55be503c06423115ae5b5c9a84ae0fd6b0f03df7e43349cc0690961d",
-        "fin-04.webp": "c066cd436670adb50ce97732fab394647650a067397bdf63114b7fafde6a17f0",
-        "fin-05.webp": "b6b15ec9af24a5933b0cda77e4305ec783e4efa65a0c64d9077e0927d8378376",
-        "fin-06.webp": "27b1ab296d66e68e531cad575c135ca1a9c04db31422a90b145d1ed176bc86c5",
-        "fin-07.webp": "989f5c9a46e3d55695f817d03510fce2c8c1ff32b4c7ec91aa52088cc6581f81"
+        "fin-01.webp": "5184bc1e07f34b9c1e2b76b6bf8a9236d9e7624d908d6494338897ab2e3cc26e",
+        "fin-02.webp": "5b892e6b09e00aaf7fe2caaf06bcb330d9842271e451b43da3e743d632b3d40d",
+        "fin-03.webp": "2efb7d8888ada962dd5ff6c452b5504c5d9b92826a52ab59449404176a08c5a5",
+        "fin-04.webp": "d00b72b2f540bc15327819c1c79ea5af26da686143915e938c4c964d8ecf25b8",
+        "fin-05.webp": "13e669a44ebc4c31bdf39a8623c741404fa0bc298bd9f6388d336d903d9cc782",
+        "fin-06.webp": "459f28d3b596757c2479af8d94691ebd48094416f145dd7b68536aa9d7b56b56",
+        "fin-07.webp": "411898703477267b92ea5c4190d3412b4252134741e0a338398df491536fd7b3"
       },
       "content": "## Result\n\nGPT remaster finals from the Dec 5 browser-run drop (remasters 8–14).\n\n## How to use\n\n1. These are the finished remasters — not source plates.\n2. For face/outfit lock, prefer **Originals** (source refs), then attach a remaster only when you want the finished look.\n\n## Notes\n\n- Encoded WebP quality 95, long edge capped at 2048.\n- Source drop kept under `_codex/rh-upscale/browser-run/` (local)."
     },
@@ -7303,6 +7381,17 @@
         "fin-07.webp"
       ],
       "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "ref-01.webp",
+          "ref-02.webp",
+          "ref-03.webp",
+          "ref-04.webp",
+          "ref-05.webp",
+          "ref-06.webp",
+          "ref-07.webp"
+        ]
+      },
       "dims": {
         "fin-01.webp": [
           1087,
@@ -7331,16 +7420,44 @@
         "fin-07.webp": [
           1122,
           1402
+        ],
+        "img-ref/ref-01.webp": [
+          1087,
+          1447
+        ],
+        "img-ref/ref-02.webp": [
+          852,
+          1846
+        ],
+        "img-ref/ref-03.webp": [
+          1087,
+          1446
+        ],
+        "img-ref/ref-04.webp": [
+          1197,
+          1314
+        ],
+        "img-ref/ref-05.webp": [
+          1087,
+          1447
+        ],
+        "img-ref/ref-06.webp": [
+          1122,
+          1402
+        ],
+        "img-ref/ref-07.webp": [
+          1122,
+          1402
         ]
       },
       "hashes": {
-        "fin-01.webp": "02678f9a84e82372f126b37ae61b627d4dd1cb7b6a6d4733252a8de8931a3182",
-        "fin-02.webp": "1494128267b819e150ec0e42b0dbc816cfc687a15d06a2fde7bbec93999c4689",
-        "fin-03.webp": "93a12a4e79800747f78820290aaf5716ad9e1114042b3685f16970f95b1b4d13",
-        "fin-04.webp": "21e5e36f43d8ed7efca6e9247630e41a5d208a77a9dcc9cbf969b5369931af8d",
-        "fin-05.webp": "3b052a63d675184e32a7bd5e508db4d7ce16c61f906599168da470dc4c58f8f9",
-        "fin-06.webp": "2ea5fe1d862ab1306bb95910ea503a9e9bce43670f511d1b2a5f3abdc4852f1d",
-        "fin-07.webp": "a4c5a5bfd83742007ea62382fbba640bfcd98792698c5aa2e388fe8e790c7ba2"
+        "fin-01.webp": "9c3176d5afb59fd33c902fa744bcbf973b05b9e64719689a833a5e6fe7f34300",
+        "fin-02.webp": "b1bee93fcd93975d2fcf16628a0edaba5c0a8619b5b5ff09cf0c9164092f6628",
+        "fin-03.webp": "3754d699acb08d3303f3e72202fb6884d389a032a8de37e713ae2d06afd88044",
+        "fin-04.webp": "eae5ed8b0f27399614a6d0c56489b2d7382f373e359d31a8f1f1c2b07fc67755",
+        "fin-05.webp": "9f4a7926245c6f38eac12bdc5fbf03fc1709170e47d30b931f8d9e8135d8edc7",
+        "fin-06.webp": "2d744b7ac6cf9ca6d45a9a6897233fc4f55cadc6d043a812986ab9c00c0254b1",
+        "fin-07.webp": "5e5ad7d0cbd23e2ce4a1d1ba809202ede42cd161e278f946c4bc37d392661999"
       },
       "content": "## Result\n\nGPT remaster finals from the Dec 5 browser-run drop (remasters 15–21).\n\n## How to use\n\n1. These are the finished remasters — not source plates.\n2. For face/outfit lock, prefer **Originals** (source refs), then attach a remaster only when you want the finished look.\n\n## Notes\n\n- Encoded WebP quality 95, long edge capped at 2048.\n- Source drop kept under `_codex/rh-upscale/browser-run/` (local)."
     },
@@ -7365,6 +7482,17 @@
         "fin-07.webp"
       ],
       "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "ref-01.webp",
+          "ref-02.webp",
+          "ref-03.webp",
+          "ref-04.webp",
+          "ref-05.webp",
+          "ref-06.webp",
+          "ref-07.webp"
+        ]
+      },
       "dims": {
         "fin-01.webp": [
           973,
@@ -7393,16 +7521,44 @@
         "fin-07.webp": [
           832,
           1889
+        ],
+        "img-ref/ref-01.webp": [
+          973,
+          1617
+        ],
+        "img-ref/ref-02.webp": [
+          1121,
+          1403
+        ],
+        "img-ref/ref-03.webp": [
+          1492,
+          1054
+        ],
+        "img-ref/ref-04.webp": [
+          878,
+          1790
+        ],
+        "img-ref/ref-05.webp": [
+          941,
+          1672
+        ],
+        "img-ref/ref-06.webp": [
+          1024,
+          1536
+        ],
+        "img-ref/ref-07.webp": [
+          832,
+          1889
         ]
       },
       "hashes": {
-        "fin-01.webp": "fec448a79c01516f5a042cb4a21294bd8e6ed715f575b75b0810137432607f76",
-        "fin-02.webp": "18b3d60200cbedb4dd99cb489f2df554fec76e562b16e6c8c298c6dd0d059ea2",
-        "fin-03.webp": "605ee589140eb424e700393fbde77ab8260647a23cd1b1b9eafa838ee8c91b80",
-        "fin-04.webp": "8cf6394975138887efd60b3e6888840a46afada53b77c5eb2f110895fe420048",
-        "fin-05.webp": "7476f8b5dd5350ebb1dd48600565cfc9e03475d670af757200e41f6706220337",
-        "fin-06.webp": "e2869cf842f380a6012d334710ae00285955d9bd38b984415f0ca6ed179bc952",
-        "fin-07.webp": "c9b50d3026d9217bc75156a81e9d9e6329500b003714230282f3e23ed8182fc6"
+        "fin-01.webp": "2230b5b8bba2f3b6b988249a72c48e416a51a1d24b4caed6b4742a996b5d9733",
+        "fin-02.webp": "d636d8ca9dc73d1985531452d30946b4e4c47f1dc66b269af5d1b0d85b8e9cbd",
+        "fin-03.webp": "a81abf219d43a30b11dd83cde64ad473bbc2098d4a7b792c98eaa1c554f0c0e0",
+        "fin-04.webp": "5b425102aeb12c114487fe89416bf914a0b08db15974487f369735025d7f898e",
+        "fin-05.webp": "d13da268172b41d20a79285ba18e9d22059fe4666bda4e1a325e81b172ee61b6",
+        "fin-06.webp": "952043c9afea07499fe75fb3f6bb07cb794025a70e9408f572b427a71813488a",
+        "fin-07.webp": "ab1b73e3fdef1be651ef8a13ed564486f5f355e8ebd70f45dff8c0fc4039ef8b"
       },
       "content": "## Result\n\nGPT remaster finals from the Dec 5 browser-run drop (remasters 22–28).\n\n## How to use\n\n1. These are the finished remasters — not source plates.\n2. For face/outfit lock, prefer **Originals** (source refs), then attach a remaster only when you want the finished look.\n\n## Notes\n\n- Encoded WebP quality 95, long edge capped at 2048.\n- Source drop kept under `_codex/rh-upscale/browser-run/` (local)."
     },
@@ -7427,6 +7583,17 @@
         "fin-07.webp"
       ],
       "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "ref-01.webp",
+          "ref-02.webp",
+          "ref-03.webp",
+          "ref-04.webp",
+          "ref-05.webp",
+          "ref-06.webp",
+          "ref-07.webp"
+        ]
+      },
       "dims": {
         "fin-01.webp": [
           1024,
@@ -7455,16 +7622,44 @@
         "fin-07.webp": [
           975,
           1614
+        ],
+        "img-ref/ref-01.webp": [
+          1024,
+          1535
+        ],
+        "img-ref/ref-02.webp": [
+          1024,
+          1536
+        ],
+        "img-ref/ref-03.webp": [
+          1117,
+          1408
+        ],
+        "img-ref/ref-04.webp": [
+          904,
+          1740
+        ],
+        "img-ref/ref-05.webp": [
+          1024,
+          1536
+        ],
+        "img-ref/ref-06.webp": [
+          1021,
+          1541
+        ],
+        "img-ref/ref-07.webp": [
+          975,
+          1614
         ]
       },
       "hashes": {
-        "fin-01.webp": "7d0a628c98e3a16c6324a2339fff9e37dd2e07947c306f044636b9205b4703b4",
-        "fin-02.webp": "4abf23a5342268387db7b2b9fb4a524331d1d6de682cb49c94154f75454a5f0f",
-        "fin-03.webp": "f5b36bff59ee29886443d8c3b3f949c93937848e1988b81f38ffbf6d8cb9fb6b",
-        "fin-04.webp": "377b4684ee3af2686ffc84d03b895b3181d0b559637d556418dd7515d866e405",
-        "fin-05.webp": "744c938bb3dc59d05e1367f0e80bc390de58dcc90c04ffcf3fcb16e956ba0f16",
-        "fin-06.webp": "7bcc327677f1574a4c742cd24c03cf7d2ca04003d88ad3cac3aad89e66bf8d92",
-        "fin-07.webp": "571df64d141a3c67744b4575fb7627c3a98e10581c887ac44fac6934bad3e4eb"
+        "fin-01.webp": "be6db02e578668ef1c8776e3cd213dc88ef3a4316ae60516ac20284036139204",
+        "fin-02.webp": "45f029c4f6c55fdca46a25c7bb9497bfd0e7d7b8e275e41564ab5b6f8f2b1155",
+        "fin-03.webp": "5a6a5764c57b0e1e0ec2f9169d3e147ccb554ec9220f88abd4f779c75d7bffad",
+        "fin-04.webp": "80daf810df301556b3e5a2eef1f8c7f725e1e969cf596458b3a1b53dd29a4282",
+        "fin-05.webp": "592bd93de121cff93457656813cf17a26c3f887e02435555c50ba37946e3accd",
+        "fin-06.webp": "844d8a28cd421b3d3e58a1dd03e51f601b706b933bbbd75ba21e0a92acc863f6",
+        "fin-07.webp": "99d7f14c9f80ec080131b6bdcd0c46500a434a2b9270d5195a07244f592f4988"
       },
       "content": "## Result\n\nGPT remaster finals from the Dec 5 browser-run drop (remasters 29–35).\n\n## How to use\n\n1. These are the finished remasters — not source plates.\n2. For face/outfit lock, prefer **Originals** (source refs), then attach a remaster only when you want the finished look.\n\n## Notes\n\n- Encoded WebP quality 95, long edge capped at 2048.\n- Source drop kept under `_codex/rh-upscale/browser-run/` (local)."
     },
@@ -7489,6 +7684,17 @@
         "fin-07.webp"
       ],
       "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "ref-01.webp",
+          "ref-02.webp",
+          "ref-03.webp",
+          "ref-04.webp",
+          "ref-05.webp",
+          "ref-06.webp",
+          "ref-07.webp"
+        ]
+      },
       "dims": {
         "fin-01.webp": [
           966,
@@ -7517,16 +7723,44 @@
         "fin-07.webp": [
           1071,
           1468
+        ],
+        "img-ref/ref-01.webp": [
+          966,
+          1629
+        ],
+        "img-ref/ref-02.webp": [
+          1087,
+          1446
+        ],
+        "img-ref/ref-03.webp": [
+          1024,
+          1536
+        ],
+        "img-ref/ref-04.webp": [
+          1536,
+          1024
+        ],
+        "img-ref/ref-05.webp": [
+          965,
+          1629
+        ],
+        "img-ref/ref-06.webp": [
+          1024,
+          1536
+        ],
+        "img-ref/ref-07.webp": [
+          1071,
+          1468
         ]
       },
       "hashes": {
-        "fin-01.webp": "d1934c820f19d5539d1d5c86f438f752a2e2212a6f3d0c49a557eeb6e34318c4",
-        "fin-02.webp": "bc8e0ed9f572fe1220e159298729bb6eee2103cfa889ff1d5100c9d97fbe64c8",
-        "fin-03.webp": "731939f04d00941c97636e4e31b06f772c6f41f2c5986b5a6479277b6b2af53e",
-        "fin-04.webp": "e7e42781b94b8582d3ba30c56c9131557ed253c614551bce8d894a28ceb214d2",
-        "fin-05.webp": "cf5003320326662e3abdc5093e8e6770cb104a258580cd69745225421952e97c",
-        "fin-06.webp": "276305681df3a9599ca23cdca7616e5e6dd5f7460333066bf305a2e0b4a77a2e",
-        "fin-07.webp": "8b9ba1fc62afa7ced65c3bc4b436785cdfb5fb9dbc084850df677233676cda91"
+        "fin-01.webp": "11f042b4df0d102a2022b1f578e733dd3aef577d0679e3bfbbd3a3421dd441db",
+        "fin-02.webp": "c6dc70ad223e0f66b9b8e01c0f8801dd1f30345775f933e6297baab23da0ba28",
+        "fin-03.webp": "3588416366d331a89d2291e3ed0fbf8b8f7bc715aa88766cfc06f01b84289990",
+        "fin-04.webp": "56eb7bf0be86de8791db2299eac87270437106571172ed54194e42a13d50ca35",
+        "fin-05.webp": "9f7af46a95e8ca16cc90a0ccbc5912d8485d5c968ef438e8559cc87fb8924834",
+        "fin-06.webp": "ce71837b0253102ed32979283d936bca28b5ea30bde24b98e6b48c0d8fa5e76b",
+        "fin-07.webp": "bf3b09358ca232429a281c3175a32d55f7d643b09d5088ae8a4a3acce31ce95a"
       },
       "content": "## Result\n\nGPT remaster finals from the Dec 5 browser-run drop (remasters 36–42).\n\n## How to use\n\n1. These are the finished remasters — not source plates.\n2. For face/outfit lock, prefer **Originals** (source refs), then attach a remaster only when you want the finished look.\n\n## Notes\n\n- Encoded WebP quality 95, long edge capped at 2048.\n- Source drop kept under `_codex/rh-upscale/browser-run/` (local)."
     },
@@ -7549,6 +7783,15 @@
         "fin-05.webp"
       ],
       "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "ref-01.webp",
+          "ref-02.webp",
+          "ref-03.webp",
+          "ref-04.webp",
+          "ref-05.webp"
+        ]
+      },
       "dims": {
         "fin-01.webp": [
           1820,
@@ -7569,14 +7812,34 @@
         "fin-05.webp": [
           1086,
           1448
+        ],
+        "img-ref/ref-01.webp": [
+          1820,
+          864
+        ],
+        "img-ref/ref-02.webp": [
+          941,
+          1672
+        ],
+        "img-ref/ref-03.webp": [
+          941,
+          1672
+        ],
+        "img-ref/ref-04.webp": [
+          1536,
+          1024
+        ],
+        "img-ref/ref-05.webp": [
+          1086,
+          1448
         ]
       },
       "hashes": {
-        "fin-01.webp": "ee2f0daeb273efc80cb8e15fbbb3498eaa17ae2aa515c4d188e84425ce546b31",
-        "fin-02.webp": "478f126f2e3616f3a8238668e23fb2e2a38e2385d386146fec807c9fe5c1d5fc",
-        "fin-03.webp": "47a7be48d0bf18db595120277e87c0c59e2173861f679cabda1fcff73bcc1a14",
-        "fin-04.webp": "216dd6485149a75ad21c68387e50bdbbc3710078731cc58b45a19e30cd36a174",
-        "fin-05.webp": "2dbb0c1be8cef273b4be81d79c9e641d8a2c37d1f23042df20b0ed41670edf31"
+        "fin-01.webp": "7942c427dd3bca8265350f630481b6dade2376d396c1313b432ad54be3215850",
+        "fin-02.webp": "93fcd5f9acade271f0d3d59c60d25bc1b7ecb5a52b09b70384b31652512999c7",
+        "fin-03.webp": "38aa0aa2f470895c4a82a7f73934945838dc54a40f15bd17142c438290bae6cb",
+        "fin-04.webp": "2e397a67a690bfeb14d7a7eae10eb01a85bde0372ab9cdc8ffb7a88c793e1afb",
+        "fin-05.webp": "b33221f1d93ee208d684c957d985357a8733f178e6f7c361316e601bfb79ac34"
       },
       "content": "## Result\n\nGPT remaster finals from the Dec 5 browser-run drop (remasters 43–47).\n\n## How to use\n\n1. These are the finished remasters — not source plates.\n2. For face/outfit lock, prefer **Originals** (source refs), then attach a remaster only when you want the finished look.\n\n## Notes\n\n- Encoded WebP quality 95, long edge capped at 2048.\n- Source drop kept under `_codex/rh-upscale/browser-run/` (local)."
     },
