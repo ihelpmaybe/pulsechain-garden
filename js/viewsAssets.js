@@ -308,7 +308,7 @@ export function createAssetsViews(getEnv) {
           : originalPage
             ? 'Source photos for the remaster drop — attach these as img-ref locks.'
             : upscalePage
-              ? 'Remaster finals. Corner peek is the matched source photo — click it for the original.'
+              ? 'Remaster finals from the GPT drop. Source peeks stay off until each remaster is paired for real.'
               : 'Cutout plates only. Corner peek is the original photo.';
 
   setHTML(app, `
