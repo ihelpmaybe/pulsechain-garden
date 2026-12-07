@@ -46,7 +46,7 @@
   <link rel="stylesheet" href="styles/cards.css?v=20261206a">
   <link rel="stylesheet" href="styles/views.css?v=20261206a">
   <link rel="stylesheet" href="styles/overlays.css?v=20261206a">
-  <link rel="modulepreload" href="app.js?v=20261207c">
+  <link rel="modulepreload" href="app.js?v=20261207d">
   <link rel="modulepreload" href="js/layout.js?v=20261206a">
   <link rel="modulepreload" href="js/views.js?v=20261206a">
   <link rel="modulepreload" href="js/helpers.js?v=20261206a">
@@ -79,7 +79,7 @@
         <a class="nav-link" href="#/styles" data-nav="styles">Styles</a>
         <a class="nav-link" href="#/memes" data-nav="memes">Memes</a>
         <a class="nav-link" href="#/propaganda" data-nav="propaganda">Propaganda</a>
-        <a class="nav-link" href="#/engine" data-nav="engine">Looks</a>
+        <a class="nav-link" href="#/engine" data-nav="engine">Engine</a>
         <a class="nav-link" href="#/links" data-nav="links">Links</a>
       </nav>
       <input type="search" id="search" class="input search" placeholder="Search title or content…" autocomplete="off" spellcheck="false" aria-label="Search posts">
@@ -117,14 +117,15 @@
     </div>
   </main>
 
-  <footer class="footer">
-    <nav class="footer-nav" aria-label="Site">
+  <!-- Site chrome — complementary so tip jar (#ihmb-footer) stays the only contentinfo -->
+  <aside class="footer" aria-label="Site">
+    <nav class="footer-nav" aria-label="Site pages">
       <a class="footer-link" href="#/class">Class</a>
       <a class="footer-link" href="#/">Recipes</a>
       <a class="footer-link" href="#/assets">Plates</a>
       <a class="footer-link" href="#/originals">Originals</a>
       <a class="footer-link" href="#/upscales">Upscales</a>
-      <a class="footer-link" href="#/engine">Looks</a>
+      <a class="footer-link" href="#/engine">Engine</a>
       <a class="footer-link" href="#/links">Links</a>
       <a class="footer-link" href="#/privacy">Privacy</a>
       <a class="footer-link" href="https://github.com/ihelpmaybe/pulsechain-garden" target="_blank" rel="noopener">GitHub</a>
@@ -137,7 +138,7 @@
       </div>
       <p class="footer-disclaimer">Creative prompts only — not financial advice.</p>
     </div>
-  </footer>
+  </aside>
 
   <div id="ihmb-footer" data-ihmb-site="garden"></div>
   <link rel="stylesheet" href="https://ihelpmaybe.github.io/footer.css?v=4" />
@@ -181,6 +182,6 @@
     data-site="garden"
     defer
   ></script>
-  <script type="module" src="app.js?v=20261207c"></script>
+  <script type="module" src="app.js?v=20261207d"></script>
 </body>
 </html>

@@ -22,14 +22,14 @@ export function createPagesViews(getEnv) {
       ? `<div class="style-media"><img loading="lazy" src="styles/${encodeURIComponent(s.id)}/${encodeURIComponent(img)}" alt="${escapeHtml(s.title)}"${dimAttrs(s.dims, img)}></div>`
       : '<div class="style-media empty">no samples</div>';
     return `
-      <article class="style-card" data-style="${escapeHtml(s.id)}" tabindex="0" role="link" aria-label="${escapeHtml(s.title)}">
+      <div class="style-card" data-style="${escapeHtml(s.id)}" tabindex="0" role="link" aria-label="${escapeHtml(s.title)}">
         ${media}
         <div class="style-card-meta">
           <div class="style-card-top">${typeBadge(s.type)}${codeChip(s)}</div>
           <div class="post-title">${escapeHtml(s.title)}</div>
           ${s.tags.length ? `<div class="post-tags">${s.tags.map((t) => tagPill(t, false)).join('')}</div>` : ''}
         </div>
-      </article>`;
+      </div>`;
   }).join('');
 
   setHTML(app, `

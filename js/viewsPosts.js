@@ -130,13 +130,13 @@ export function createPostsViews(getEnv) {
       pagerPlan = { selector: '.post-masonry', items: shown, build: buildItem };
     } else if (layout === 'grid') {
       const buildCard = (p) => `
-        <article class="post-card post-card-grid" data-post="${escapeHtml(p.id)}" data-source="${getSourceLabel(escapeHtml(p.id))}" tabindex="0" role="link" aria-label="${escapeHtml(p.title)}">
+        <div class="post-card post-card-grid" data-post="${escapeHtml(p.id)}" data-source="${getSourceLabel(escapeHtml(p.id))}" tabindex="0" role="link" aria-label="${escapeHtml(p.title)}">
           ${cardHero(p)}
           <div class="post-meta">
             <div class="post-title">${escapeHtml(p.title)}</div>
             <div class="post-tags">${p.tags.map((t) => tagPill(t, t === state.tag)).join('')}</div>
           </div>
-        </article>`;
+        </div>`;
       parts.push(withRail(`<div class="post-list grid">${shown.slice(0, PAGE_SIZE).map(buildCard).join('')}</div>`));
       pagerPlan = { selector: '.post-list.grid', items: shown, build: buildCard };
     } else {
@@ -151,7 +151,7 @@ export function createPostsViews(getEnv) {
         ).join('')}</div>` : '';
         const short = !/^(gpt|mj|gem)-/i.test(p.id);
         return `
-        <article class="post-card${short ? ' post-card-short' : ''}" data-post="${escapeHtml(p.id)}" data-source="${getSourceLabel(escapeHtml(p.id))}" tabindex="0" role="link" aria-label="${escapeHtml(p.title)}">
+        <div class="post-card${short ? ' post-card-short' : ''}" data-post="${escapeHtml(p.id)}" data-source="${getSourceLabel(escapeHtml(p.id))}" tabindex="0" role="link" aria-label="${escapeHtml(p.title)}">
           ${cardHero(p)}
           <div class="post-meta">
             <div class="post-title">${escapeHtml(p.title)}</div>
@@ -172,7 +172,7 @@ export function createPostsViews(getEnv) {
               </div>
             </div>
           </div>
-        </article>`;
+        </div>`;
       };
       parts.push(withRail(`<div class="post-list">${shown.slice(0, PAGE_SIZE).map(buildCard).join('')}</div>`));
       pagerPlan = { selector: '.list-wrap .post-list', items: shown, build: buildCard };
