@@ -11,8 +11,9 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
-  cancel-in-progress: false
+  # Bump group when a zombie Pages run wedges the old lock (GitHub queue limbo).
+  group: pages-v2
+  cancel-in-progress: true
 
 jobs:
   deploy:
