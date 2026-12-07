@@ -13,13 +13,17 @@ export function createPostCards({
     const posts = getPosts();
     const pairs = [];
     const seen = new Set();
+    const isCutoutPost = (p) =>
+      (p.tags || []).includes('cutout') || /cutout/i.test(p.id || '');
     for (const p of posts) {
       if ((p.tags || []).includes('meme')) continue;
+      if ((p.tags || []).includes('upscale') || (p.tags || []).includes('upscale-source')) continue;
       const files = (p.images || []).filter((f) => !f.includes('/'));
       const fin = files.find(isFin);
-      const other = files.find((f) => f !== fin);
-      const cutoutPost = (p.tags || []).includes('cutout') || /cutout/i.test(p.id);
-      if (fin && other) {
+      // Original must be a non-fin plate mate — never another fin (that made fake stacks).
+      const other = files.find((f) => f !== fin && !isFin(f) && !isMult(f));
+      const cutoutPost = isCutoutPost(p);
+      if (fin && other && cutoutPost) {
         pairs.push({
           cutout: { post: p.id, file: fin, title: p.title },
           asset: { post: p.id, file: other, title: p.title },
@@ -28,10 +32,13 @@ export function createPostCards({
       } else if (p.pair && !seen.has(p.id)) {
         const o = posts.find((x) => x.id === p.pair);
         if (!o || seen.has(o.id)) continue;
-        const cPost = cutoutPost ? p : o;
+        const cPost = cutoutPost ? p : (isCutoutPost(o) ? o : null);
+        if (!cPost) continue;
         const aPost = cPost === p ? o : p;
-        const cFile = (cPost.images || []).find((f) => !f.includes('/'));
-        const aFile = (aPost.images || []).find((f) => !f.includes('/'));
+        const cFile = (cPost.images || []).find(isFin)
+          || (cPost.images || []).find((f) => !f.includes('/'));
+        const aFile = (aPost.images || []).find((f) => !f.includes('/') && !isFin(f) && !isMult(f))
+          || (aPost.images || []).find((f) => !f.includes('/'));
         if (!cFile || !aFile) continue;
         pairs.push({
           cutout: { post: cPost.id, file: cFile, title: cPost.title },

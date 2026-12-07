@@ -23,6 +23,7 @@ const entries = new Map([
   ['content/manifest.json', 'application/json; charset=utf-8'],
   ['content/prompt-of-day.json', 'application/json; charset=utf-8'],
   ['content/links.json', 'application/json; charset=utf-8'],
+  ['content/upscale-pairs.json', 'application/json; charset=utf-8'],
   ['scripts/look-dials-ui.mjs', 'text/javascript; charset=utf-8'],
   ['scripts/look-dials-engine.mjs', 'text/javascript; charset=utf-8'],
   ['scripts/look-dials-holiday-engine.mjs', 'text/javascript; charset=utf-8'],

@@ -59,6 +59,7 @@ import { trackPageview } from './js/trackPageview.js';
   let galleryMode = '';
   let assetDims = {};
   let linksData = null;
+  let upscalePairs = {};
   let promptOfDay = null;
   let lightboxImages = [];
   let lightboxIndex = 0;
@@ -120,6 +121,8 @@ import { trackPageview } from './js/trackPageview.js';
     set assetDims(v) { assetDims = v; },
     get linksData() { return linksData; },
     set linksData(v) { linksData = v; },
+    get upscalePairs() { return upscalePairs; },
+    set upscalePairs(v) { upscalePairs = v; },
     get promptOfDay() { return promptOfDay; },
     set promptOfDay(v) { promptOfDay = v; },
     get lightboxImages() { return lightboxImages; },
@@ -453,10 +456,11 @@ import { trackPageview } from './js/trackPageview.js';
   async function init() {
     wireThemeControls(document);
     try {
-      const [manifestRes, potdRes, linksRes] = await Promise.all([
+      const [manifestRes, potdRes, linksRes, pairsRes] = await Promise.all([
         fetch('content/manifest.json'),
         fetch('content/prompt-of-day.json'),
         fetch('content/links.json'),
+        fetch('content/upscale-pairs.json'),
       ]);
       if (!manifestRes.ok) throw new Error(`manifest.json: HTTP ${manifestRes.status}`);
       const manifest = await manifestRes.json();
@@ -472,6 +476,13 @@ import { trackPageview } from './js/trackPageview.js';
 
       if (linksRes.ok) {
         try { linksData = await linksRes.json(); } catch { linksData = null; }
+      }
+
+      if (pairsRes.ok) {
+        try {
+          const raw = await pairsRes.json();
+          upscalePairs = raw.pairs || raw || {};
+        } catch { upscalePairs = {}; }
       }
 
       const tags = [...new Set(posts.flatMap((p) => p.tags))].filter((t) => t !== 'groyper-steal').sort();

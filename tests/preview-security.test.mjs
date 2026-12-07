@@ -17,6 +17,7 @@ const fixtures = [
   ['content/manifest.json', 'application/json; charset=utf-8'],
   ['content/links.json', 'application/json; charset=utf-8'],
   ['content/prompt-of-day.json', 'application/json; charset=utf-8'],
+  ['content/upscale-pairs.json', 'application/json; charset=utf-8'],
   ['content/post/fin-01.gif', 'image/gif'],
   ['content/post/thumbs/card.webp', 'image/webp'],
   ['content/post/img-ref/thumbs/ref-01.jpg', 'image/jpeg'],

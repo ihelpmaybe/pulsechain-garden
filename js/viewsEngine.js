@@ -9,11 +9,11 @@ export function createEngineViews(getEnv) {
         <div class="look-dials-page">
           <iframe
             class="look-dials-frame"
-            title="Look dials"
+            title="Engine"
             src="look-dials-mockup.html?v=20261204j"
           ></iframe>
         </div>`);
-      document.title = 'Looks — PULSECHAIN GARDEN';
+      document.title = 'Engine — PULSECHAIN GARDEN';
     }
   };
 }

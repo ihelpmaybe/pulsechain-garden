@@ -14,7 +14,7 @@ export function createAssetsViews(getEnv) {
     const {
       app, posts, assets, setHTML, escapeHtml, imageUrl, isFin,
       downloadIconBtn, copyIconBtn, lightboxAttrs, MARK_NAMES, brandOf, dimAttrs,
-      imagePairs, assetUrl, assetCatLabel, sortAssetCats, picked,
+      imagePairs, assetUrl, assetCatLabel, sortAssetCats, picked, upscalePairs,
     } = e;
   const memePage = mode === 'memes';
   const cutoutPage = mode === 'cutouts';
@@ -22,11 +22,13 @@ export function createAssetsViews(getEnv) {
   const logoPage = mode === 'logos';
   const originalPage = mode === 'originals';
   const upscalePage = mode === 'upscales';
+  const platesPage = mode === 'assets';
   // Upscales = GPT remaster finals (tag upscale). Originals = remaster source plates (tag upscale-source).
   const upscalePacks = posts.filter((p) => hasTag(p, 'upscale'));
   const sourcePacks = posts.filter((p) => hasTag(p, 'upscale-source'));
   const publicAsset = (a) => a && a.category && !String(a.category).startsWith('_');
-  const pool = cutoutPage
+  // Plates = cutout stacks only — not loose img-ref photos or other gallery junk.
+  const pool = cutoutPage || platesPage
     ? assets.filter((a) => publicAsset(a) && a.category === 'cutouts')
     : promoPage
       ? assets.filter((a) => publicAsset(a) && (a.category === 'propaganda' || a.category === 'logos'))
@@ -51,11 +53,8 @@ export function createAssetsViews(getEnv) {
   }).filter(Boolean) : [];
   const personTags = (post) => (post.tags || []).filter((t) => IDENTITY_TAGS.has(t) && t !== 'richard-heart');
   const pairedIds = new Set(pairRecords.flatMap((r) => [r.cutoutPost.id, r.sourcePost.id]));
-  const soloRecords = (mode === 'assets' ? posts : []).filter((p) => !pairedIds.has(p.id) && !(p.tags || []).includes('meme') && personTags(p).length).map((p) => {
-    const files = (p.images || []).filter((f) => !f.includes('/'));
-    const file = files.find(isFin) || files[0];
-    return file ? { post: p, file } : null;
-  }).filter(Boolean);
+  // Bare identity solos without a corner original are not plates — keep them off Plates.
+  const soloRecords = [];
   const assetTags = [...new Set([
     ...pairRecords.flatMap((r) => personTags(r.cutoutPost)),
     ...soloRecords.flatMap((r) => personTags(r.post)),
@@ -156,13 +155,21 @@ export function createAssetsViews(getEnv) {
     : e.assetTagFilter ? memePosts.filter((p) => (p.tags || []).includes(e.assetTagFilter))
     : memePosts;
   const upscaleList = upscalePage ? upscalePosts : [];
-  const postPlateCard = (p, file, cap) => {
+  const pairMap = upscalePairs || {};
+  const postPlateCard = (p, file, cap, peek) => {
     const src = imageUrl(p, file);
     const i = pairEnds.length;
     pairEnds.push(src);
+    let peekHtml = '';
+    if (peek && peek.post && peek.file) {
+      const peekSrc = imageUrl(peek.post, peek.file);
+      pairEnds.push(peekSrc);
+      peekHtml = `<img class="orig-peek" loading="lazy" src="${peekSrc}" alt="${escapeHtml(cap)} original" ${lightboxAttrs(i + 1)}${dimAttrs(peek.post.dims, peek.file)}>`;
+    }
     return `
-    <figure class="masonry-item${isFin(file.split('/').pop()) ? ' fin' : ''}" data-pick="post:${escapeHtml(p.id)}">
+    <figure class="masonry-item pair-stack${isFin(file.split('/').pop()) ? ' fin' : ''}" data-pick="post:${escapeHtml(p.id)}">
       <img loading="lazy" src="${src}" alt="${escapeHtml(cap)}" ${lightboxAttrs(i)}${dimAttrs(p.dims, file)}>
+      ${peekHtml}
       <figcaption class="asset-cap">${escapeHtml(cap)}</figcaption>
       <div class="img-actions">
         ${downloadIconBtn(src, true)}
@@ -187,10 +194,19 @@ export function createAssetsViews(getEnv) {
   const upscaleCards = upscaleList.flatMap((p) =>
     (p.images || [])
       .filter((f) => isFin(f) && !f.includes('/'))
-      .map((f) => postPlateCard(p, f, p.title))
+      .map((f) => {
+        const mate = pairMap[`${p.id}/${f}`];
+        const sourcePost = mate
+          ? posts.find((x) => x.id === mate.sourcePost)
+          : null;
+        const peek = sourcePost && mate?.sourceFile
+          ? { post: sourcePost, file: mate.sourceFile }
+          : null;
+        return postPlateCard(p, f, p.title, peek);
+      })
   ).join('');
   const originalCards = originalPlates.map(({ post, file }) =>
-    postPlateCard(post, file, post.title)).join('');
+    postPlateCard(post, file, post.title, null)).join('');
   const zip = [];
   const pushZip = (path, name) => { if (path) zip.push({ path, name }); };
   for (const r of shownPairs) {
@@ -290,10 +306,10 @@ export function createAssetsViews(getEnv) {
         : memePage
           ? 'Finished jokes and the community dump. Not the plates you attach to a prompt.'
           : originalPage
-            ? 'Source Richard Heart photo plates — the refs you attach before the remaster.'
+            ? 'Source photos for the remaster drop — attach these as img-ref locks.'
             : upscalePage
-              ? 'Remastered finals — fashion, flex, frog, suits, and web-ref upscales.'
-              : 'Cutouts. The small picture in the corner is the original.';
+              ? 'Remaster finals. Corner peek is the matched source photo — click it for the original.'
+              : 'Cutout plates only. Corner peek is the original photo.';
 
   setHTML(app, `
     <div class="assets-head">
