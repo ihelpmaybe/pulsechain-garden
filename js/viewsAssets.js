@@ -4,7 +4,7 @@ import { makeUse } from './viewKit.js';
 import { IDENTITY_TAGS } from './filters.js';
 
 const MEME_CATS = new Set(['memes', 'bulk', 'batch']);
-const isRhRemasterPack = (p) => /^custom-rh-/i.test(p.id || '');
+const hasTag = (p, tag) => (p.tags || []).includes(tag);
 
 export function createAssetsViews(getEnv) {
   const use = makeUse(getEnv);
@@ -22,8 +22,9 @@ export function createAssetsViews(getEnv) {
   const logoPage = mode === 'logos';
   const originalPage = mode === 'originals';
   const upscalePage = mode === 'upscales';
-  // Originals / Upscales read remaster packs (custom-rh-*), not the generic data/img-ref dump.
-  const remasterPacks = posts.filter(isRhRemasterPack);
+  // Upscales = GPT remaster finals (tag upscale). Originals = remaster source plates (tag upscale-source).
+  const upscalePacks = posts.filter((p) => hasTag(p, 'upscale'));
+  const sourcePacks = posts.filter((p) => hasTag(p, 'upscale-source'));
   const publicAsset = (a) => a && a.category && !String(a.category).startsWith('_');
   const pool = cutoutPage
     ? assets.filter((a) => publicAsset(a) && a.category === 'cutouts')
@@ -61,10 +62,10 @@ export function createAssetsViews(getEnv) {
   ])].filter((t) => t !== 'richard-heart').sort();
   const memePosts = memePage ? posts.filter((p) => (p.tags || []).includes('meme') && (p.images || []).some((f) => !f.includes('/'))) : [];
   const upscalePosts = upscalePage
-    ? remasterPacks.filter((p) => (p.images || []).some((f) => isFin(f) && !f.includes('/')))
+    ? upscalePacks.filter((p) => (p.images || []).some((f) => isFin(f) && !f.includes('/')))
     : [];
   const originalPlates = originalPage
-    ? remasterPacks.flatMap((p) => {
+    ? sourcePacks.flatMap((p) => {
       const refs = ((p.refs && p.refs['img-ref']) || []).map((f) => ({ post: p, file: `img-ref/${f}` }));
       const roots = (p.images || [])
         .filter((f) => !isFin(f) && !String(f).includes('/'))
