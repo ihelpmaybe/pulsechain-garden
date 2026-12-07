@@ -24,15 +24,16 @@ export function createAssetsViews(getEnv) {
   const upscalePage = mode === 'upscales';
   // Originals / Upscales read remaster packs (custom-rh-*), not the generic data/img-ref dump.
   const remasterPacks = posts.filter(isRhRemasterPack);
+  const publicAsset = (a) => a && a.category && !String(a.category).startsWith('_');
   const pool = cutoutPage
-    ? assets.filter((a) => a.category === 'cutouts')
+    ? assets.filter((a) => publicAsset(a) && a.category === 'cutouts')
     : promoPage
-      ? assets.filter((a) => a.category === 'propaganda' || a.category === 'logos')
+      ? assets.filter((a) => publicAsset(a) && (a.category === 'propaganda' || a.category === 'logos'))
       : logoPage
-        ? assets.filter((a) => a.category === 'logos')
+        ? assets.filter((a) => publicAsset(a) && a.category === 'logos')
         : originalPage || upscalePage
           ? []
-          : assets.filter((a) => MEME_CATS.has(a.category) === memePage && a.category !== 'propaganda' && a.category !== 'logos');
+          : assets.filter((a) => publicAsset(a) && MEME_CATS.has(a.category) === memePage && a.category !== 'propaganda' && a.category !== 'logos');
   const categories = sortAssetCats([...new Set(pool.map((a) => a.category))]);
   if (memePage || mode === 'assets' || promoPage || originalPage || upscalePage) e.assetCategoryFilter = '';
   if (e.assetCategoryFilter && !categories.includes(e.assetCategoryFilter)) e.assetCategoryFilter = '';

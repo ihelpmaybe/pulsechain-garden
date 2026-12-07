@@ -266,7 +266,11 @@ try {
 
   const byFinName = (a, b) => (isFin(path.basename(b)) - isFin(path.basename(a))) || a.localeCompare(b);
 
-  const categoryFolders = topEntries.filter((e) => e.isDirectory()).map((e) => e.name).sort();
+  // Skip private/scratch folders (e.g. _orphan-renumber) — never ship those as Plates.
+  const categoryFolders = topEntries
+    .filter((e) => e.isDirectory() && !e.name.startsWith('_'))
+    .map((e) => e.name)
+    .sort();
   const grouped = [];
   for (const folder of categoryFolders) {
     const files = (await walkImages(path.join(dataDir, folder), folder)).sort(byFinName);
