@@ -4,6 +4,7 @@ import { makeUse } from './viewKit.js';
 import { IDENTITY_TAGS } from './filters.js';
 
 const MEME_CATS = new Set(['memes', 'bulk', 'batch']);
+const isRhRemasterPack = (p) => /^custom-rh-/i.test(p.id || '');
 
 export function createAssetsViews(getEnv) {
   const use = makeUse(getEnv);
@@ -21,17 +22,17 @@ export function createAssetsViews(getEnv) {
   const logoPage = mode === 'logos';
   const originalPage = mode === 'originals';
   const upscalePage = mode === 'upscales';
+  // Originals / Upscales read remaster packs (custom-rh-*), not the generic data/img-ref dump.
+  const remasterPacks = posts.filter(isRhRemasterPack);
   const pool = cutoutPage
     ? assets.filter((a) => a.category === 'cutouts')
     : promoPage
       ? assets.filter((a) => a.category === 'propaganda' || a.category === 'logos')
       : logoPage
         ? assets.filter((a) => a.category === 'logos')
-        : originalPage
-          ? assets.filter((a) => a.category === 'img-ref')
-          : upscalePage
-            ? []
-            : assets.filter((a) => MEME_CATS.has(a.category) === memePage && a.category !== 'propaganda' && a.category !== 'logos');
+        : originalPage || upscalePage
+          ? []
+          : assets.filter((a) => MEME_CATS.has(a.category) === memePage && a.category !== 'propaganda' && a.category !== 'logos');
   const categories = sortAssetCats([...new Set(pool.map((a) => a.category))]);
   if (memePage || mode === 'assets' || promoPage || originalPage || upscalePage) e.assetCategoryFilter = '';
   if (e.assetCategoryFilter && !categories.includes(e.assetCategoryFilter)) e.assetCategoryFilter = '';
@@ -59,8 +60,16 @@ export function createAssetsViews(getEnv) {
   ])].filter((t) => t !== 'richard-heart').sort();
   const memePosts = memePage ? posts.filter((p) => (p.tags || []).includes('meme') && (p.images || []).some((f) => !f.includes('/'))) : [];
   const upscalePosts = upscalePage
-    ? posts.filter((p) => (p.tags || []).includes('richard-heart')
-      && (p.images || []).some((f) => isFin(f) && !f.includes('/')))
+    ? remasterPacks.filter((p) => (p.images || []).some((f) => isFin(f) && !f.includes('/')))
+    : [];
+  const originalPlates = originalPage
+    ? remasterPacks.flatMap((p) => {
+      const refs = ((p.refs && p.refs['img-ref']) || []).map((f) => ({ post: p, file: `img-ref/${f}` }));
+      const roots = (p.images || [])
+        .filter((f) => !isFin(f) && !String(f).includes('/'))
+        .map((f) => ({ post: p, file: f }));
+      return [...refs, ...roots];
+    })
     : [];
   const memeTags = [...new Set(memePosts.flatMap((p) => personTags(p)))].sort();
   if (memePage && e.assetTagFilter && e.assetTagFilter !== 'untagged' && !memeTags.includes(e.assetTagFilter)) e.assetTagFilter = '';
@@ -145,8 +154,22 @@ export function createAssetsViews(getEnv) {
     : e.assetTagFilter ? memePosts.filter((p) => (p.tags || []).includes(e.assetTagFilter))
     : memePosts;
   const upscaleList = upscalePage ? upscalePosts : [];
-  const remasterCards = (upscalePage ? upscaleList : memeList).map((p) => {
-    const files = (p.images || []).filter((f) => !f.includes('/') && (upscalePage ? isFin(f) : true));
+  const postPlateCard = (p, file, cap) => {
+    const src = imageUrl(p, file);
+    const i = pairEnds.length;
+    pairEnds.push(src);
+    return `
+    <figure class="masonry-item${isFin(file.split('/').pop()) ? ' fin' : ''}" data-pick="post:${escapeHtml(p.id)}">
+      <img loading="lazy" src="${src}" alt="${escapeHtml(cap)}" ${lightboxAttrs(i)}${dimAttrs(p.dims, file)}>
+      <figcaption class="asset-cap">${escapeHtml(cap)}</figcaption>
+      <div class="img-actions">
+        ${downloadIconBtn(src, true)}
+        ${copyIconBtn(src, true)}
+      </div>
+    </figure>`;
+  };
+  const memeCards = memeList.map((p) => {
+    const files = (p.images || []).filter((f) => !f.includes('/'));
     if (!files.length) return '';
     const start = pairEnds.length;
     const imgs = files.map((f, j) => {
@@ -159,8 +182,13 @@ export function createAssetsViews(getEnv) {
       <figcaption class="asset-cap">${escapeHtml(p.title)}</figcaption>
     </figure>`;
   }).join('');
-  const memeCards = upscalePage ? '' : remasterCards;
-  const upscaleCards = upscalePage ? remasterCards : '';
+  const upscaleCards = upscaleList.flatMap((p) =>
+    (p.images || [])
+      .filter((f) => isFin(f) && !f.includes('/'))
+      .map((f) => postPlateCard(p, f, p.title))
+  ).join('');
+  const originalCards = originalPlates.map(({ post, file }) =>
+    postPlateCard(post, file, post.title)).join('');
   const zip = [];
   const pushZip = (path, name) => { if (path) zip.push({ path, name }); };
   for (const r of shownPairs) {
@@ -175,6 +203,9 @@ export function createAssetsViews(getEnv) {
     for (const f of (p.images || []).filter((f) => isFin(f) && !f.includes('/'))) {
       pushZip(imageUrl(p, f), `${p.id}/${f}`);
     }
+  }
+  for (const { post, file } of originalPlates) {
+    pushZip(imageUrl(post, file), `${post.id}/${file}`);
   }
   for (const a of visible) {
     if (consumed.has(a.file) || loose.includes(a)) pushZip(assetUrl(a.file), a.file);
@@ -216,18 +247,21 @@ export function createAssetsViews(getEnv) {
     </figure>`;
   };
   const looseCards = loose.map(assetCard).join('');
-  const items = pairCards + soloCards + stackedLoose.join('') + memeCards + upscaleCards + looseCards;
+  const items = pairCards + soloCards + stackedLoose.join('') + memeCards + upscaleCards + originalCards + looseCards;
   const brandGallery = promoPage ? ['HEX', 'PulseChain', 'PulseX', 'ProveX', 'Incentive', 'Posters'].map((title) => {
     const cards = loose.map(assetCard).filter((_, i) => brandOf(loose[i].file) === title).join('');
     return cards ? `<section class="brand-block"><h2>${title}</h2><div class="masonry">${cards}</div></section>` : '';
   }).join('') : '';
   const fileCount = shownPairs.length + shownSolos.length + stackedLoose.length + loose.length
-    + memeList.length + upscaleList.reduce((n, p) => n + (p.images || []).filter((f) => isFin(f) && !f.includes('/')).length, 0);
+    + memeList.length
+    + upscaleList.reduce((n, p) => n + (p.images || []).filter((f) => isFin(f) && !f.includes('/')).length, 0)
+    + originalPlates.length;
+  const hasRemasterFace = upscalePosts.length > 0 || originalPlates.length > 0;
   const gallery = brandGallery || (items
     ? `<div class="masonry">${items}</div>`
     : `<div class="empty-state" role="status">
-        <p class="empty-title">${assets.length || upscalePosts.length ? 'Nothing in this filter' : 'No files yet'}</p>
-        <p class="empty-blurb">${assets.length || upscalePosts.length
+        <p class="empty-title">${assets.length || hasRemasterFace ? 'Nothing in this filter' : 'No files yet'}</p>
+        <p class="empty-blurb">${assets.length || hasRemasterFace
           ? 'Try another tag or category.'
           : 'Drop images into data/assets/ or data/memes/ and run the build.'}</p>
       </div>`);

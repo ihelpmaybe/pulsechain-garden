@@ -84,7 +84,7 @@ export function createPostCards({
         ${resourceBadge(p)}
       </div>`;
     }
-    if (!p.images.length) return '<div class="post-hero empty">text-only</div>';
+    if (!p.images.length) return '';
     const heroPos = /^\d{1,3}% \d{1,3}%$/.test(p.hero || '')
       ? ` style="object-position:${p.hero}"` : '';
     return `<div class="post-hero${isFin(p.images[0]) ? ' fin' : ''}">

@@ -50,7 +50,10 @@ export function createPostsViews(getEnv) {
       || p.tags.some((t) => /gemini|chatgpt|midjourney/i.test(t));
     const filedElsewhere = (p) => (p.tags || []).includes('meme') || isIdentityTagged(p);
     const browsing = !state.q && !state.tag;
-    const shown = (layout === 'prompts' ? list.filter(hasPrompt) : list)
+    // Visual layouts need a plate — text-only recipes belong on Prompts, not empty "text-only" tiles.
+    const shown = (layout === 'prompts'
+      ? list.filter(hasPrompt)
+      : list.filter((p) => (p.images || []).some((f) => !String(f).includes('/'))))
       .filter((p) => !(browsing && filedElsewhere(p)));
 
     parts.push(`
