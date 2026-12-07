@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T18:16:49.435Z",
+  "generated": "2026-12-07T18:47:43.573Z",
   "posts": [
     {
       "id": "burberry-check-cap",
@@ -7,20 +7,27 @@
       "tags": [
         "custom",
         "fashion",
-        "burberry"
+        "burberry",
+        "cutout"
       ],
       "date": "2026-11-29",
       "images": [
+        "fin-01.webp",
         "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
+        "fin-01.webp": [
+          298,
+          312
+        ],
         "img-01.webp": [
           298,
           312
         ]
       },
       "hashes": {
+        "fin-01.webp": "2523056d9c7790aa9bf5837a0923e5b9526b5cc2697915c55d4760caef63711f",
         "img-01.webp": "6c75f871138c9c6f30304c450bbdd6a85465a2bf137bf4d472f472f72add9cb8"
       },
       "content": "## Result\n\n**Burberry check cap** — beige nova check legionnaire cap, black ground, BURBERRY LONDON ENGLAND label. Product plate for fashion ref."
@@ -62,20 +69,27 @@
       "title": "Car",
       "tags": [
         "custom",
-        "car"
+        "car",
+        "cutout"
       ],
       "date": "2026-11-29",
       "images": [
+        "fin-01.webp",
         "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
+        "fin-01.webp": [
+          593,
+          337
+        ],
         "img-01.webp": [
           593,
           337
         ]
       },
       "hashes": {
+        "fin-01.webp": "511851749fa40ef044c5cfe1b473d31b91a7f923b993a893b76fe5facd15e851",
         "img-01.webp": "e50250ef0366c946ef603cb9c9f84b281b5d1df13fd34aa9e0a2f446a8ef7a09"
       },
       "content": "## Result\n\nCar source plate."
@@ -85,20 +99,27 @@
       "title": "Car",
       "tags": [
         "custom",
-        "car"
+        "car",
+        "cutout"
       ],
       "date": "2026-11-29",
       "images": [
+        "fin-01.webp",
         "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
+        "fin-01.webp": [
+          1024,
+          540
+        ],
         "img-01.webp": [
           1024,
           540
         ]
       },
       "hashes": {
+        "fin-01.webp": "d50f4286d105464ecf12b86111df303945eae1868793bea826087396f60374f7",
         "img-01.webp": "24576436daa7efd16ecf93106be471e67d5275c8ca031f326fd3b9da9bb8fe18"
       },
       "content": "## Result\n\nCar source plate."
@@ -108,20 +129,27 @@
       "title": "Car",
       "tags": [
         "custom",
-        "car"
+        "car",
+        "cutout"
       ],
       "date": "2026-11-29",
       "images": [
+        "fin-01.webp",
         "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
+        "fin-01.webp": [
+          1024,
+          887
+        ],
         "img-01.webp": [
           1024,
           887
         ]
       },
       "hashes": {
+        "fin-01.webp": "4195a6dc2e70f6b1a9118dc3e492d606333a4cd235c9e3047b2cad3b53538aa7",
         "img-01.webp": "8c30408121fa07d0d4a33f88800e2e88dfbad0cd9a0ab0b8c08214810a0a9c33"
       },
       "content": "## Result\n\nCar source plate."
@@ -131,20 +159,27 @@
       "title": "Car",
       "tags": [
         "custom",
-        "car"
+        "car",
+        "cutout"
       ],
       "date": "2026-11-29",
       "images": [
+        "fin-01.webp",
         "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
+        "fin-01.webp": [
+          808,
+          1024
+        ],
         "img-01.webp": [
           808,
           1024
         ]
       },
       "hashes": {
+        "fin-01.webp": "3906ce96a80697ab1d7ba00dd957e726c32e49c2943d498efda95e720378245b",
         "img-01.webp": "604859d4c3f609426ee159ce4ed3dd046f225bcbff66b0571cbb77aa26f4b3e9"
       },
       "content": "## Result\n\nCar source plate."
@@ -154,20 +189,27 @@
       "title": "Car",
       "tags": [
         "custom",
-        "car"
+        "car",
+        "cutout"
       ],
       "date": "2026-11-29",
       "images": [
+        "fin-01.webp",
         "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
+        "fin-01.webp": [
+          1024,
+          651
+        ],
         "img-01.webp": [
           1024,
           651
         ]
       },
       "hashes": {
+        "fin-01.webp": "6f43015f08fb948b665f00e7ccc4cedd7c0a59d3170275dab392365be6421d21",
         "img-01.webp": "b9494fbb0005c79caf4808dfc0c7be5579fa0ee9fe743c04e28a74f79670f8f1"
       },
       "content": "## Result\n\nCar source plate."
@@ -177,21 +219,28 @@
       "title": "Garden drop 001",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           576,
           1024
+        ],
+        "img-01.webp": [
+          576,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "1d78a8c24adada8a33c37f9f8619c9f8772b7332a6e4835a99da9dab2aad2334"
+        "fin-01.webp": "9ed7f7e1c24f22d78c2c6c3368c1a12655aaf9d5b98ac298dcc9760a5be17245",
+        "img-01.webp": "1d78a8c24adada8a33c37f9f8619c9f8772b7332a6e4835a99da9dab2aad2334"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -201,21 +250,28 @@
       "tags": [
         "custom",
         "richard-heart",
-        "richard"
+        "richard",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           819,
           1024
+        ],
+        "img-01.webp": [
+          819,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "fe5869e0fd1105b7c9d10c7347ef4b5e58de142639e47fc24d724df954c98442"
+        "fin-01.webp": "41a44d2c66d8208b9c6808ea2370e4c9c08778940b0b069ab0a17c4a14d0cf31",
+        "img-01.webp": "fe5869e0fd1105b7c9d10c7347ef4b5e58de142639e47fc24d724df954c98442"
       },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
@@ -224,21 +280,28 @@
       "title": "Garden drop 003",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           1024
+        ],
+        "img-01.webp": [
+          1024,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "56fa2bdb4ed246009ff6095637272c0c70cf932e2ed99966658f6683aaab1fc4"
+        "fin-01.webp": "5fd9821ab834646bd023e42faf2481d125acf5bb4868193cc527021f82d60de7",
+        "img-01.webp": "56fa2bdb4ed246009ff6095637272c0c70cf932e2ed99966658f6683aaab1fc4"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -247,21 +310,28 @@
       "title": "Garden drop 004",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           768,
           1024
+        ],
+        "img-01.webp": [
+          768,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "b2517dadcf18fe534da105c82d818ce7cb274e626aaa703e5b2d7651033ad924"
+        "fin-01.webp": "91a28d93e4517cd953044a2b78b16e8da227ceac502777783232eadd93247fa9",
+        "img-01.webp": "b2517dadcf18fe534da105c82d818ce7cb274e626aaa703e5b2d7651033ad924"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -270,21 +340,28 @@
       "title": "Garden drop 005",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           682
+        ],
+        "img-01.webp": [
+          1024,
+          682
         ]
       },
       "hashes": {
-        "fin-01.webp": "06f494ab939c5f46ab0ff7826dd174f4398ebfd539058914a9f24e47976cc519"
+        "fin-01.webp": "f3a406ff6212cd9f3e91e2fa10fb5ee731cfbedc005d5d40fa36ebecb1e7268c",
+        "img-01.webp": "06f494ab939c5f46ab0ff7826dd174f4398ebfd539058914a9f24e47976cc519"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -293,21 +370,28 @@
       "title": "Garden drop 007",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           768,
           1024
+        ],
+        "img-01.webp": [
+          768,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "5d78528c2a3a3e738b2efa9b1287ae36bee47c0144db65e6fcd1510503f0da06"
+        "fin-01.webp": "9d7b5a55da4cf31a0effcfd534d16ed7ec5c0a81adb164e2f7678de9a03de745",
+        "img-01.webp": "5d78528c2a3a3e738b2efa9b1287ae36bee47c0144db65e6fcd1510503f0da06"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -316,21 +400,28 @@
       "title": "Garden drop 008",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           576,
           1024
+        ],
+        "img-01.webp": [
+          576,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "29c0e8b170da8ce87fcb4c45d7ab759dfaee859b98fd0f53ae4ad329061c23a5"
+        "fin-01.webp": "5d88c53f0f43f8ac0eb189466b27e657fa28f0c30fba9a75fa36dc9ae6d16eca",
+        "img-01.webp": "29c0e8b170da8ce87fcb4c45d7ab759dfaee859b98fd0f53ae4ad329061c23a5"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -339,21 +430,28 @@
       "title": "Garden drop 009",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           1024
+        ],
+        "img-01.webp": [
+          1024,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "76a2b0ad1dde0ee661b9b560496250fca422260636c7032eb2fdfc87f3b8f971"
+        "fin-01.webp": "09bcafa122a0c954306e7bc494929f8c46522ddd31e00b59ffdfec73aacdc9a0",
+        "img-01.webp": "76a2b0ad1dde0ee661b9b560496250fca422260636c7032eb2fdfc87f3b8f971"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -362,21 +460,28 @@
       "title": "Garden drop 010",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           1024
+        ],
+        "img-01.webp": [
+          1024,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "72aec18f4fe2e48872dbd51629063cda5f933ef1a62967bc70d83a7dfe6e7285"
+        "fin-01.webp": "e5d534ed668b9aebf79aea660256dd6514ce3b2e01a826a35ff08905092f8748",
+        "img-01.webp": "72aec18f4fe2e48872dbd51629063cda5f933ef1a62967bc70d83a7dfe6e7285"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -385,21 +490,28 @@
       "title": "Garden drop 011",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           576
+        ],
+        "img-01.webp": [
+          1024,
+          576
         ]
       },
       "hashes": {
-        "fin-01.webp": "3823b0b69a2267809e341e49b639045b5d7d52c58a0d663f5a1767027e747f98"
+        "fin-01.webp": "2201f20a8445bafb7c7e11033081a777be973d209d67e56c8a7ef73cf0f92d1d",
+        "img-01.webp": "3823b0b69a2267809e341e49b639045b5d7d52c58a0d663f5a1767027e747f98"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -408,21 +520,28 @@
       "title": "Garden drop 012",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           1024
+        ],
+        "img-01.webp": [
+          1024,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "2b4fb3a0ae7604b696fd98dfa0adfaa83d3508b8dd6ab7339328d9ebfb469ca0"
+        "fin-01.webp": "f462ad9d5488784adf4c92d73c384282d62955dd51ffce4990bb3090d2117e82",
+        "img-01.webp": "2b4fb3a0ae7604b696fd98dfa0adfaa83d3508b8dd6ab7339328d9ebfb469ca0"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -455,21 +574,28 @@
       "title": "Garden drop 014",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           965,
           1024
+        ],
+        "img-01.webp": [
+          965,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "32d17f4b91a95bd9a0a11f3275f44f429706144765d362836682715419d09ffd"
+        "fin-01.webp": "acdb9240d671da01047677ab02fea5f4178e3ddf00e419a8ca529b8a16fceb8c",
+        "img-01.webp": "32d17f4b91a95bd9a0a11f3275f44f429706144765d362836682715419d09ffd"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -478,21 +604,28 @@
       "title": "Garden drop 015",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           819,
           1024
+        ],
+        "img-01.webp": [
+          819,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "7f2bc2d0a745d33d7decd53dd586e5c76570565dd3ab3f73d3a390adc6742c3f"
+        "fin-01.webp": "2c89b1ba45d50e0f71d233434026cec93ca2ba26b95a636fe4e5b25261e68407",
+        "img-01.webp": "7f2bc2d0a745d33d7decd53dd586e5c76570565dd3ab3f73d3a390adc6742c3f"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -501,21 +634,28 @@
       "title": "Garden drop 016",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           768,
           1024
+        ],
+        "img-01.webp": [
+          768,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "1dfddf3ac529d45890b4cad035273315acf0c1a00d0e4e202a9e085be3ee0e34"
+        "fin-01.webp": "49e8f1a64fc021e663f0dcaab3812b36bb5ebe32f952dfb63ef3180f76a10d8f",
+        "img-01.webp": "1dfddf3ac529d45890b4cad035273315acf0c1a00d0e4e202a9e085be3ee0e34"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -524,21 +664,28 @@
       "title": "Garden drop 017",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           808,
           1024
+        ],
+        "img-01.webp": [
+          808,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "604859d4c3f609426ee159ce4ed3dd046f225bcbff66b0571cbb77aa26f4b3e9"
+        "fin-01.webp": "3906ce96a80697ab1d7ba00dd957e726c32e49c2943d498efda95e720378245b",
+        "img-01.webp": "604859d4c3f609426ee159ce4ed3dd046f225bcbff66b0571cbb77aa26f4b3e9"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -547,21 +694,28 @@
       "title": "Garden drop 018",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           602
+        ],
+        "img-01.webp": [
+          1024,
+          602
         ]
       },
       "hashes": {
-        "fin-01.webp": "52210db3a2cf267bddc04cc07f9960e709029e3dbe94149dee13a1e11c734026"
+        "fin-01.webp": "1c6974e554f7b6e4df3a1b78d10099443540c2cf79d85c560077f1bd9f8df91b",
+        "img-01.webp": "52210db3a2cf267bddc04cc07f9960e709029e3dbe94149dee13a1e11c734026"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -570,21 +724,28 @@
       "title": "Garden drop 019",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           682,
           1024
+        ],
+        "img-01.webp": [
+          682,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "adbfe14388d736d7da6635c05aac7c8cf6ef1eb96927e30eb602b1bb7972d89a"
+        "fin-01.webp": "3927107849cd87c27c2598a502812ed5ad0fec9bc8f5ccbed7b2b5cf876a7a0f",
+        "img-01.webp": "adbfe14388d736d7da6635c05aac7c8cf6ef1eb96927e30eb602b1bb7972d89a"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -594,21 +755,28 @@
       "tags": [
         "custom",
         "lena",
-        "sailor-venus"
+        "sailor-venus",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           682
+        ],
+        "img-01.webp": [
+          1024,
+          682
         ]
       },
       "hashes": {
-        "fin-01.webp": "47fc1e42cb5399d1e3132127f9e198843ee4aed73a78ff6905a8f65298c84345"
+        "fin-01.webp": "c1130c184f52f993556b973a2cf201bd8418ff905586fb4af4cee724b7a165d9",
+        "img-01.webp": "47fc1e42cb5399d1e3132127f9e198843ee4aed73a78ff6905a8f65298c84345"
       },
       "content": "## Result\n\n**Lena** — Hexlena / Sailor Venus plate."
     },
@@ -643,21 +811,28 @@
       "title": "Garden drop 022",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           768
+        ],
+        "img-01.webp": [
+          1024,
+          768
         ]
       },
       "hashes": {
-        "fin-01.webp": "e6155b38753d43728cb4ef56ebf1f4900d6e6247e43f35a02c5362401be53b43"
+        "fin-01.webp": "8d1d3b511c5b9b08d2d27c1289386dd5bfc8d3f3a967608bf6cfde366782ffc1",
+        "img-01.webp": "e6155b38753d43728cb4ef56ebf1f4900d6e6247e43f35a02c5362401be53b43"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -666,21 +841,28 @@
       "title": "Garden drop 023",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           577
+        ],
+        "img-01.webp": [
+          1024,
+          577
         ]
       },
       "hashes": {
-        "fin-01.webp": "24227b31602f5386f9f526ac6db8457a4c4a2606d0df0c9e449febeca1064103"
+        "fin-01.webp": "fce836c08236732e2bbe1d369240a166f024bae38073a21d6cfff8662941297f",
+        "img-01.webp": "24227b31602f5386f9f526ac6db8457a4c4a2606d0df0c9e449febeca1064103"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -689,21 +871,28 @@
       "title": "Garden drop 024",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           576
+        ],
+        "img-01.webp": [
+          1024,
+          576
         ]
       },
       "hashes": {
-        "fin-01.webp": "303f49b92280189ecf97f1c117b9ffd848006d017166eb745c5c61cad81984b1"
+        "fin-01.webp": "15704b02ae6c889f47de6e21617f4819c35c6e10d3b73bee2d9c56afec0413c6",
+        "img-01.webp": "303f49b92280189ecf97f1c117b9ffd848006d017166eb745c5c61cad81984b1"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -712,21 +901,28 @@
       "title": "Garden drop 025",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           1024
+        ],
+        "img-01.webp": [
+          1024,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "849cfa716228c41a3d1b05a57fc27591a5f69696491bdf4b3d2a60de47afede8"
+        "fin-01.webp": "95044f0f9de803f87da562ad0a7b2db3cfee0573ffb74e4f75efebbfcff088ad",
+        "img-01.webp": "849cfa716228c41a3d1b05a57fc27591a5f69696491bdf4b3d2a60de47afede8"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -735,21 +931,28 @@
       "title": "Garden drop 026",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           1024
+        ],
+        "img-01.webp": [
+          1024,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "76a2cf01000ebb6300fe3d331d2376430a20c26e8de7f15abc244ef6fe38652c"
+        "fin-01.webp": "adf00f35cf9bf32f267a30bd01c6955198370ad11282c4e907927a5cb613eb55",
+        "img-01.webp": "76a2cf01000ebb6300fe3d331d2376430a20c26e8de7f15abc244ef6fe38652c"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -758,21 +961,28 @@
       "title": "Garden drop 027",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           1024
+        ],
+        "img-01.webp": [
+          1024,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "e09a6e2e2b052ba3ce0ff90ea3b8570979c97139f36d8a035f6741bbd55c5406"
+        "fin-01.webp": "3b8abd454d48fb2328f8baf847da9e32b4d1c6f5ed165ece7fbd03d1b667d660",
+        "img-01.webp": "e09a6e2e2b052ba3ce0ff90ea3b8570979c97139f36d8a035f6741bbd55c5406"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -806,21 +1016,28 @@
       "title": "Garden drop 029",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           900
+        ],
+        "img-01.webp": [
+          1024,
+          900
         ]
       },
       "hashes": {
-        "fin-01.webp": "1eddf2b7a1b9dd435c9f2c39133cdaf77a6c74db71345ca1bb9a74295f5b2cd5"
+        "fin-01.webp": "db86a0cbd8db595de238d77a30b36f420fb57db377c2fcfb3fb29e484e4ce84f",
+        "img-01.webp": "1eddf2b7a1b9dd435c9f2c39133cdaf77a6c74db71345ca1bb9a74295f5b2cd5"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -829,21 +1046,28 @@
       "title": "Garden drop 030",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           768,
           1024
+        ],
+        "img-01.webp": [
+          768,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "77da7004d774912f0fa07bf2819fbf3e94b24b50b79f84ad5e5f39606af35f68"
+        "fin-01.webp": "7a5184edc600c6e52b1ef70f026249269c4c2f95dbba86df9977814048967dfb",
+        "img-01.webp": "77da7004d774912f0fa07bf2819fbf3e94b24b50b79f84ad5e5f39606af35f68"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -883,21 +1107,28 @@
       "title": "Garden drop 032",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           768
+        ],
+        "img-01.webp": [
+          1024,
+          768
         ]
       },
       "hashes": {
-        "fin-01.webp": "7add635c379ae0377bc2938f95bb82ec0ac05e8e87518c9af418ed73bcd995b1"
+        "fin-01.webp": "bd49513c2f53937b660667220dd4eb8f715c6bcde0350507654875660e4b1c45",
+        "img-01.webp": "7add635c379ae0377bc2938f95bb82ec0ac05e8e87518c9af418ed73bcd995b1"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -906,21 +1137,28 @@
       "title": "Garden drop 033",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           819,
           1024
+        ],
+        "img-01.webp": [
+          819,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "3375d4bf77fa6f1d0049619beab62f519b32036ca583cd0ce43e1fa0ebcd45f3"
+        "fin-01.webp": "80fb105884ba850eebcb65c15c4e997529632fa9e1162b1b0cba8b100e2acec6",
+        "img-01.webp": "3375d4bf77fa6f1d0049619beab62f519b32036ca583cd0ce43e1fa0ebcd45f3"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1011,21 +1249,28 @@
         "jimmy",
         "hex",
         "mascot",
-        "pepe"
+        "pepe",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           817,
           1024
+        ],
+        "img-01.webp": [
+          817,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "3a0d50adeac57e79c062a8bc3a50b6f1332c27d63c04910aef24cbb9f925fbc3"
+        "fin-01.webp": "1bf08316e48930fd499253e26c83344c1ad1e08a38cebf352865405e5ba7220b",
+        "img-01.webp": "3a0d50adeac57e79c062a8bc3a50b6f1332c27d63c04910aef24cbb9f925fbc3"
       },
       "content": "## Result\n\n**Jimmy** — HEX frog mascot plate (luxury bomber + iced HEX pendant).\n\n## Notes\n\n- Character name: Jimmy.\n- Pair with RH model refs if you need a human face lock; Jimmy is the frog."
     },
@@ -1037,21 +1282,28 @@
         "jimmy",
         "hex",
         "mascot",
-        "pepe"
+        "pepe",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           768,
           1024
+        ],
+        "img-01.webp": [
+          768,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "3177c38adca39e7af9576c86cb8e066c815a65ff43af8610ca991c04e4613ac9"
+        "fin-01.webp": "ae1ccf25cfd08b98336d7cdc1eeb6b7f655dd375b243e5cb7adab5d9bc873ef1",
+        "img-01.webp": "3177c38adca39e7af9576c86cb8e066c815a65ff43af8610ca991c04e4613ac9"
       },
       "content": "## Result\n\n**Jimmy** — HEX frog mascot plate."
     },
@@ -1060,21 +1312,28 @@
       "title": "Garden drop 039",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           576
+        ],
+        "img-01.webp": [
+          1024,
+          576
         ]
       },
       "hashes": {
-        "fin-01.webp": "ed42f1cb2bfa20cdb648aeb67eca78e60d745adf28c31ef77709d6e5f15a9ecb"
+        "fin-01.webp": "94165896f7ae631af8ddeb3cd12d4b94edc7746a3367804f6f12ca77c6f70380",
+        "img-01.webp": "ed42f1cb2bfa20cdb648aeb67eca78e60d745adf28c31ef77709d6e5f15a9ecb"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1108,21 +1367,28 @@
       "title": "Garden drop 041",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           936,
           1024
+        ],
+        "img-01.webp": [
+          936,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "26eed233ff6bd14b55b31c888e454612c7a68ea0ebff8a943e2b36de83633ebb"
+        "fin-01.webp": "7542b229ef16eeba7d1df347576c51a13255acbaae9f289b9016b267f309b9dd",
+        "img-01.webp": "26eed233ff6bd14b55b31c888e454612c7a68ea0ebff8a943e2b36de83633ebb"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1131,21 +1397,28 @@
       "title": "Garden drop 042",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           868,
           1024
+        ],
+        "img-01.webp": [
+          868,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "2da59a5b867727b8e8df472e1f0264a900c14e911f0f531b0b15503d088d27ac"
+        "fin-01.webp": "4f78d3f2cb906fbcc8c096336ce317c28003d399686e60519d07c546a4bf5074",
+        "img-01.webp": "2da59a5b867727b8e8df472e1f0264a900c14e911f0f531b0b15503d088d27ac"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1154,21 +1427,28 @@
       "title": "Garden drop 043",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           763,
           1024
+        ],
+        "img-01.webp": [
+          763,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "10b40adde14ccb4a59aa5f8d11210d431c4673cd1035f6c7ec294e2abc5a81d2"
+        "fin-01.webp": "8efdba1e9e9a7b1f05b130b78fdd056c699882746bd79627fbc64ffb924a1d67",
+        "img-01.webp": "10b40adde14ccb4a59aa5f8d11210d431c4673cd1035f6c7ec294e2abc5a81d2"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1177,21 +1457,28 @@
       "title": "Garden drop 044",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           1024
+        ],
+        "img-01.webp": [
+          1024,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "c995ed214d066844cef32244546e530721a25f56ac37e0783a4e2b3c57ac87dc"
+        "fin-01.webp": "f26f5aa4f491d207ba08d06e70ff2112bdf128c4c0dc4df936eeb291c040a083",
+        "img-01.webp": "c995ed214d066844cef32244546e530721a25f56ac37e0783a4e2b3c57ac87dc"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1200,21 +1487,28 @@
       "title": "Garden drop 045",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           470,
           496
+        ],
+        "img-01.webp": [
+          470,
+          496
         ]
       },
       "hashes": {
-        "fin-01.webp": "1758ebf9a12b90e07f6f59c72d4b93a8724d59dbdd6aedf10bc84efef544f928"
+        "fin-01.webp": "12331ba099a8692bde8b5db449df4a2f6a12b977f7b6df1ceda326b3c3acdf73",
+        "img-01.webp": "1758ebf9a12b90e07f6f59c72d4b93a8724d59dbdd6aedf10bc84efef544f928"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1223,21 +1517,28 @@
       "title": "Garden drop 046",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           1024
+        ],
+        "img-01.webp": [
+          1024,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "82aab596803135040934be5be70d8fdc70b7dfff5c6539192aee08cf8c7b00ea"
+        "fin-01.webp": "ce47e0678417e85d878188273cbe3f7fa528b50ce1df4acd2c17f3bf33145cbe",
+        "img-01.webp": "82aab596803135040934be5be70d8fdc70b7dfff5c6539192aee08cf8c7b00ea"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1246,21 +1547,28 @@
       "title": "Garden drop 047",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           725
+        ],
+        "img-01.webp": [
+          1024,
+          725
         ]
       },
       "hashes": {
-        "fin-01.webp": "b0b7481e56cb3b49d579576312fffa606f6ee08ef0a128fab7cbd17cda6a2c89"
+        "fin-01.webp": "a9f9dd0b7f0aded07d53128d827ac1f57bc1f3e022dd7ac0ce4f8936c8251a9a",
+        "img-01.webp": "b0b7481e56cb3b49d579576312fffa606f6ee08ef0a128fab7cbd17cda6a2c89"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1269,21 +1577,28 @@
       "title": "Garden drop 048",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           768
+        ],
+        "img-01.webp": [
+          1024,
+          768
         ]
       },
       "hashes": {
-        "fin-01.webp": "a85ba713e08f9b9e031130e8d667881cae307e40761ae27237adecf37df63484"
+        "fin-01.webp": "66f370f41d342bd4f200463e3090ea724e459234ccbf0f25490c326853522681",
+        "img-01.webp": "a85ba713e08f9b9e031130e8d667881cae307e40761ae27237adecf37df63484"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1324,21 +1639,28 @@
       "tags": [
         "custom",
         "richard-heart",
-        "richard"
+        "richard",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           576,
           1024
+        ],
+        "img-01.webp": [
+          576,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "ce22ce1e99ecd0d08162eba7e8ad33763cca179eb9023f92a0330bbd3ee871a2"
+        "fin-01.webp": "bd0c8912a96ead6e4839763f5e6b56edbbfc8e5e330f7cdeba760269b6a1d1e3",
+        "img-01.webp": "ce22ce1e99ecd0d08162eba7e8ad33763cca179eb9023f92a0330bbd3ee871a2"
       },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
@@ -1347,21 +1669,28 @@
       "title": "Garden drop 051",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           400,
           400
+        ],
+        "img-01.webp": [
+          400,
+          400
         ]
       },
       "hashes": {
-        "fin-01.webp": "01d296101581c0670ad79a1eb05318c71c4e6f81f376076cfe839d911a2065d9"
+        "fin-01.webp": "33bede1f248d3e7fb1542109794c6620c5bbe1f064936dc20e645566135edcb4",
+        "img-01.webp": "01d296101581c0670ad79a1eb05318c71c4e6f81f376076cfe839d911a2065d9"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1370,21 +1699,28 @@
       "title": "Garden drop 052",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           768,
           1024
+        ],
+        "img-01.webp": [
+          768,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "1b4ecbe91ece3645e1aa27cd433b8fc2fc1b2a150446c035e6e035ab31469996"
+        "fin-01.webp": "d20a9cf35efef50c8d12997151cc1472146e46d25fd698b60b6d6b92428e1592",
+        "img-01.webp": "1b4ecbe91ece3645e1aa27cd433b8fc2fc1b2a150446c035e6e035ab31469996"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1394,21 +1730,28 @@
       "tags": [
         "custom",
         "lena",
-        "sailor-venus"
+        "sailor-venus",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           576
+        ],
+        "img-01.webp": [
+          1024,
+          576
         ]
       },
       "hashes": {
-        "fin-01.webp": "bc29d8b2d5a86fc279b3909ce7242e8b94638e801c5842ce9e743cc4fe9b0d29"
+        "fin-01.webp": "d57452ed6db193882b80d00320955a437be283bd1663cfeb903250057f769e00",
+        "img-01.webp": "bc29d8b2d5a86fc279b3909ce7242e8b94638e801c5842ce9e743cc4fe9b0d29"
       },
       "content": "## Result\n\n**Lena** — Hexlena / Sailor Venus plate."
     },
@@ -1418,21 +1761,28 @@
       "tags": [
         "custom",
         "richard-heart",
-        "richard"
+        "richard",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           768,
           1024
+        ],
+        "img-01.webp": [
+          768,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "f48cb91f679e64f467e4aef78ed2377239fa601031fd84f902e00718cfbaa122"
+        "fin-01.webp": "01c7551d210ffbfb96c5e26f6b1f6026f1b0ce81d7e384693a0c4af4cc06ed62",
+        "img-01.webp": "f48cb91f679e64f467e4aef78ed2377239fa601031fd84f902e00718cfbaa122"
       },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
@@ -1442,21 +1792,28 @@
       "tags": [
         "custom",
         "lena",
-        "sailor-venus"
+        "sailor-venus",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           832,
           1024
+        ],
+        "img-01.webp": [
+          832,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "7eb7a146d45b6dc544760763738a2ea3d2653af1b8cccf696652edd81fb94195"
+        "fin-01.webp": "c8ddf55ed933029e73997a8662fa312bbbcfa5953c8b2ce6f6bc278f465e9c9e",
+        "img-01.webp": "7eb7a146d45b6dc544760763738a2ea3d2653af1b8cccf696652edd81fb94195"
       },
       "content": "## Result\n\n**Lena** — Hexlena / Sailor Venus plate."
     },
@@ -1465,21 +1822,28 @@
       "title": "Garden drop 056",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           856,
           1024
+        ],
+        "img-01.webp": [
+          856,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "8b3ddac43c3ec27a0f3dc9528470070c1578837a4a8e4648e8332b09fc1619ba"
+        "fin-01.webp": "d0ede264173e612662359f0eeb128b6751ca4c4deb2c2a658191ed9dc068d3a4",
+        "img-01.webp": "8b3ddac43c3ec27a0f3dc9528470070c1578837a4a8e4648e8332b09fc1619ba"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1488,21 +1852,28 @@
       "title": "Garden drop 057",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           400,
           400
+        ],
+        "img-01.webp": [
+          400,
+          400
         ]
       },
       "hashes": {
-        "fin-01.webp": "b50bb5b73b586f482eb3e9b3b2a79bf68d5e5819a79ff476dc5d80bf976ef940"
+        "fin-01.webp": "7617cb7a48b7ad00bde85f1f2a0a241981430786aa3a25701f80dc2203035a08",
+        "img-01.webp": "b50bb5b73b586f482eb3e9b3b2a79bf68d5e5819a79ff476dc5d80bf976ef940"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1511,21 +1882,28 @@
       "title": "Garden drop 058",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           857,
           1024
+        ],
+        "img-01.webp": [
+          857,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "4cccb3880de759dffecd7ae7754bf0cb3b016e81fb62fc883816529fb698719d"
+        "fin-01.webp": "a2fc5737c7b710981cd1e997cf3ba059b960242bbc049d5aa40bc621e547f650",
+        "img-01.webp": "4cccb3880de759dffecd7ae7754bf0cb3b016e81fb62fc883816529fb698719d"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1534,21 +1912,28 @@
       "title": "Garden drop 059",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           991,
           1024
+        ],
+        "img-01.webp": [
+          991,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "1e071b7db0c03b3e31255a5868736c216bc4a462b93ae79be0eaae550a263fc9"
+        "fin-01.webp": "d68b838b13c89f95c0bbe152455fdf61eb9733c32e57b9187cbd3824744cc5ed",
+        "img-01.webp": "1e071b7db0c03b3e31255a5868736c216bc4a462b93ae79be0eaae550a263fc9"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1557,21 +1942,28 @@
       "title": "Garden drop 060",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           819
+        ],
+        "img-01.webp": [
+          1024,
+          819
         ]
       },
       "hashes": {
-        "fin-01.webp": "1c10a0743fe63b94b6e05e0eeea3c9cc469dc23efce5362d710f22a29e63f7fe"
+        "fin-01.webp": "6c11da7fec6ddae784a29a4e199c28f292f79985d8a5eec69ff611aceaf1070d",
+        "img-01.webp": "1c10a0743fe63b94b6e05e0eeea3c9cc469dc23efce5362d710f22a29e63f7fe"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1580,21 +1972,28 @@
       "title": "Garden drop 061",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           819
+        ],
+        "img-01.webp": [
+          1024,
+          819
         ]
       },
       "hashes": {
-        "fin-01.webp": "8b93ce000581fcfa9b7afb06b17a92bef4066eb4d4e916f15310d724b14c704d"
+        "fin-01.webp": "d0785087201ae911e41bc4ff5ca8adbf87309880bdb04fa04c1aa68e38ab87c9",
+        "img-01.webp": "8b93ce000581fcfa9b7afb06b17a92bef4066eb4d4e916f15310d724b14c704d"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1604,21 +2003,28 @@
       "tags": [
         "custom",
         "richard-heart",
-        "richard"
+        "richard",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           576,
           1024
+        ],
+        "img-01.webp": [
+          576,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "2a2ee33201d6f311efaab3c3fd521daf6690741f42501be28ecf1a408f7c46be"
+        "fin-01.webp": "49f4c2019aa3d08b23fed0dc681158e8e12e731076296be82ef562d3903d26b4",
+        "img-01.webp": "2a2ee33201d6f311efaab3c3fd521daf6690741f42501be28ecf1a408f7c46be"
       },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
@@ -1627,21 +2033,28 @@
       "title": "Garden drop 063",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           984
+        ],
+        "img-01.webp": [
+          1024,
+          984
         ]
       },
       "hashes": {
-        "fin-01.webp": "9dc7a27198588df04d5f644f5c25bb8dbf9cfdb301ef501056ad9044661ebf02"
+        "fin-01.webp": "5bb0145d338b3e4b26d3f24cd6f0b7e34d91b10a94e60abb1404f9f9e67ecec9",
+        "img-01.webp": "9dc7a27198588df04d5f644f5c25bb8dbf9cfdb301ef501056ad9044661ebf02"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1650,21 +2063,28 @@
       "title": "Garden drop 064",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           806,
           1024
+        ],
+        "img-01.webp": [
+          806,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "50bd1d4856146d593a525dc8b57d99104392867c3d091d3dcc7245f9f42c9f2c"
+        "fin-01.webp": "01ee5eb78cc0437be2a483dd3cd8ae1b4745f26bb10724dbc0f1a839245f1ae8",
+        "img-01.webp": "50bd1d4856146d593a525dc8b57d99104392867c3d091d3dcc7245f9f42c9f2c"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1674,21 +2094,28 @@
       "tags": [
         "custom",
         "richard-heart",
-        "richard"
+        "richard",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           458,
           1024
+        ],
+        "img-01.webp": [
+          458,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "0dd23d0c923185d9a874afbc1693901a5030489b6ce5716993868a32bfffdf8c"
+        "fin-01.webp": "eef96649498bdd922e286b6a12e3e3e8e8217e973abe5f2c92b7e2f74011e4df",
+        "img-01.webp": "0dd23d0c923185d9a874afbc1693901a5030489b6ce5716993868a32bfffdf8c"
       },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
@@ -1698,21 +2125,28 @@
       "tags": [
         "custom",
         "richard-heart",
-        "richard"
+        "richard",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           360,
           640
+        ],
+        "img-01.webp": [
+          360,
+          640
         ]
       },
       "hashes": {
-        "fin-01.webp": "4166d294d03edbf19893d338ebdfe1d425bd1a158befb4bdd9ff4377f5c6a3df"
+        "fin-01.webp": "8bde3b538d35af62aae1cf788a7e03ff165a5cab16c8db69de8798c34020bc78",
+        "img-01.webp": "4166d294d03edbf19893d338ebdfe1d425bd1a158befb4bdd9ff4377f5c6a3df"
       },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
@@ -1721,21 +2155,28 @@
       "title": "Garden drop 067",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           768,
           1024
+        ],
+        "img-01.webp": [
+          768,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "5509d50701a39e6e6fb49c086533243a39b1bb62447a8a737b8231186fac280b"
+        "fin-01.webp": "bf37c74e22debafac7ce48f2aed7475fa88fa6e9754e0a569ab17c6a7cc24fd1",
+        "img-01.webp": "5509d50701a39e6e6fb49c086533243a39b1bb62447a8a737b8231186fac280b"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1745,21 +2186,28 @@
       "tags": [
         "custom",
         "richard-heart",
-        "richard"
+        "richard",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           576
+        ],
+        "img-01.webp": [
+          1024,
+          576
         ]
       },
       "hashes": {
-        "fin-01.webp": "b427fa8da1cad3a6cd9386f4ebe4ed9d930612264e0d901db02a4c446a312fd9"
+        "fin-01.webp": "d7e4fc3152e46728368c933bf834edf2752f83f554f97b9c8365d689334c3ebe",
+        "img-01.webp": "b427fa8da1cad3a6cd9386f4ebe4ed9d930612264e0d901db02a4c446a312fd9"
       },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
@@ -1768,21 +2216,28 @@
       "title": "Garden drop 070",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           599
+        ],
+        "img-01.webp": [
+          1024,
+          599
         ]
       },
       "hashes": {
-        "fin-01.webp": "ea4971b07d6ab5d3c6d1c586d920d83949170916e26d1d6683d0a2ccf0735f0e"
+        "fin-01.webp": "763f39531846d3f975a3679df68e31f66ae214e025aff832d6f4f6dd35e58146",
+        "img-01.webp": "ea4971b07d6ab5d3c6d1c586d920d83949170916e26d1d6683d0a2ccf0735f0e"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1817,21 +2272,28 @@
       "tags": [
         "custom",
         "lena",
-        "sailor-venus"
+        "sailor-venus",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           549
+        ],
+        "img-01.webp": [
+          1024,
+          549
         ]
       },
       "hashes": {
-        "fin-01.webp": "3d846d46b65eff2cf2df33ee3dacfdd7393adcc27b8a159c0fcfe789825b198c"
+        "fin-01.webp": "0fbe4b7b48e8450e4a875a5699c431a115da6344ac08a46d479a4f8baa64e7b8",
+        "img-01.webp": "3d846d46b65eff2cf2df33ee3dacfdd7393adcc27b8a159c0fcfe789825b198c"
       },
       "content": "## Result\n\n**Lena** — Hexlena / Sailor Venus plate."
     },
@@ -1865,21 +2327,28 @@
       "title": "Garden drop 074",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           651
+        ],
+        "img-01.webp": [
+          1024,
+          651
         ]
       },
       "hashes": {
-        "fin-01.webp": "b9494fbb0005c79caf4808dfc0c7be5579fa0ee9fe743c04e28a74f79670f8f1"
+        "fin-01.webp": "6f43015f08fb948b665f00e7ccc4cedd7c0a59d3170275dab392365be6421d21",
+        "img-01.webp": "b9494fbb0005c79caf4808dfc0c7be5579fa0ee9fe743c04e28a74f79670f8f1"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1913,21 +2382,28 @@
       "title": "Garden drop 076",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           628
+        ],
+        "img-01.webp": [
+          1024,
+          628
         ]
       },
       "hashes": {
-        "fin-01.webp": "0d12050220c028b12e46b28383546ab9bb4fd9444c5d9c0388b3fde971479836"
+        "fin-01.webp": "c542a4f521314b184664e4b88da560579bc99a17d8269db3523c37c35a30e592",
+        "img-01.webp": "0d12050220c028b12e46b28383546ab9bb4fd9444c5d9c0388b3fde971479836"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1936,21 +2412,28 @@
       "title": "Garden drop 077",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           1024
+        ],
+        "img-01.webp": [
+          1024,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "425724ae8d6712775549bd47918009a18c39dee202626585b399da792f1dc803"
+        "fin-01.webp": "3ced5e9a82984a38dca50baad432b5cf59b9a0d31b05dcda7cd3d227ce6f468b",
+        "img-01.webp": "425724ae8d6712775549bd47918009a18c39dee202626585b399da792f1dc803"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1959,21 +2442,28 @@
       "title": "Garden drop 078",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           576
+        ],
+        "img-01.webp": [
+          1024,
+          576
         ]
       },
       "hashes": {
-        "fin-01.webp": "9f565fd8a2792cb17c5cfbf1d664b14101acb3be868aef7e3bbf9a0e48a3d59a"
+        "fin-01.webp": "73869879c06fa101b84a2dc9c456035f9fa4f49b76499d7b000fb4f4fcb50ca1",
+        "img-01.webp": "9f565fd8a2792cb17c5cfbf1d664b14101acb3be868aef7e3bbf9a0e48a3d59a"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -1983,21 +2473,28 @@
       "tags": [
         "custom",
         "richard-heart",
-        "richard"
+        "richard",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           681,
           1024
+        ],
+        "img-01.webp": [
+          681,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "9487714929891d20b8229897cab6238802162a8f2f0f3db1ce8af130aed73857"
+        "fin-01.webp": "954c987bba0961023062b6a439cb7bcee1fe2139c8b924fcca2ba52799c7cbec",
+        "img-01.webp": "9487714929891d20b8229897cab6238802162a8f2f0f3db1ce8af130aed73857"
       },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
@@ -2006,21 +2503,28 @@
       "title": "Garden drop 080",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           816,
           1024
+        ],
+        "img-01.webp": [
+          816,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "4ad98062fcad8b4ea8b981adcd14e727ee97238a813edd515a5555942300da44"
+        "fin-01.webp": "4aed45de49ca4e05dfa911f169f1e95fece51ea96ab587f0ac9ccd0e47d1e25c",
+        "img-01.webp": "4ad98062fcad8b4ea8b981adcd14e727ee97238a813edd515a5555942300da44"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2029,21 +2533,28 @@
       "title": "Garden drop 081",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           768
+        ],
+        "img-01.webp": [
+          1024,
+          768
         ]
       },
       "hashes": {
-        "fin-01.webp": "59df586e87a718c446c4d59dd5d4c723b57fd6cb37c0c73c24f85c6504b72501"
+        "fin-01.webp": "5dabf21f3c435787b7fc48726c4d6cc407c540648d3999c8ab7f50b5b596d573",
+        "img-01.webp": "59df586e87a718c446c4d59dd5d4c723b57fd6cb37c0c73c24f85c6504b72501"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2127,21 +2638,28 @@
       "title": "Garden drop 085",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           766
+        ],
+        "img-01.webp": [
+          1024,
+          766
         ]
       },
       "hashes": {
-        "fin-01.webp": "464df7b0c3ed27178e5ab8c17e20aaea72160571569540ac1d2a7487e57f24c5"
+        "fin-01.webp": "f74efc8686df9acb112c1f4647e95b3837bd8d3182b62e49927a51226ba631e1",
+        "img-01.webp": "464df7b0c3ed27178e5ab8c17e20aaea72160571569540ac1d2a7487e57f24c5"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2175,21 +2693,28 @@
       "title": "Garden drop 089",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           768,
           1024
+        ],
+        "img-01.webp": [
+          768,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "4a0bfc0b58818186b75d1e5781373354dc7878b042a909a06c3cde809e3819e1"
+        "fin-01.webp": "0eda4ee06da3ea9ed2788fcb02f183ad38f4a3e5275e33dfee33b66653096f79",
+        "img-01.webp": "4a0bfc0b58818186b75d1e5781373354dc7878b042a909a06c3cde809e3819e1"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2198,21 +2723,28 @@
       "title": "Garden drop 092",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           472,
           1024
+        ],
+        "img-01.webp": [
+          472,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "a88025838ecef49e237140195fdacc3b7837260872d90bb11575928746649223"
+        "fin-01.webp": "001db61492529c36d1968439239bb8fc91f3d01b3da6c98734b575ab317fbb1a",
+        "img-01.webp": "a88025838ecef49e237140195fdacc3b7837260872d90bb11575928746649223"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2221,21 +2753,28 @@
       "title": "Garden drop 097",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           768,
           1024
+        ],
+        "img-01.webp": [
+          768,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "b14db3f1731eed1365b5c8de836a466112e5f07599393ac65331f8082565c18a"
+        "fin-01.webp": "f23b50a8ddaff9a7b58b463631548f685f08d5a18e73b83279b16dd289af0841",
+        "img-01.webp": "b14db3f1731eed1365b5c8de836a466112e5f07599393ac65331f8082565c18a"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2244,21 +2783,28 @@
       "title": "Garden drop 101",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           768,
           1024
+        ],
+        "img-01.webp": [
+          768,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "e9475dd82adcffbd2a95c68ad0b8472c3aa4920a7c93c7eff873907114e7860c"
+        "fin-01.webp": "347eb1a9367f975b59c0da40d81d4d0343b5ab59cbbae0058f716ef76da7b299",
+        "img-01.webp": "e9475dd82adcffbd2a95c68ad0b8472c3aa4920a7c93c7eff873907114e7860c"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2267,21 +2813,28 @@
       "title": "Garden drop 103",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           660,
           1024
+        ],
+        "img-01.webp": [
+          660,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "19c4526f2adb7b130e172181043295a0681745bd4a62283b1eb44175bc021858"
+        "fin-01.webp": "a7b4f275ac6b9a4cebe7908059eb30130613cf74fe49a89dc509ffbef85f5f09",
+        "img-01.webp": "19c4526f2adb7b130e172181043295a0681745bd4a62283b1eb44175bc021858"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2290,21 +2843,28 @@
       "title": "Garden drop 104",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           577
+        ],
+        "img-01.webp": [
+          1024,
+          577
         ]
       },
       "hashes": {
-        "fin-01.webp": "390faf70b9619c678c0259667e8a904036d1b35db74acb698becbfca3222ee6f"
+        "fin-01.webp": "58e66dcf00cfad68e03f15d1474a48f19f934844a57727bb0437435f539826f4",
+        "img-01.webp": "390faf70b9619c678c0259667e8a904036d1b35db74acb698becbfca3222ee6f"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2314,21 +2874,28 @@
       "tags": [
         "custom",
         "richard-heart",
-        "richard"
+        "richard",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           660,
           1024
+        ],
+        "img-01.webp": [
+          660,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "e7a4828b82e5fd35556d75af28c73e14c146debf6d0560606c39830390d5b41f"
+        "fin-01.webp": "f019d67672bab20dce9b80fa564cad42cb496e08528034bdf7d63f114c203c92",
+        "img-01.webp": "e7a4828b82e5fd35556d75af28c73e14c146debf6d0560606c39830390d5b41f"
       },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
@@ -2338,21 +2905,28 @@
       "tags": [
         "custom",
         "richard-heart",
-        "richard"
+        "richard",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           660,
           1024
+        ],
+        "img-01.webp": [
+          660,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "6b79b52b9a4408595dbd89defd2f7f8f4a675b6fe0f8ac1984e9f547982866ca"
+        "fin-01.webp": "46413a7f6df368470b48c814ba81d7fca04f69c670ec1cbfe5d23e62a200e03d",
+        "img-01.webp": "6b79b52b9a4408595dbd89defd2f7f8f4a675b6fe0f8ac1984e9f547982866ca"
       },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
@@ -2362,21 +2936,28 @@
       "tags": [
         "custom",
         "richard-heart",
-        "richard"
+        "richard",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           660,
           1024
+        ],
+        "img-01.webp": [
+          660,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "e5e3c430c801828da8adf5dbbbcd8c8ea1ba1c05f6d499ee3b25bf0be9b43438"
+        "fin-01.webp": "df89f1160e606cf49e669b61a66a0d37c87a650677010630269206228be6388d",
+        "img-01.webp": "e5e3c430c801828da8adf5dbbbcd8c8ea1ba1c05f6d499ee3b25bf0be9b43438"
       },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
@@ -2385,21 +2966,28 @@
       "title": "Garden drop 112",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           593,
           337
+        ],
+        "img-01.webp": [
+          593,
+          337
         ]
       },
       "hashes": {
-        "fin-01.webp": "e50250ef0366c946ef603cb9c9f84b281b5d1df13fd34aa9e0a2f446a8ef7a09"
+        "fin-01.webp": "511851749fa40ef044c5cfe1b473d31b91a7f923b993a893b76fe5facd15e851",
+        "img-01.webp": "e50250ef0366c946ef603cb9c9f84b281b5d1df13fd34aa9e0a2f446a8ef7a09"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2409,21 +2997,28 @@
       "tags": [
         "custom",
         "richard-heart",
-        "richard"
+        "richard",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           503,
           1024
+        ],
+        "img-01.webp": [
+          503,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "3758959bc119a3db9a242a938682799ad81df149ad175d3a26aa11f4063fd69d"
+        "fin-01.webp": "27fed31bac898f25d59e51503c8007bb084f22d2354f4485982382ce18764c6c",
+        "img-01.webp": "3758959bc119a3db9a242a938682799ad81df149ad175d3a26aa11f4063fd69d"
       },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
@@ -2433,21 +3028,28 @@
       "tags": [
         "custom",
         "richard-heart",
-        "richard"
+        "richard",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           576,
           1024
+        ],
+        "img-01.webp": [
+          576,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "eeba228d1b4d97b9cac175ff98b69441750fa48777de239a70a1815e8bd98dfb"
+        "fin-01.webp": "7b06bd80d1d6aa055bf00cb8e0a5fd4e0f0fc3f9600751d5bb8c714478af298e",
+        "img-01.webp": "eeba228d1b4d97b9cac175ff98b69441750fa48777de239a70a1815e8bd98dfb"
       },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
@@ -2457,21 +3059,28 @@
       "tags": [
         "custom",
         "richard-heart",
-        "richard"
+        "richard",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           576,
           1024
+        ],
+        "img-01.webp": [
+          576,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "565af71ee3dbaaba02f0b408fed6cd445c88b6ec36ee6f109941ca39ac1a0865"
+        "fin-01.webp": "4cf9291c228f6d9b77a13b2261f21bfbe77c04c7e34d9ec580452348910919c1",
+        "img-01.webp": "565af71ee3dbaaba02f0b408fed6cd445c88b6ec36ee6f109941ca39ac1a0865"
       },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
@@ -2480,21 +3089,28 @@
       "title": "Garden drop 122",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           1024
+        ],
+        "img-01.webp": [
+          1024,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "51018f2b24f4a60c9dcc8ef4c067b621bbb560efd648ef1948b3d31af71d31e6"
+        "fin-01.webp": "f71ce46f55c356f8af150fd3d26a55417229d6e945636bc86bd8d3b0280dd21d",
+        "img-01.webp": "51018f2b24f4a60c9dcc8ef4c067b621bbb560efd648ef1948b3d31af71d31e6"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2504,21 +3120,28 @@
       "tags": [
         "custom",
         "richard-heart",
-        "richard"
+        "richard",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           535,
           1024
+        ],
+        "img-01.webp": [
+          535,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "14cb2a69e2a50b1d2bc9769ea96a0c444575f32c1bd5efe379a1158c9c2ae637"
+        "fin-01.webp": "61d5aeb78c52f85544bb2b6e6e469b1e80bbaac09bc48d2292df9b829f02932e",
+        "img-01.webp": "14cb2a69e2a50b1d2bc9769ea96a0c444575f32c1bd5efe379a1158c9c2ae637"
       },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
@@ -2527,21 +3150,28 @@
       "title": "Garden drop 127",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           532,
           1024
+        ],
+        "img-01.webp": [
+          532,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "fe6a6910a81691c87fdc729b11718f231d2345a4d568e3ea91583d525e1e348d"
+        "fin-01.webp": "ab6b4a6833fb4d0b6b24c25366d006ee6ac4a67535daaba49278d22ffd6682f8",
+        "img-01.webp": "fe6a6910a81691c87fdc729b11718f231d2345a4d568e3ea91583d525e1e348d"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2550,21 +3180,28 @@
       "title": "Garden drop 129",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           535,
           1024
+        ],
+        "img-01.webp": [
+          535,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "a2b6eff11422ce3a954e5b5efead70b80d04e97f7c031a6057679aaac9f2e9b6"
+        "fin-01.webp": "754e0645e4d7834d242f2915ca415a8be83a448ac0f8b1d41631e9d5accb222b",
+        "img-01.webp": "a2b6eff11422ce3a954e5b5efead70b80d04e97f7c031a6057679aaac9f2e9b6"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2573,21 +3210,28 @@
       "title": "Garden drop 132",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           768,
           1024
+        ],
+        "img-01.webp": [
+          768,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "128fd5016a8d5e2f1737f8af89a838204be88dba4e67566928dab4b93996c93d"
+        "fin-01.webp": "a36cf7e204fdd1b5f51a5a97a0c41466737ffc6f8990404866474e331e40b190",
+        "img-01.webp": "128fd5016a8d5e2f1737f8af89a838204be88dba4e67566928dab4b93996c93d"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2596,21 +3240,28 @@
       "title": "Garden drop 134",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           831
+        ],
+        "img-01.webp": [
+          1024,
+          831
         ]
       },
       "hashes": {
-        "fin-01.webp": "9c735fdaf2896ff915697f72acf886bd6951163c98bceaeb0eda45fedcb08bca"
+        "fin-01.webp": "ae17e47035f218594d569d340ce5b36c68558444d2435cb25df0afb4d0c64e7e",
+        "img-01.webp": "9c735fdaf2896ff915697f72acf886bd6951163c98bceaeb0eda45fedcb08bca"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2619,21 +3270,28 @@
       "title": "Garden drop 135",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           768
+        ],
+        "img-01.webp": [
+          1024,
+          768
         ]
       },
       "hashes": {
-        "fin-01.webp": "7d74a57ae4b400a945263abe7925cbac99f4446d62b59e762ebe09718fa465d4"
+        "fin-01.webp": "99eb5fd8781bb7a5910c0b5ab2c5f56341e399424c340ade5bb4478ddd520618",
+        "img-01.webp": "7d74a57ae4b400a945263abe7925cbac99f4446d62b59e762ebe09718fa465d4"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2642,21 +3300,28 @@
       "title": "Garden drop 136",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           296,
           1024
+        ],
+        "img-01.webp": [
+          296,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "0452f42decc39db789bf509e27a8ae217213e574ad3346a83fa1b7f2cc566e21"
+        "fin-01.webp": "f335ab1217b715029a4a0994e1c34c8c6224f956c710b9b62fadf8630a1e29de",
+        "img-01.webp": "0452f42decc39db789bf509e27a8ae217213e574ad3346a83fa1b7f2cc566e21"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2665,21 +3330,28 @@
       "title": "Garden drop 138",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           560,
           1024
+        ],
+        "img-01.webp": [
+          560,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "76059bd0eca17e1aa75ce22ce674469a225b3e45c3861bb3fa2385e68e5c68c2"
+        "fin-01.webp": "167433bd6de8c1bac803eea51036e6c31ca4d263a2ab65cbf794ed42c943e656",
+        "img-01.webp": "76059bd0eca17e1aa75ce22ce674469a225b3e45c3861bb3fa2385e68e5c68c2"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2688,21 +3360,28 @@
       "title": "Garden drop 142",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           768,
           1024
+        ],
+        "img-01.webp": [
+          768,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "7748ae69f10e5744edfcd70663ee9fc1f291a2daafcf218e389452b35e7086a4"
+        "fin-01.webp": "07872bd22adbb26525334588e263897e94ecdc8dd6d19b2549251aafeef2b1fb",
+        "img-01.webp": "7748ae69f10e5744edfcd70663ee9fc1f291a2daafcf218e389452b35e7086a4"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2711,21 +3390,28 @@
       "title": "Garden drop 144",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           768,
           1024
+        ],
+        "img-01.webp": [
+          768,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "4af5bd80ab6838fa3408f519c7d7c71f06c421e20f048e4167fec675d6c05cfa"
+        "fin-01.webp": "f1a9927b0099c1457462f0a1849caf9e8bb87947d1137ab7081d97bf65fd53f5",
+        "img-01.webp": "4af5bd80ab6838fa3408f519c7d7c71f06c421e20f048e4167fec675d6c05cfa"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2759,21 +3445,28 @@
       "title": "Garden drop 148",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           819,
           1024
+        ],
+        "img-01.webp": [
+          819,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "18f3a97cfbcac195ca727208ae8e07b6a3dbfad1ccca7596950111f13d871d41"
+        "fin-01.webp": "7075dfaafb78c299aeb11425ad8274a9a30e0a0d4f1e86d561f5bc2f24312698",
+        "img-01.webp": "18f3a97cfbcac195ca727208ae8e07b6a3dbfad1ccca7596950111f13d871d41"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2782,21 +3475,28 @@
       "title": "Garden drop 149",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           768,
           1024
+        ],
+        "img-01.webp": [
+          768,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "fbe455912e6285feb95dc3173c785de8c09d3672727d54af788b21379406a396"
+        "fin-01.webp": "0b20c57d28b52cabaf6531c332f4323b708bf08851f037b37a64e29afbcc570c",
+        "img-01.webp": "fbe455912e6285feb95dc3173c785de8c09d3672727d54af788b21379406a396"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2805,21 +3505,28 @@
       "title": "Garden drop 153",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           619,
           1024
+        ],
+        "img-01.webp": [
+          619,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "f8b1e963aee00b0d4af1094b6a0fc1956ab3584522fe4fa4654f5266f27ccf58"
+        "fin-01.webp": "52edb5d884928ea60e49f86ddf46bad09c0379c72f74795c2b78f5dc7eede95a",
+        "img-01.webp": "f8b1e963aee00b0d4af1094b6a0fc1956ab3584522fe4fa4654f5266f27ccf58"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2828,21 +3535,28 @@
       "title": "Garden drop 155",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           1024
+        ],
+        "img-01.webp": [
+          1024,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "7b2a8e7780ce5f31c8cd39ecbf4fc9e6927e4435ba6746ed5c9810d653fa6ee0"
+        "fin-01.webp": "229d941afcc713b2bc8c60d7c366e8b8597558e412dce540647d3efbc9cf39df",
+        "img-01.webp": "7b2a8e7780ce5f31c8cd39ecbf4fc9e6927e4435ba6746ed5c9810d653fa6ee0"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2851,21 +3565,28 @@
       "title": "Garden drop 157",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           700
+        ],
+        "img-01.webp": [
+          1024,
+          700
         ]
       },
       "hashes": {
-        "fin-01.webp": "9a45ad3450a5813ee9f785f7d8d3b0373e5f0f265fc3a06aba951f16805e3794"
+        "fin-01.webp": "369e7af2e9c8739288e31d93f0c34f939fc3b4d8dec44f07a7e46c48a3dcb8ae",
+        "img-01.webp": "9a45ad3450a5813ee9f785f7d8d3b0373e5f0f265fc3a06aba951f16805e3794"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2874,21 +3595,28 @@
       "title": "Garden drop 159",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           767,
           1024
+        ],
+        "img-01.webp": [
+          767,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "c9ef06f89783be517669dffd473458ff63e348672b70ce22716eeff3add0506b"
+        "fin-01.webp": "7ac33f8b2c8713419e9e25eb3b474187e97aa10bf6fa745145a28144ca11efb2",
+        "img-01.webp": "c9ef06f89783be517669dffd473458ff63e348672b70ce22716eeff3add0506b"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2897,21 +3625,28 @@
       "title": "Garden drop 161",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           660
+        ],
+        "img-01.webp": [
+          1024,
+          660
         ]
       },
       "hashes": {
-        "fin-01.webp": "3b227f7a26bd6b7d3e1d9d225b595e88196c8519f18f3eba92a22a3b72a85dd9"
+        "fin-01.webp": "4bcf6fcba3cb4e33443cff369af676af57c40185e241fbb9668b68c18774de3c",
+        "img-01.webp": "3b227f7a26bd6b7d3e1d9d225b595e88196c8519f18f3eba92a22a3b72a85dd9"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2921,21 +3656,28 @@
       "tags": [
         "custom",
         "richard-heart",
-        "richard"
+        "richard",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           685
+        ],
+        "img-01.webp": [
+          1024,
+          685
         ]
       },
       "hashes": {
-        "fin-01.webp": "a02b41980589db20f8afdbc97f25f83a66e54c6ec6794e3d7f9112ed6e0e707f"
+        "fin-01.webp": "02632748a63e1475ca03ae1fee382447868198a7277a80f054857d4243d7cc36",
+        "img-01.webp": "a02b41980589db20f8afdbc97f25f83a66e54c6ec6794e3d7f9112ed6e0e707f"
       },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
@@ -2944,21 +3686,28 @@
       "title": "Garden drop 167",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           819,
           1024
+        ],
+        "img-01.webp": [
+          819,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "0c6336ec520fcb75ecd978fa143ae68dce4b59468f2c1e2cddfd3bfebbc10391"
+        "fin-01.webp": "cce5041d5dd5d0f8ef624b67af1416af866e70d53495f786e05917df1912f9d9",
+        "img-01.webp": "0c6336ec520fcb75ecd978fa143ae68dce4b59468f2c1e2cddfd3bfebbc10391"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2967,21 +3716,28 @@
       "title": "Garden drop 168",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           540
+        ],
+        "img-01.webp": [
+          1024,
+          540
         ]
       },
       "hashes": {
-        "fin-01.webp": "24576436daa7efd16ecf93106be471e67d5275c8ca031f326fd3b9da9bb8fe18"
+        "fin-01.webp": "d50f4286d105464ecf12b86111df303945eae1868793bea826087396f60374f7",
+        "img-01.webp": "24576436daa7efd16ecf93106be471e67d5275c8ca031f326fd3b9da9bb8fe18"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -2991,21 +3747,28 @@
       "tags": [
         "custom",
         "richard-heart",
-        "richard"
+        "richard",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           504,
           1024
+        ],
+        "img-01.webp": [
+          504,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "549e79af05ab073fe4eb264091cba66f929a435b270faf740189aa7e73c61d78"
+        "fin-01.webp": "8cfdab2814b2dbd0e36f7921e3633dae1b5acab79c8e2ea37fe1b812abc72a40",
+        "img-01.webp": "549e79af05ab073fe4eb264091cba66f929a435b270faf740189aa7e73c61d78"
       },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
@@ -3039,21 +3802,28 @@
       "title": "Garden drop 175",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           804,
           1024
+        ],
+        "img-01.webp": [
+          804,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "549841e184d279b4b906dc8cc034efeb8af4cb06ab1899a6a9dc18f6abb7cd55"
+        "fin-01.webp": "b599ef74a2e9eb485907df6c4dcdb4dd7a3f2dc9892cafb0cfb18517b9b2b36d",
+        "img-01.webp": "549841e184d279b4b906dc8cc034efeb8af4cb06ab1899a6a9dc18f6abb7cd55"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3062,21 +3832,28 @@
       "title": "Garden drop 177",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           768,
           1024
+        ],
+        "img-01.webp": [
+          768,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "762f707091cea8785fa9c53febc95455a4f2bbc648bcb2f2a766ce56867b47a2"
+        "fin-01.webp": "d495908c482d1af0db6c6041b5dfa7fa60f53d9a22f3389f1b27e1877b137cc5",
+        "img-01.webp": "762f707091cea8785fa9c53febc95455a4f2bbc648bcb2f2a766ce56867b47a2"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3085,21 +3862,28 @@
       "title": "Garden drop 179",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           512,
           769
+        ],
+        "img-01.webp": [
+          512,
+          769
         ]
       },
       "hashes": {
-        "fin-01.webp": "ff801a0c747ea182f7aaa78b75e5ec42280f5e38f36791a6e13c98c769932df0"
+        "fin-01.webp": "51ff27ad13fe3723f62a8117cf99af8438287b1fce0d2b616c8111750e20e7b3",
+        "img-01.webp": "ff801a0c747ea182f7aaa78b75e5ec42280f5e38f36791a6e13c98c769932df0"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3108,21 +3892,28 @@
       "title": "Garden drop 181",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           681,
           1024
+        ],
+        "img-01.webp": [
+          681,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "9fca518e1d148668a5f63b7079627727ccc7f5c1054abb618ec789672e07a9f2"
+        "fin-01.webp": "8d16482a5cf6fc751f2cc899f98b84a76670132a9aed96a07d79a6f87a89c059",
+        "img-01.webp": "9fca518e1d148668a5f63b7079627727ccc7f5c1054abb618ec789672e07a9f2"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3131,21 +3922,28 @@
       "title": "Garden drop 183",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           460,
           1024
+        ],
+        "img-01.webp": [
+          460,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "30706ce098865936e32a6cb4274a1d8da57e3ab92d06923464ac2e3bbd9e3a1f"
+        "fin-01.webp": "a8a8db6b36ef8d2d7ee31053c9bdbcf3914109111959feb5b66b7f19c2142147",
+        "img-01.webp": "30706ce098865936e32a6cb4274a1d8da57e3ab92d06923464ac2e3bbd9e3a1f"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3154,21 +3952,28 @@
       "title": "Garden drop 185",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           848,
           848
+        ],
+        "img-01.webp": [
+          848,
+          848
         ]
       },
       "hashes": {
-        "fin-01.webp": "0f3bdfd176f3c12a9e2260355c2f01de1f34f141fecd61793080b829be0a1230"
+        "fin-01.webp": "41bafd801e639be480ccb8333aa5dbf27ce10058ba0d316c4572f35f4b13106a",
+        "img-01.webp": "0f3bdfd176f3c12a9e2260355c2f01de1f34f141fecd61793080b829be0a1230"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3177,21 +3982,28 @@
       "title": "Garden drop 187",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           737
+        ],
+        "img-01.webp": [
+          1024,
+          737
         ]
       },
       "hashes": {
-        "fin-01.webp": "02021b188ba4a40c6fb8a41946a1a7f9fe5a4e86f79f708d4425f7381bb644ef"
+        "fin-01.webp": "a6da16ea8095fe177f4d6c4a4b244115f013b784f55fbe2f7939922c5f792679",
+        "img-01.webp": "02021b188ba4a40c6fb8a41946a1a7f9fe5a4e86f79f708d4425f7381bb644ef"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3200,21 +4012,28 @@
       "title": "Garden drop 189",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           472,
           1024
+        ],
+        "img-01.webp": [
+          472,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "2db4b2b04ecc5aa7347bb97d3259331fe7307b4aa4277591a8b9a08cd382764e"
+        "fin-01.webp": "b129a235d7df68af9a53b87db62eaeeb0087f106fc8ff51fc75ef32d1a63ddc5",
+        "img-01.webp": "2db4b2b04ecc5aa7347bb97d3259331fe7307b4aa4277591a8b9a08cd382764e"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3223,21 +4042,28 @@
       "title": "Garden drop 191",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           433
+        ],
+        "img-01.webp": [
+          1024,
+          433
         ]
       },
       "hashes": {
-        "fin-01.webp": "0be2e92c01276b32191e09b3de2c6538e53e54773ca5f6a5d6f775caf408fe3e"
+        "fin-01.webp": "ed36057c9765f144bcc2858d9f10d28a95ee4d6ef5560f53f3ce93c571bde468",
+        "img-01.webp": "0be2e92c01276b32191e09b3de2c6538e53e54773ca5f6a5d6f775caf408fe3e"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3246,21 +4072,28 @@
       "title": "Garden drop 194",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           682,
           1024
+        ],
+        "img-01.webp": [
+          682,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "1ee26233822a3d1fd0f7e002b36ecab5c6c8cf51ced1627e26e11e3e6e2d8f63"
+        "fin-01.webp": "544149214f142283bb91edfc8c0586911a0488fe0650ca1df878ac6de1043264",
+        "img-01.webp": "1ee26233822a3d1fd0f7e002b36ecab5c6c8cf51ced1627e26e11e3e6e2d8f63"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3269,21 +4102,28 @@
       "title": "Garden drop 196",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           452,
           1024
+        ],
+        "img-01.webp": [
+          452,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "fd9c06d960360c57ac06704c95dea7124c3f351352ccbfb25565e65b2adc4e39"
+        "fin-01.webp": "4f17aab14c2f14d1949109ec52b5817c04dec63ab7b9172615d4914dfcfe6dd5",
+        "img-01.webp": "fd9c06d960360c57ac06704c95dea7124c3f351352ccbfb25565e65b2adc4e39"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3293,21 +4133,28 @@
       "tags": [
         "custom",
         "richard-heart",
-        "richard"
+        "richard",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           576,
           1024
+        ],
+        "img-01.webp": [
+          576,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "d1d9b7fb98d869a156fd8db85e074ed55dd8593c12565bd56b0a5ad09d15b211"
+        "fin-01.webp": "1cb3848b33101f0764cdb1f0204a0b67c0b8eb5c66123c497a05e510a84301c1",
+        "img-01.webp": "d1d9b7fb98d869a156fd8db85e074ed55dd8593c12565bd56b0a5ad09d15b211"
       },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
@@ -3316,21 +4163,28 @@
       "title": "Garden drop 200",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           820,
           1024
+        ],
+        "img-01.webp": [
+          820,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "063ee73f8c19dbc9c07b9b356021c581a512f152c681318f4026e11fb2d617c6"
+        "fin-01.webp": "f56502ae82ed287a613199aec03dc3eb7eff3b83fa252a2b7580cfb9aca92bda",
+        "img-01.webp": "063ee73f8c19dbc9c07b9b356021c581a512f152c681318f4026e11fb2d617c6"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3365,21 +4219,28 @@
       "tags": [
         "custom",
         "richard-heart",
-        "richard"
+        "richard",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           800,
           445
+        ],
+        "img-01.webp": [
+          800,
+          445
         ]
       },
       "hashes": {
-        "fin-01.webp": "bcf05247b76e869dfd8d1b892761989556ba47b753456c4a53f6af13926207e6"
+        "fin-01.webp": "7306715ccf8127d7dc3f2105eeaf38e9d8288581f88d6a93a9e5df0eda356b67",
+        "img-01.webp": "bcf05247b76e869dfd8d1b892761989556ba47b753456c4a53f6af13926207e6"
       },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
@@ -3414,21 +4275,28 @@
       "tags": [
         "custom",
         "lena",
-        "sailor-venus"
+        "sailor-venus",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           932
+        ],
+        "img-01.webp": [
+          1024,
+          932
         ]
       },
       "hashes": {
-        "fin-01.webp": "d256874a320a83595c46e46085e01f7ec6e2aaa9b66aee25a29273955242a83b"
+        "fin-01.webp": "5f71dee797b8c6f92598176914ac98d3f5e84ba8cbeceb2ee04029f2870bb708",
+        "img-01.webp": "d256874a320a83595c46e46085e01f7ec6e2aaa9b66aee25a29273955242a83b"
       },
       "content": "## Result\n\n**Lena** — Hexlena / Sailor Venus plate."
     },
@@ -3438,21 +4306,28 @@
       "tags": [
         "custom",
         "richard-heart",
-        "richard"
+        "richard",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           137,
           176
+        ],
+        "img-01.webp": [
+          137,
+          176
         ]
       },
       "hashes": {
-        "fin-01.webp": "813ce61509fbd6316034b2038d7a26c16ed65d8cceda5ecd9904279c9112bf55"
+        "fin-01.webp": "09310d22336b65fa03b7ce76d84f3128e6cc8fa87fe7b65aba939c31a1d4f548",
+        "img-01.webp": "813ce61509fbd6316034b2038d7a26c16ed65d8cceda5ecd9904279c9112bf55"
       },
       "content": "## Result\n\n**Richard** — likeness / lifestyle plate. Use as face/body ref."
     },
@@ -3517,21 +4392,28 @@
       "title": "Garden drop 219",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           1024
+        ],
+        "img-01.webp": [
+          1024,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "2a4f8b4b1099ec92546e9a9e9a99fc4ea4af558816eb3c8dcaf869eead92e17d"
+        "fin-01.webp": "4d2776e162707f182afb5fd49d5d12b4e88cf7e9c4bbedc3225a62d8485f3b61",
+        "img-01.webp": "2a4f8b4b1099ec92546e9a9e9a99fc4ea4af558816eb3c8dcaf869eead92e17d"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3540,21 +4422,28 @@
       "title": "Garden drop 221",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           682,
           1024
+        ],
+        "img-01.webp": [
+          682,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "01dd53e1742af7d426085171661b65723a521c8f0cb8b9c13d9e4e6a5a362134"
+        "fin-01.webp": "220d349b9b494b4b60e3dfdc978dadb080fdea1b22bedee51434ceea3eb6404b",
+        "img-01.webp": "01dd53e1742af7d426085171661b65723a521c8f0cb8b9c13d9e4e6a5a362134"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3563,21 +4452,28 @@
       "title": "Garden drop 223",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           661
+        ],
+        "img-01.webp": [
+          1024,
+          661
         ]
       },
       "hashes": {
-        "fin-01.webp": "4ab6bef44b7159c25da0328f33427726079c3a92d48f7d3ea8d285319cad2cf5"
+        "fin-01.webp": "168e3e7d832d8d656524514b776e42cd898028d1c6d931731ed4bbec1ea6fe53",
+        "img-01.webp": "4ab6bef44b7159c25da0328f33427726079c3a92d48f7d3ea8d285319cad2cf5"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3586,21 +4482,28 @@
       "title": "Garden drop 224",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           976
+        ],
+        "img-01.webp": [
+          1024,
+          976
         ]
       },
       "hashes": {
-        "fin-01.webp": "10a1154f8ba8994efaeff5b7fa9c3f13fa5d90714c07c11c027a5a61e810d760"
+        "fin-01.webp": "f8656d44946fd09908ce35a7757e196188794d913af88d4e759d1125026cb6f5",
+        "img-01.webp": "10a1154f8ba8994efaeff5b7fa9c3f13fa5d90714c07c11c027a5a61e810d760"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3609,21 +4512,28 @@
       "title": "Garden drop 225",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           768,
           1024
+        ],
+        "img-01.webp": [
+          768,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "14325c1e145ac82fca404248df5b464276a6a720cb8d562d8ac0d69115c61465"
+        "fin-01.webp": "55f2938a74f59ddc537746ae4ea8aead950295c761fb064953611e33f0d48cf1",
+        "img-01.webp": "14325c1e145ac82fca404248df5b464276a6a720cb8d562d8ac0d69115c61465"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3632,21 +4542,28 @@
       "title": "Garden drop 226",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           682,
           1024
+        ],
+        "img-01.webp": [
+          682,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "0bf3c83fc91ba534b84e168b4428ea8c02a7864f8dd1e11c36f110ff2bb7aa36"
+        "fin-01.webp": "65c6435603849e0783b3e3f6982ef29202296bfccd02aec3fc9912e4fafb85ae",
+        "img-01.webp": "0bf3c83fc91ba534b84e168b4428ea8c02a7864f8dd1e11c36f110ff2bb7aa36"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3655,21 +4572,28 @@
       "title": "Garden drop 227",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           374,
           210
+        ],
+        "img-01.webp": [
+          374,
+          210
         ]
       },
       "hashes": {
-        "fin-01.webp": "df19cd8ea622f77b558954f9e2a2a67c65f97fa5bf7657e0ee20b846b49844ce"
+        "fin-01.webp": "5b6cdeb2cb4c52ba742af7e87bfa086283cad896eb9282815a275c562c51d75d",
+        "img-01.webp": "df19cd8ea622f77b558954f9e2a2a67c65f97fa5bf7657e0ee20b846b49844ce"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3678,21 +4602,28 @@
       "title": "Garden drop 228",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           682,
           1024
+        ],
+        "img-01.webp": [
+          682,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "2d57f0d4e227c63a11e14b59b62466aa044d510963f01e9221a6de90f9e182a2"
+        "fin-01.webp": "83df7f6d64c3bf2f07820aafa3809d44ad3fed41f491063760f99f0aaf609a76",
+        "img-01.webp": "2d57f0d4e227c63a11e14b59b62466aa044d510963f01e9221a6de90f9e182a2"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3701,21 +4632,28 @@
       "title": "Garden drop 230",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           1024
+        ],
+        "img-01.webp": [
+          1024,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "33ed6eda92247cd5d88ef3b7ec652717bfbf30d49f938b65849f3bad1629eb8a"
+        "fin-01.webp": "4ee527612df6aa0352229ce8a5f6154a655378a6eaff53ed269acc234b585eb9",
+        "img-01.webp": "33ed6eda92247cd5d88ef3b7ec652717bfbf30d49f938b65849f3bad1629eb8a"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3724,21 +4662,28 @@
       "title": "Garden drop 231",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           1024
+        ],
+        "img-01.webp": [
+          1024,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "b95d8ddf255effb04a37b5dc65c05a2b99395abe7bf1f10335ead2a036876155"
+        "fin-01.webp": "11913d66e1a274f03ca953d244a73c5a76f67c24fe636fe715c60dffb0ea568f",
+        "img-01.webp": "b95d8ddf255effb04a37b5dc65c05a2b99395abe7bf1f10335ead2a036876155"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3777,21 +4722,28 @@
       "title": "Garden drop 235",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           700,
           1024
+        ],
+        "img-01.webp": [
+          700,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "921fb68245b85ac2ff46afa3a195740f80088318e85a2efd50f91c8eb8f1e253"
+        "fin-01.webp": "af615872564d3e745972ca7c98e33460f341c4fe31d3c2cc9c98dd0036540c45",
+        "img-01.webp": "921fb68245b85ac2ff46afa3a195740f80088318e85a2efd50f91c8eb8f1e253"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3800,21 +4752,28 @@
       "title": "Garden drop 236",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           988
+        ],
+        "img-01.webp": [
+          1024,
+          988
         ]
       },
       "hashes": {
-        "fin-01.webp": "9178e10a2be4b495134cfdc66dcd785892d0407f5ffd14a16890a845c85a0e40"
+        "fin-01.webp": "29492d8d4adfdcd2a101005241bf420bd85039ee5bfd9c3c27d475342f83e9c2",
+        "img-01.webp": "9178e10a2be4b495134cfdc66dcd785892d0407f5ffd14a16890a845c85a0e40"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3823,21 +4782,28 @@
       "title": "Garden drop 237",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           250,
           250
+        ],
+        "img-01.webp": [
+          250,
+          250
         ]
       },
       "hashes": {
-        "fin-01.webp": "8a75eb64cd690ab0e3d688405af252e6e5c36d48a9f61a16af947e194004dec2"
+        "fin-01.webp": "5d480d872ee9b607ad56f181c446b1b185161946d0823a2c5ceb48faa3ec2961",
+        "img-01.webp": "8a75eb64cd690ab0e3d688405af252e6e5c36d48a9f61a16af947e194004dec2"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3846,21 +4812,28 @@
       "title": "Garden drop 238",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           1024
+        ],
+        "img-01.webp": [
+          1024,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "88fd49a5f6a7e5a081989e1376db023a60276b769dad2ae27fe16003c6000cb4"
+        "fin-01.webp": "f6084a792545674cf49920bdadb0514baf8f4dc4379c3432dd5a1ec1afe3d2af",
+        "img-01.webp": "88fd49a5f6a7e5a081989e1376db023a60276b769dad2ae27fe16003c6000cb4"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3869,21 +4842,28 @@
       "title": "Garden drop 239",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           687,
           1024
+        ],
+        "img-01.webp": [
+          687,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "5b3feaaa026b84a6e26da1df24c70eb4f492c49f23a2549c0fc36945aee34aed"
+        "fin-01.webp": "2073d6e5ff3a1c3e978b4e69b2a89f0726dbfa9241ece2050f28a8cda8306fff",
+        "img-01.webp": "5b3feaaa026b84a6e26da1df24c70eb4f492c49f23a2549c0fc36945aee34aed"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3892,21 +4872,28 @@
       "title": "Garden drop 240",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           454,
           438
+        ],
+        "img-01.webp": [
+          454,
+          438
         ]
       },
       "hashes": {
-        "fin-01.webp": "9f8cf998307cc86b00ed2c3b41037373c11867d6d494f94a1faf6dbabe648f10"
+        "fin-01.webp": "af4f7e21d4a062b82f52f2835cc4842f56881b075d9b604aee851e510da3d232",
+        "img-01.webp": "9f8cf998307cc86b00ed2c3b41037373c11867d6d494f94a1faf6dbabe648f10"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3915,21 +4902,28 @@
       "title": "Garden drop 241",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           682,
           1024
+        ],
+        "img-01.webp": [
+          682,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "b2f1610c98fee88bfedc24a3ae1755aac37aaa75960287a2df8ce0454e75c0f5"
+        "fin-01.webp": "b93e65470d7f993cb3847398f9cc2a18f96093994115b82b489c7ee07d199976",
+        "img-01.webp": "b2f1610c98fee88bfedc24a3ae1755aac37aaa75960287a2df8ce0454e75c0f5"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3939,21 +4933,28 @@
       "tags": [
         "custom",
         "lena",
-        "sailor-venus"
+        "sailor-venus",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           579,
           1024
+        ],
+        "img-01.webp": [
+          579,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "4e7a45ef4d94c8f3da1e752f43e538addc1ef3cccd6c9bdb879db0575ab2b246"
+        "fin-01.webp": "c682ca5bc24fc58b8fc68b79df132249186eba23188f95d44d6816d3039847be",
+        "img-01.webp": "4e7a45ef4d94c8f3da1e752f43e538addc1ef3cccd6c9bdb879db0575ab2b246"
       },
       "content": "## Result\n\n**Lena** — Hexlena / Sailor Venus plate."
     },
@@ -3962,21 +4963,28 @@
       "title": "Garden drop 260",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           896,
           1024
+        ],
+        "img-01.webp": [
+          896,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "ba204a5551538361836cdfea52322d325b5926f270b8244037a339d815a2b4cd"
+        "fin-01.webp": "1bf61ab0dd44f43c466af0bd58c08e32f711e2c284e306251171f78254d1b2c0",
+        "img-01.webp": "ba204a5551538361836cdfea52322d325b5926f270b8244037a339d815a2b4cd"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -3985,21 +4993,28 @@
       "title": "Garden drop 278",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           768,
           1024
+        ],
+        "img-01.webp": [
+          768,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "f0d4d7409a66f7fbba5fa68afdad0322bd9e45f379e664783b2e89dce4406082"
+        "fin-01.webp": "0610c3d3f14230105b9d40f4ecf2d0fa0063caa1950af5b85a4dc9cd58305b73",
+        "img-01.webp": "f0d4d7409a66f7fbba5fa68afdad0322bd9e45f379e664783b2e89dce4406082"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -4008,21 +5023,28 @@
       "title": "Garden drop 325",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           905,
           1024
+        ],
+        "img-01.webp": [
+          905,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "6e389c7e9aa58e7ecbec3a7ebadaea7725029394a8dd1949eb6ed2f6132c18b4"
+        "fin-01.webp": "8df030d95f7d24006dde69ad688a21121b64b76b317083bcda2b6b1f1adf9799",
+        "img-01.webp": "6e389c7e9aa58e7ecbec3a7ebadaea7725029394a8dd1949eb6ed2f6132c18b4"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -4031,21 +5053,28 @@
       "title": "Garden drop 365",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1008,
           1024
+        ],
+        "img-01.webp": [
+          1008,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "3e82b56a2b3438e6d0d2e1bfa4f6d22446ff144684c750499b9875cda2ad1353"
+        "fin-01.webp": "c955c647894fb8e425d7581925d9033658ff36408db2a98dd52200b9481a884c",
+        "img-01.webp": "3e82b56a2b3438e6d0d2e1bfa4f6d22446ff144684c750499b9875cda2ad1353"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -4054,21 +5083,28 @@
       "title": "Garden drop 370",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           737,
           1024
+        ],
+        "img-01.webp": [
+          737,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "93c7eda3b6cae7a93f0fc2c73b118c363225534203156dbeded6eb5acea4ba1c"
+        "fin-01.webp": "06dd86d1fed47873f769765b2dd335c47147e7e12dd6ae57bd22d3dfdf37f02c",
+        "img-01.webp": "93c7eda3b6cae7a93f0fc2c73b118c363225534203156dbeded6eb5acea4ba1c"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -4077,21 +5113,28 @@
       "title": "Garden drop 378",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           682,
           1024
+        ],
+        "img-01.webp": [
+          682,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "8345eba3c93ec8d4d733a67775bdb37ff9e7a22fdae6ccd40043a20579f9f4d8"
+        "fin-01.webp": "83658ab4b363197d1a241fac970493e974bf23d84865c3424eb0b2309ce7aac8",
+        "img-01.webp": "8345eba3c93ec8d4d733a67775bdb37ff9e7a22fdae6ccd40043a20579f9f4d8"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -4100,21 +5143,28 @@
       "title": "Garden drop 380",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           500,
           356
+        ],
+        "img-01.webp": [
+          500,
+          356
         ]
       },
       "hashes": {
-        "fin-01.webp": "271f74d105ad3c2e04f55f4551d259f40fef00ab6c961332c6ffeea957cfd3cd"
+        "fin-01.webp": "e13997ab7135c171e3c38401be28d9435a0869be5f4e9fb992de01b19ed49814",
+        "img-01.webp": "271f74d105ad3c2e04f55f4551d259f40fef00ab6c961332c6ffeea957cfd3cd"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -4123,21 +5173,28 @@
       "title": "Garden drop 395",
       "tags": [
         "custom",
-        "drop"
+        "drop",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           1024
+        ],
+        "img-01.webp": [
+          1024,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "f8fb5cd0c360895e751e1dcb98c89c850a9ae7446ea9b51ceb3c2e797e85ff38"
+        "fin-01.webp": "477acd028e26d53eeab4d3e226770af9d48c9d69a2f2aeac55f9e2eab52b970b",
+        "img-01.webp": "f8fb5cd0c360895e751e1dcb98c89c850a9ae7446ea9b51ceb3c2e797e85ff38"
       },
       "content": "## Result\n\nBatch dump for PulseChain Garden."
     },
@@ -4147,11 +5204,13 @@
       "tags": [
         "custom",
         "hex",
-        "racing"
+        "racing",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "pair": "hex-nascar-55-cutout",
       "hero": "50% 50%",
@@ -4159,10 +5218,15 @@
         "fin-01.webp": [
           1024,
           651
+        ],
+        "img-01.webp": [
+          1024,
+          651
         ]
       },
       "hashes": {
-        "fin-01.webp": "7a451ba0ad422f4a7e2fa87c085abe5d22c28d0185349dd1489089afc28eb6ff"
+        "fin-01.webp": "4aad0b2620978f93bcb28539db0fe325f0bb703ee33a9a8fb0be7c997d687a25",
+        "img-01.webp": "7a451ba0ad422f4a7e2fa87c085abe5d22c28d0185349dd1489089afc28eb6ff"
       },
       "content": "## Result\n\nBatch drop for PulseChain Garden."
     },
@@ -6642,12 +7706,14 @@
         "richard",
         "img-ref",
         "fashion",
-        "model"
+        "model",
+        "cutout"
       ],
       "date": "2026-12-04",
       "images": [
         "fin-01.webp",
-        "fin-02.webp"
+        "fin-02.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "refs": {
@@ -6671,6 +7737,10 @@
         ],
         "fin-02.webp": [
           887,
+          2048
+        ],
+        "img-01.webp": [
+          1365,
           2048
         ],
         "img-ref/ref-01.webp": [
@@ -6715,8 +7785,9 @@
         ]
       },
       "hashes": {
-        "fin-01.webp": "cbe84b967a5ecf9f65a287092ec6956f0e8656ff9a548ba264dc670472e92254",
-        "fin-02.webp": "bef9de51f71f68106a5b28b42a93ab069936ede095d662666359c2859179605f"
+        "fin-01.webp": "793424cda31818f56629ec0e10b06b37ebd97ee482c684360db12e3316407651",
+        "fin-02.webp": "bef9de51f71f68106a5b28b42a93ab069936ede095d662666359c2859179605f",
+        "img-01.webp": "cbe84b967a5ecf9f65a287092ec6956f0e8656ff9a548ba264dc670472e92254"
       },
       "content": "## Result\n\nClean Richard Heart **photo plates** for face / body / outfit locks — studio and lifestyle angles, plus fashion cutouts.\n\n## How to use\n\n1. Attach 1–3 of these as **img-ref** locks (do not rely on the name alone).\n2. Prefer a face close + one full-body fashion plate.\n3. Assets filter → **Img refs** has the same pack for quick grab.\n\n## Notes\n\n- Real-photo refs beat meme art for likeness.\n- Pair with the model-kit face-lock block when prompting."
     },
@@ -6728,13 +7799,17 @@
         "richard-heart",
         "richard",
         "img-ref",
-        "fashion"
+        "fashion",
+        "cutout"
       ],
       "date": "2026-12-04",
       "images": [
         "fin-01.webp",
         "fin-02.webp",
-        "fin-03.webp"
+        "fin-03.webp",
+        "img-01.webp",
+        "img-02.webp",
+        "img-03.webp"
       ],
       "hero": "50% 50%",
       "refs": {
@@ -6776,6 +7851,18 @@
           680
         ],
         "fin-03.webp": [
+          615,
+          1018
+        ],
+        "img-01.webp": [
+          680,
+          383
+        ],
+        "img-02.webp": [
+          383,
+          680
+        ],
+        "img-03.webp": [
           615,
           1018
         ],
@@ -6881,9 +7968,12 @@
         ]
       },
       "hashes": {
-        "fin-01.webp": "c6f7af61e3e302d7a8160d594e3bb79df534ea849282b5ae5d40f94c72658a38",
-        "fin-02.webp": "505b3de9f6a4362c908b48dedb3229284c0687ed81708a21c56886c4c7f1f6a2",
-        "fin-03.webp": "bbc9534a11890e24217abedeb935c8e3f1e2bccc2f2c4b21c9dbabdea0e15c82"
+        "fin-01.webp": "0ff3600bd838ae35721c4f450581754bd54cfc0a3b5fc6c8c6471599c57da4bf",
+        "fin-02.webp": "61bf558e5f4683ed580e9a8258342bbe8ecb925a628e519afb1bf325c1854464",
+        "fin-03.webp": "f0e099e49419f6e73ce1dd21fc7f43f260abda61bc2d5b82bc2e9fea20210637",
+        "img-01.webp": "c6f7af61e3e302d7a8160d594e3bb79df534ea849282b5ae5d40f94c72658a38",
+        "img-02.webp": "505b3de9f6a4362c908b48dedb3229284c0687ed81708a21c56886c4c7f1f6a2",
+        "img-03.webp": "bbc9534a11890e24217abedeb935c8e3f1e2bccc2f2c4b21c9dbabdea0e15c82"
       },
       "content": "## Result\n\nRichard Heart lifestyle / fashion photo drop for face + outfit locks.\n\n## How to use\n\n1. Attach 1–3 plates as img-ref.\n2. Prefer clear face plates for likeness; full-body for outfit/pose.\n\n## Notes\n\n- Operator drop 2026-12-04. Product-only screenshots omitted."
     },
@@ -6895,13 +7985,17 @@
         "richard-heart",
         "richard",
         "img-ref",
-        "fashion"
+        "fashion",
+        "cutout"
       ],
       "date": "2026-12-04",
       "images": [
         "fin-01.webp",
         "fin-02.webp",
-        "fin-03.webp"
+        "fin-03.webp",
+        "img-01.webp",
+        "img-02.webp",
+        "img-03.webp"
       ],
       "hero": "50% 50%",
       "refs": {
@@ -6932,6 +8026,18 @@
           680
         ],
         "fin-03.webp": [
+          334,
+          680
+        ],
+        "img-01.webp": [
+          510,
+          680
+        ],
+        "img-02.webp": [
+          314,
+          680
+        ],
+        "img-03.webp": [
           334,
           680
         ],
@@ -6993,9 +8099,12 @@
         ]
       },
       "hashes": {
-        "fin-01.webp": "e6a797b98e50a405a61e6721ff0db06c22665d17db3d3920bee96220c1df40ea",
-        "fin-02.webp": "37a847454b60bb0c7f2d4419e71aade023645c91d6784f18c8e02b15884108d8",
-        "fin-03.webp": "7bdc956b233b1c36aaf3c4eda7af5a5a5dc16bd8893807bb7f3d855e69b77114"
+        "fin-01.webp": "41c5fe6d5c4ae5b9422a42edb9c6159e6c32e98ff0d956d92804d5d2c14e1262",
+        "fin-02.webp": "eb936c791dd4431cf0750ca6ec5cd88145ff84dae118635a1b52a264602f5b06",
+        "fin-03.webp": "060c0076d329534cbaf21dbb51936baa7c8b1c377e86b11aea5ed56b4f544666",
+        "img-01.webp": "e6a797b98e50a405a61e6721ff0db06c22665d17db3d3920bee96220c1df40ea",
+        "img-02.webp": "37a847454b60bb0c7f2d4419e71aade023645c91d6784f18c8e02b15884108d8",
+        "img-03.webp": "7bdc956b233b1c36aaf3c4eda7af5a5a5dc16bd8893807bb7f3d855e69b77114"
       },
       "content": "## Result\n\nSecond Richard Heart fashion / lifestyle drop. Encoded for max fidelity from the source files.\n\n## How to use\n\n1. Attach 1–3 as img-ref for face/outfit lock.\n2. Prefer clear-face plates over prop-only shots.\n\n## Notes\n\n- Sources kept under `raw/` at original bytes.\n- WebP encode quality 95 (no upscale). Twitter-sized sources stay native resolution."
     },
@@ -7007,21 +8116,28 @@
         "richard-heart",
         "hex",
         "mascot",
-        "pepe"
+        "pepe",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 10%",
       "dims": {
         "fin-01.webp": [
           817,
           1024
+        ],
+        "img-01.webp": [
+          817,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "e135129abd18f72792afc1b743cc9f65417f77f791c709f682da1e840c1e425e"
+        "fin-01.webp": "2401c839ddfd5e23cec696bef633bed22a8e065718673f1ae2f706dce9c376b6",
+        "img-01.webp": "e135129abd18f72792afc1b743cc9f65417f77f791c709f682da1e840c1e425e"
       },
       "content": "## Result\n\nSeed mascot for PulseChain Garden — Richard Heart as a smug green frog, HEX pendant, iced Cubans, pink/red monogram bomber.\n\n## Prompt (recreate / variants)\n\n```\n3D character portrait of a smug anthropomorphic green frog with Richard Heart's side-parted dirty-blonde hair and small goatee, wide pepe grin showing white teeth, half-lidded confident eyes, leaning forward with chin resting on interlaced hands, one foot raised, wearing a pink and red Gucci-monogram zip bomber with black-white striped rib cuffs, two thick iced-out Cuban link chains with a large jeweled HEX hexagon pendant in pink-orange-yellow gradient, photoreal skin texture, studio lighting, shallow depth of field indoor background\n```\n\n## Notes\n\n- Keep HEX pendant readable; models often melt the hex.\n- Swap bomber colors to Pulse teal for a PulseChain variant.\n- Good face/body ref for later likeness locks."
     },
@@ -7034,21 +8150,28 @@
         "hex",
         "mascot",
         "pepe",
-        "podcast"
+        "podcast",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           576
+        ],
+        "img-01.webp": [
+          1024,
+          576
         ]
       },
       "hashes": {
-        "fin-01.webp": "9c991de8e857b3a0e3ed03e6d9d29a12f86ee6bc49213a52e82ec0701c6f261a"
+        "fin-01.webp": "91bbc38034aeff887ca4358837fc20eb65fdeff1a2746248ebd0870dc28d071a",
+        "img-01.webp": "9c991de8e857b3a0e3ed03e6d9d29a12f86ee6bc49213a52e82ec0701c6f261a"
       },
       "content": "## Result\n\nHEX frog on the podcast throne — SM7B boom mic, HEX tee + mug, green candles, dark leather study.\n\n## Prompt (recreate / variants)\n\n```\nphotoreal 3D anthropomorphic green frog with smug smirk seated in a dark tufted leather executive chair, muscular arms on the armrests, black HEX logo t-shirt with orange-pink-purple gradient hexagon, silver chains with hexagonal pendants, professional black podcast microphone on boom arm in foreground, white mug with HEX logo to the side, ornate golden candelabra with lit green candles left, glowing purple trophy cabinet background right, dark wood paneling, cinematic lighting\n```\n\n## Notes\n\n- Strong talking-head / interview plate for RH-mascot content.\n- Keep HEX hex gradient readable on shirt and mug.\n- Pair with the luxury-bomber frog for a mascot set."
     },
@@ -7093,10 +8216,13 @@
         "richard",
         "model",
         "img-ref",
-        "hex"
+        "hex",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
+        "fin-01.webp",
+        "fin-02.webp",
         "img-03.webp",
         "img-04.webp"
       ],
@@ -7107,6 +8233,14 @@
         ]
       },
       "dims": {
+        "fin-01.webp": [
+          576,
+          1024
+        ],
+        "fin-02.webp": [
+          1080,
+          1920
+        ],
         "img-03.webp": [
           576,
           1024
@@ -7121,6 +8255,8 @@
         ]
       },
       "hashes": {
+        "fin-01.webp": "e6e9a2448813d39b4c5f9bc4f90d1e4611ec975c4dbb406a5006bd9882cbcfa9",
+        "fin-02.webp": "4abe2d5966782658c4ac3f1f12ce786fc7d5ec639e74e9e9ceb5b748fb0bbbb4",
         "img-03.webp": "2ed714ea30b9a9b59a13b0263e76d5f47d7a6dbfd5f10f78ca17a4a724e3b7a0",
         "img-04.webp": "13d6f6cf75b5b940b521ea12f9a86191938c38d93d1c84a50bdeafa2290492c1"
       },
@@ -7257,7 +8393,7 @@
         "fin-06.webp": "6d9c05f09dfccd5d2a3f281a1758c0939af64d5bcd27639270756de923543469",
         "fin-07.webp": "4a27654976c65180dda3d5d13156ef818b8a6c58c58ef5d6f3c44d5bd0c85f24"
       },
-      "content": "## Result\n\nGPT remaster finals from the Dec 5 browser-run drop (remasters 1–7).\n\n## How to use\n\n1. These are the finished remasters — not source plates.\n2. For face/outfit lock, prefer **Originals** (source refs), then attach a remaster only when you want the finished look.\n\n## Notes\n\n- Encoded WebP quality 95, long edge capped at 2048.\n- Source drop kept under `_codex/rh-upscale/browser-run/` (local)."
+      "content": "## Result\n\nTransparent remaster plates (rembg) from the GPT remaster drop. Corner peek is the full remaster frame before the cut.\n\n## How to use\n\n1. Download the plate for stickers / composites.\n2. Click the corner peek for the full remaster.\n\n## Notes\n\n- WebP with alpha, long edge capped at 2048.\n- Source drop kept under `_codex/rh-upscale/browser-run/` (local)."
     },
     {
       "id": "custom-rh-upscale-2",
@@ -7358,7 +8494,7 @@
         "fin-06.webp": "459f28d3b596757c2479af8d94691ebd48094416f145dd7b68536aa9d7b56b56",
         "fin-07.webp": "411898703477267b92ea5c4190d3412b4252134741e0a338398df491536fd7b3"
       },
-      "content": "## Result\n\nGPT remaster finals from the Dec 5 browser-run drop (remasters 8–14).\n\n## How to use\n\n1. These are the finished remasters — not source plates.\n2. For face/outfit lock, prefer **Originals** (source refs), then attach a remaster only when you want the finished look.\n\n## Notes\n\n- Encoded WebP quality 95, long edge capped at 2048.\n- Source drop kept under `_codex/rh-upscale/browser-run/` (local)."
+      "content": "## Result\n\nTransparent remaster plates (rembg) from the GPT remaster drop. Corner peek is the full remaster frame before the cut.\n\n## How to use\n\n1. Download the plate for stickers / composites.\n2. Click the corner peek for the full remaster.\n\n## Notes\n\n- WebP with alpha, long edge capped at 2048.\n- Source drop kept under `_codex/rh-upscale/browser-run/` (local)."
     },
     {
       "id": "custom-rh-upscale-3",
@@ -7459,7 +8595,7 @@
         "fin-06.webp": "2d744b7ac6cf9ca6d45a9a6897233fc4f55cadc6d043a812986ab9c00c0254b1",
         "fin-07.webp": "5e5ad7d0cbd23e2ce4a1d1ba809202ede42cd161e278f946c4bc37d392661999"
       },
-      "content": "## Result\n\nGPT remaster finals from the Dec 5 browser-run drop (remasters 15–21).\n\n## How to use\n\n1. These are the finished remasters — not source plates.\n2. For face/outfit lock, prefer **Originals** (source refs), then attach a remaster only when you want the finished look.\n\n## Notes\n\n- Encoded WebP quality 95, long edge capped at 2048.\n- Source drop kept under `_codex/rh-upscale/browser-run/` (local)."
+      "content": "## Result\n\nTransparent remaster plates (rembg) from the GPT remaster drop. Corner peek is the full remaster frame before the cut.\n\n## How to use\n\n1. Download the plate for stickers / composites.\n2. Click the corner peek for the full remaster.\n\n## Notes\n\n- WebP with alpha, long edge capped at 2048.\n- Source drop kept under `_codex/rh-upscale/browser-run/` (local)."
     },
     {
       "id": "custom-rh-upscale-4",
@@ -7560,7 +8696,7 @@
         "fin-06.webp": "952043c9afea07499fe75fb3f6bb07cb794025a70e9408f572b427a71813488a",
         "fin-07.webp": "ab1b73e3fdef1be651ef8a13ed564486f5f355e8ebd70f45dff8c0fc4039ef8b"
       },
-      "content": "## Result\n\nGPT remaster finals from the Dec 5 browser-run drop (remasters 22–28).\n\n## How to use\n\n1. These are the finished remasters — not source plates.\n2. For face/outfit lock, prefer **Originals** (source refs), then attach a remaster only when you want the finished look.\n\n## Notes\n\n- Encoded WebP quality 95, long edge capped at 2048.\n- Source drop kept under `_codex/rh-upscale/browser-run/` (local)."
+      "content": "## Result\n\nTransparent remaster plates (rembg) from the GPT remaster drop. Corner peek is the full remaster frame before the cut.\n\n## How to use\n\n1. Download the plate for stickers / composites.\n2. Click the corner peek for the full remaster.\n\n## Notes\n\n- WebP with alpha, long edge capped at 2048.\n- Source drop kept under `_codex/rh-upscale/browser-run/` (local)."
     },
     {
       "id": "custom-rh-upscale-5",
@@ -7661,7 +8797,7 @@
         "fin-06.webp": "844d8a28cd421b3d3e58a1dd03e51f601b706b933bbbd75ba21e0a92acc863f6",
         "fin-07.webp": "99d7f14c9f80ec080131b6bdcd0c46500a434a2b9270d5195a07244f592f4988"
       },
-      "content": "## Result\n\nGPT remaster finals from the Dec 5 browser-run drop (remasters 29–35).\n\n## How to use\n\n1. These are the finished remasters — not source plates.\n2. For face/outfit lock, prefer **Originals** (source refs), then attach a remaster only when you want the finished look.\n\n## Notes\n\n- Encoded WebP quality 95, long edge capped at 2048.\n- Source drop kept under `_codex/rh-upscale/browser-run/` (local)."
+      "content": "## Result\n\nTransparent remaster plates (rembg) from the GPT remaster drop. Corner peek is the full remaster frame before the cut.\n\n## How to use\n\n1. Download the plate for stickers / composites.\n2. Click the corner peek for the full remaster.\n\n## Notes\n\n- WebP with alpha, long edge capped at 2048.\n- Source drop kept under `_codex/rh-upscale/browser-run/` (local)."
     },
     {
       "id": "custom-rh-upscale-6",
@@ -7762,7 +8898,7 @@
         "fin-06.webp": "ce71837b0253102ed32979283d936bca28b5ea30bde24b98e6b48c0d8fa5e76b",
         "fin-07.webp": "bf3b09358ca232429a281c3175a32d55f7d643b09d5088ae8a4a3acce31ce95a"
       },
-      "content": "## Result\n\nGPT remaster finals from the Dec 5 browser-run drop (remasters 36–42).\n\n## How to use\n\n1. These are the finished remasters — not source plates.\n2. For face/outfit lock, prefer **Originals** (source refs), then attach a remaster only when you want the finished look.\n\n## Notes\n\n- Encoded WebP quality 95, long edge capped at 2048.\n- Source drop kept under `_codex/rh-upscale/browser-run/` (local)."
+      "content": "## Result\n\nTransparent remaster plates (rembg) from the GPT remaster drop. Corner peek is the full remaster frame before the cut.\n\n## How to use\n\n1. Download the plate for stickers / composites.\n2. Click the corner peek for the full remaster.\n\n## Notes\n\n- WebP with alpha, long edge capped at 2048.\n- Source drop kept under `_codex/rh-upscale/browser-run/` (local)."
     },
     {
       "id": "custom-rh-upscale-7",
@@ -7841,7 +8977,7 @@
         "fin-04.webp": "2e397a67a690bfeb14d7a7eae10eb01a85bde0372ab9cdc8ffb7a88c793e1afb",
         "fin-05.webp": "b33221f1d93ee208d684c957d985357a8733f178e6f7c361316e601bfb79ac34"
       },
-      "content": "## Result\n\nGPT remaster finals from the Dec 5 browser-run drop (remasters 43–47).\n\n## How to use\n\n1. These are the finished remasters — not source plates.\n2. For face/outfit lock, prefer **Originals** (source refs), then attach a remaster only when you want the finished look.\n\n## Notes\n\n- Encoded WebP quality 95, long edge capped at 2048.\n- Source drop kept under `_codex/rh-upscale/browser-run/` (local)."
+      "content": "## Result\n\nTransparent remaster plates (rembg) from the GPT remaster drop. Corner peek is the full remaster frame before the cut.\n\n## How to use\n\n1. Download the plate for stickers / composites.\n2. Click the corner peek for the full remaster.\n\n## Notes\n\n- WebP with alpha, long edge capped at 2048.\n- Source drop kept under `_codex/rh-upscale/browser-run/` (local)."
     },
     {
       "id": "custom-rh-upscale-sources-1",
@@ -8142,7 +9278,7 @@
           680
         ]
       },
-      "content": "## Result\n\nSource Richard Heart plates used for the GPT remaster drop.\n\n## How to use\n\n1. Attach 1–3 as **img-ref** face/body locks before generating.\n2. Do not confuse these with Upscales (finished remasters).\n\n## Notes\n\n- 56 plates from browser-run/originals."
+      "content": "## Result\n\nTransparent remaster plates (rembg) from the GPT remaster drop. Corner peek is the full remaster frame before the cut.\n\n## How to use\n\n1. Download the plate for stickers / composites.\n2. Click the corner peek for the full remaster.\n\n## Notes\n\n- WebP with alpha, long edge capped at 2048.\n- Source drop kept under `_codex/rh-upscale/browser-run/` (local)."
     },
     {
       "id": "custom-rh-web-refs-1",
@@ -8151,7 +9287,8 @@
         "custom",
         "richard-heart",
         "richard",
-        "img-ref"
+        "img-ref",
+        "cutout"
       ],
       "date": "2026-12-04",
       "images": [
@@ -8185,8 +9322,8 @@
         ]
       },
       "hashes": {
-        "fin-01.webp": "fad911355fb9fcb9c72fac0648cae3c7bcfa983b64a4c9d613b6dd656c3ccf4a",
-        "fin-02.webp": "d746a67db6873df7d9dc5db0a134702b5f4bac8621ad95b21f0a8b068d79d873",
+        "fin-01.webp": "59ebb991c45bd9fda80a9e30731973fb9fe6c5127311ce7a7e3d4be842e2e076",
+        "fin-02.webp": "798d74d1dd23daed75f5b48f54d94af569df133878db29fc4099c4956e4201f2",
         "img-01.webp": "ec28c7637783176c8c9425d8caa62db9c7fa175413ae197417d15970d03025b2",
         "img-02.webp": "ce278eb889d64eddb6156bf2e554029fe882d47a4537e86c8a2bf9e6c70ce037",
         "img-03.webp": "3a1ccc600f3367f0c8125a83639786c7fdd43e9034859fc24483cf0d9f280e3d"
@@ -9275,21 +10412,28 @@
         "custom",
         "sailor-venus",
         "mascot",
-        "pepe"
+        "pepe",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           819,
           1024
+        ],
+        "img-01.webp": [
+          819,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "46c5c6095f2ff7a0ab95de329a7018463dcd93b93417658abc31fe7e1dc921fb"
+        "fin-01.webp": "2e9bae3310d5fb552d00060b7f13c03331e3350d9b5aee8781594e66037208fd",
+        "img-01.webp": "46c5c6095f2ff7a0ab95de329a7018463dcd93b93417658abc31fe7e1dc921fb"
       },
       "content": "## Result\n\nBatch drop for PulseChain Garden."
     },
@@ -9300,21 +10444,28 @@
         "custom",
         "sailor-venus",
         "hex",
-        "halloween"
+        "halloween",
+        "cutout"
       ],
       "date": "2026-11-25",
       "images": [
-        "fin-01.webp"
+        "fin-01.webp",
+        "img-01.webp"
       ],
       "hero": "50% 50%",
       "dims": {
         "fin-01.webp": [
           1024,
           1024
+        ],
+        "img-01.webp": [
+          1024,
+          1024
         ]
       },
       "hashes": {
-        "fin-01.webp": "00641b7935b606d468113a304dafb66de5d6fc602b9aaabb7f39749a4ced256e"
+        "fin-01.webp": "14ea2aa18482c5cf98f77886d358e234f871e703c15d4845ad5d8d59b00f547c",
+        "img-01.webp": "00641b7935b606d468113a304dafb66de5d6fc602b9aaabb7f39749a4ced256e"
       },
       "content": "## Result\n\nBatch drop for PulseChain Garden."
     },
@@ -9757,17 +10908,23 @@
       ],
       "date": "2026-11-29",
       "images": [
+        "fin-01.webp",
         "img-01.webp"
       ],
       "pair": "custom-hex-nascar-1",
       "hero": "50% 50%",
       "dims": {
+        "fin-01.webp": [
+          1024,
+          573
+        ],
         "img-01.webp": [
           1024,
           573
         ]
       },
       "hashes": {
+        "fin-01.webp": "c4612e347e628f53b6c739ec2fdc541250b25dc35632fc56b3b36e84f7b23f12",
         "img-01.webp": "5edd0671aa30a12914b6eb4e338fe7479b31bcec11c81a4f993761b224a89159"
       },
       "content": "## Result\n\n**HEX.com NASCAR 55** — JJ Yeley Mustang cutout on white. Use as a vehicle plate. The shop photo stays on the other NASCAR post."
@@ -10372,14 +11529,644 @@
       "hash": "e9475dd82adcffbd2a95c68ad0b8472c3aa4920a7c93c7eff873907114e7860c"
     },
     {
+      "file": "cutouts/fin-01.webp",
+      "category": "cutouts",
+      "hash": "bec16c70355000e38569974a92ca28aa06c7fe49821cc3bdb8ca68b4bc361298"
+    },
+    {
+      "file": "cutouts/fin-02.webp",
+      "category": "cutouts",
+      "hash": "ed3173377f730eb10641d1a9db5c927dbe5dd486fca168e733e6ebfe0129cd3a"
+    },
+    {
+      "file": "cutouts/fin-03.webp",
+      "category": "cutouts",
+      "hash": "712f6460750d4e51b22b8feece8a83a6fd9f2a20513c79ba1bafe3025225b4c8"
+    },
+    {
+      "file": "cutouts/fin-04.webp",
+      "category": "cutouts",
+      "hash": "7e583a8a7a6c26ae90acd194dac284dd8127159906e84ea1d3a864dd820718e9"
+    },
+    {
+      "file": "cutouts/fin-05.webp",
+      "category": "cutouts",
+      "hash": "2eb30b72e56d910082e215b35d1afe6aebad0a2ada50214f9612a6c07f2d2547"
+    },
+    {
+      "file": "cutouts/fin-06.webp",
+      "category": "cutouts",
+      "hash": "a54c6ef30d946381b92f7cea6f01bb2a23d4ba336b26294e14d32ea7536036a6"
+    },
+    {
+      "file": "cutouts/fin-07.webp",
+      "category": "cutouts",
+      "hash": "5c873425316ff058a9182d5be37074f6534f3a3ef01de5b0d9c65a82f10ecd92"
+    },
+    {
+      "file": "cutouts/fin-08.webp",
+      "category": "cutouts",
+      "hash": "dfbb5e14944d0bd5055c4ddfdb76729dad4c60972888a378485e291ac7465413"
+    },
+    {
+      "file": "cutouts/fin-09.webp",
+      "category": "cutouts",
+      "hash": "88aa410dc864b286449a18e8213798703f26ff350b85a82457761e6923c2bcde"
+    },
+    {
+      "file": "cutouts/fin-10.webp",
+      "category": "cutouts",
+      "hash": "87b4478016df850b1dbb3a48314dc7374aa52ef595fad530cef1338972cca2e3"
+    },
+    {
+      "file": "cutouts/fin-11.webp",
+      "category": "cutouts",
+      "hash": "5c80ff67ac26f47b2b2f00b51dbe5ff1a78eed3afdb68ab3dd5d5a4a254994a3"
+    },
+    {
+      "file": "cutouts/fin-12.webp",
+      "category": "cutouts",
+      "hash": "997e5a32bbe95374153946f80c8380ccd86b3d5d8ff08228fe3d365103f52ef6"
+    },
+    {
+      "file": "cutouts/fin-13.webp",
+      "category": "cutouts",
+      "hash": "f4cd23f94ae39db766ddf8297c20b0fcba17bbae77f5ab0c090ba21050a4e823"
+    },
+    {
+      "file": "cutouts/fin-14.webp",
+      "category": "cutouts",
+      "hash": "efa1ff3d57659e80924ca83ab1b7265673eaa04d2fbe872b300275358b268225"
+    },
+    {
+      "file": "cutouts/fin-15.webp",
+      "category": "cutouts",
+      "hash": "449163fea6f4f41cc8e24751b30ce96fb9d7cd92e9c1fb2ab524ddda37be16cc"
+    },
+    {
+      "file": "cutouts/fin-16.webp",
+      "category": "cutouts",
+      "hash": "884b4829a07863545ff457912e33afe814f17779b77be496936e3dfa768fa209"
+    },
+    {
+      "file": "cutouts/fin-17.webp",
+      "category": "cutouts",
+      "hash": "79096327554c8975b0c9b3af49f442e79170189259cda4192e0d13fe2d4d0c6e"
+    },
+    {
+      "file": "cutouts/fin-18.webp",
+      "category": "cutouts",
+      "hash": "98cb9f05122c9633b515284ef273c0ff125c9c5a6f95673407a7063b8743fc9f"
+    },
+    {
+      "file": "cutouts/fin-19.webp",
+      "category": "cutouts",
+      "hash": "30a886f7a9c75ca24d2fe28667d80d4c0e9e3c263bcde4998bc2aeaded786a27"
+    },
+    {
+      "file": "cutouts/fin-20.webp",
+      "category": "cutouts",
+      "hash": "eb8eebe8d70122a35ffb5eb3cfb6f08f85ec985a9aafb13251ec8e65131066a7"
+    },
+    {
+      "file": "cutouts/fin-21.webp",
+      "category": "cutouts",
+      "hash": "e1db85c761b1f3bb3fbf800ede89f917774894638f582257451df9c8703b1d99"
+    },
+    {
+      "file": "cutouts/fin-22.webp",
+      "category": "cutouts",
+      "hash": "1b72ed9b62b8e9099bb951d17b5ce7f2822f1180567ef2a7ea6aaf3d4b1db501"
+    },
+    {
+      "file": "cutouts/fin-23.webp",
+      "category": "cutouts",
+      "hash": "7a2bcd0421f85a415afe7fedc4792da2e994e01b5aa947b4e233d5c0174ec2e2"
+    },
+    {
+      "file": "cutouts/fin-24.webp",
+      "category": "cutouts",
+      "hash": "9de272e34755898b9bec034e119fd4312fc718bc0e4a5469682ca2722a34d02d"
+    },
+    {
+      "file": "cutouts/fin-25.webp",
+      "category": "cutouts",
+      "hash": "4fe18a8c1cd02b514dfa4b466cd23e3cc1216b8956a8ffc25fb1c59c450ff4e4"
+    },
+    {
+      "file": "cutouts/fin-26.webp",
+      "category": "cutouts",
+      "hash": "20a57570144a5972a2720e11f7f9757cb5ae1dd630f93a92dcafff1896312b25"
+    },
+    {
+      "file": "cutouts/fin-27.webp",
+      "category": "cutouts",
+      "hash": "5a771706f2b736a0ce62ef720c61167844ded076dd3324266799b7d84866d00d"
+    },
+    {
+      "file": "cutouts/fin-28.webp",
+      "category": "cutouts",
+      "hash": "36380651fcf3c1f1083c14d4cc4b0a95ff9acdf9aa3f4b4ce21e14fb0a8a55d1"
+    },
+    {
+      "file": "cutouts/fin-29.webp",
+      "category": "cutouts",
+      "hash": "9a4f5c61c908548439bfa409d5f707aa44c75006160e05d0c0ecb662363606bd"
+    },
+    {
+      "file": "cutouts/fin-30.webp",
+      "category": "cutouts",
+      "hash": "4b984bb9bedf61dffb887f57b710c72533e0da27340e7f0ed5a1afaa615e36ee"
+    },
+    {
+      "file": "cutouts/fin-31.webp",
+      "category": "cutouts",
+      "hash": "d947129661fb6ca3edae1fbbcc8681d96c54ab47778387a6460a3d4e64172b12"
+    },
+    {
+      "file": "cutouts/fin-32.webp",
+      "category": "cutouts",
+      "hash": "733b8f96bbb3a8013d08ef4896de135b9a1990f725d7ac84045138cac6273fe9"
+    },
+    {
+      "file": "cutouts/fin-33.webp",
+      "category": "cutouts",
+      "hash": "441bf35206b21a8cd26c426b5c200d90197e5a56c5dcdd32a391728af76bc325"
+    },
+    {
+      "file": "cutouts/fin-34.webp",
+      "category": "cutouts",
+      "hash": "ff28df44a491141a5277a5eef7892e4c5c4d959df527bb82d9d92b49caf741b1"
+    },
+    {
+      "file": "cutouts/fin-35.webp",
+      "category": "cutouts",
+      "hash": "9e1b13566223ddc049cb27725ce6d229843fe65dcc52c2f4f41d988773a5c46b"
+    },
+    {
+      "file": "cutouts/fin-36.webp",
+      "category": "cutouts",
+      "hash": "ceac84a1fd729ef23fba10477ab602167812939585868be24df5d7566381c11b"
+    },
+    {
+      "file": "cutouts/fin-37.webp",
+      "category": "cutouts",
+      "hash": "41e2b1db6fe04736dc49055f1725c5a82270518c5849eb9fba878767377476ba"
+    },
+    {
+      "file": "cutouts/fin-38.webp",
+      "category": "cutouts",
+      "hash": "6c2c497a277a055d6fbaccec191f4e4b724ec618fdaee6ff22c8f185e34823b8"
+    },
+    {
+      "file": "cutouts/fin-39.webp",
+      "category": "cutouts",
+      "hash": "d4155a9a63d2313c39972bd3aae3f5a0cc868aeb97b18cca8dd7c55e6ad80afd"
+    },
+    {
+      "file": "cutouts/fin-40.webp",
+      "category": "cutouts",
+      "hash": "e065de9ff4fc241bafdf297141df103d9ca136dfaf65aba9391c29a66aea24e8"
+    },
+    {
+      "file": "cutouts/fin-41.webp",
+      "category": "cutouts",
+      "hash": "a3c5eef37a92df9ea0ba5a2cbfc884ea4cd7cef762a287dbfe1367502b8c3515"
+    },
+    {
+      "file": "cutouts/fin-42.webp",
+      "category": "cutouts",
+      "hash": "6850afaf6bcc759b7efac9a92d45aa6149b7d7f60c201d404fa8b4bb73db5338"
+    },
+    {
+      "file": "cutouts/fin-43.webp",
+      "category": "cutouts",
+      "hash": "0ba028fc1240455da7470aff79f194aec3d7caea1b71dcd5901e88b10836cbcd"
+    },
+    {
+      "file": "cutouts/fin-44.webp",
+      "category": "cutouts",
+      "hash": "3d5bd941b5569269af1eaf610ff8fbb34bf652555961e17291828ad817067915"
+    },
+    {
+      "file": "cutouts/fin-45.webp",
+      "category": "cutouts",
+      "hash": "7aa567c8466899fa85e13063f5d76fc57ed093f2c62803fa2b32659feeeeaae6"
+    },
+    {
+      "file": "cutouts/fin-46.webp",
+      "category": "cutouts",
+      "hash": "7b45825082e8e371b348133869034ca81fde4cb10f8d47232c1f5aa3c07c7d4b"
+    },
+    {
+      "file": "cutouts/fin-47.webp",
+      "category": "cutouts",
+      "hash": "adecf57cb7de55545577d080812a9c1fb210a963feb9df17f566400ca378cf97"
+    },
+    {
+      "file": "cutouts/fin-48.webp",
+      "category": "cutouts",
+      "hash": "abf0a9e47c281d13887c698fecff371a2ff8498ebd5354440a2decd144071f1b"
+    },
+    {
+      "file": "cutouts/fin-49.webp",
+      "category": "cutouts",
+      "hash": "d0accee97e8db2d2a129780726e0a6099f836e23a75852d23e1d23f89d86ae78"
+    },
+    {
+      "file": "cutouts/fin-50.webp",
+      "category": "cutouts",
+      "hash": "7dfd46b546a1d3d339f01e8769a7cfcc85805e0b307ec3aa49a709fdee9d0a6c"
+    },
+    {
+      "file": "cutouts/fin-51.webp",
+      "category": "cutouts",
+      "hash": "8f4a32276232deddbbd2ca88ac8e51df767cae128dd05cc2e99ddeb3bf382ca6"
+    },
+    {
+      "file": "cutouts/fin-52.webp",
+      "category": "cutouts",
+      "hash": "0df0a4f58e3ce9b623b02c85d768e026a4fa62c44be7443742bea8fa6dbf6e3c"
+    },
+    {
+      "file": "cutouts/fin-53.webp",
+      "category": "cutouts",
+      "hash": "5fc3aa903f23b3fdd72d093a6942465a12d41e7aaeb059bde1a2210a5f3b5b19"
+    },
+    {
+      "file": "cutouts/fin-54.webp",
+      "category": "cutouts",
+      "hash": "53136c8fae1afe30ef3d998467ed7e7f483c56b6b5a9f9ec0348e638aeb562ab"
+    },
+    {
+      "file": "cutouts/fin-55.webp",
+      "category": "cutouts",
+      "hash": "59329c89ca8877fc6fe95af28e9dd38c965c56286af66aac6b32c5501f92dd5b"
+    },
+    {
+      "file": "cutouts/fin-56.webp",
+      "category": "cutouts",
+      "hash": "d59e4b874d1869e42b60c7aaabe154a3320745e43b2d65747af1f6735a4dc284"
+    },
+    {
+      "file": "cutouts/fin-57.webp",
+      "category": "cutouts",
+      "hash": "b0c9479e28c9e828369cfcda733e7abd32d6ff722b9264ffbcf0bcd3fc18bc6e"
+    },
+    {
+      "file": "cutouts/fin-58.webp",
+      "category": "cutouts",
+      "hash": "855b82646dfe387426ead3f9b163b72c09faf325817f4e521803577bf7b49537"
+    },
+    {
+      "file": "cutouts/fin-59.webp",
+      "category": "cutouts",
+      "hash": "4097d5f504f1f5c4d55e7bd03df4753dbda407a58883c476dac3c7c31fce20cf"
+    },
+    {
+      "file": "cutouts/fin-60.webp",
+      "category": "cutouts",
+      "hash": "125edaaf8b76d0908c61cd6baaafacda777668c004425e28c742923ac170d17f"
+    },
+    {
+      "file": "cutouts/fin-61.webp",
+      "category": "cutouts",
+      "hash": "6a759571616ddd567fdc9eadf031a1c84f8b62d125fd0895a15ed5b1db46b7e1"
+    },
+    {
+      "file": "cutouts/fin-62.webp",
+      "category": "cutouts",
+      "hash": "1d9b61cf3193b1a3517c2470a714cf7965f7a6760400266ae4b8953d4a5ca894"
+    },
+    {
+      "file": "cutouts/fin-63.webp",
+      "category": "cutouts",
+      "hash": "7d4edbca2e4173e3dbe108c1149cadcc21eed85b35bc2fbbeae32d242b040646"
+    },
+    {
+      "file": "cutouts/fin-64.webp",
+      "category": "cutouts",
+      "hash": "fd749a804f5679f458edef4e110b36dbb2c88afa56cf45ff9a8f962126af0ea4"
+    },
+    {
+      "file": "cutouts/img-01.webp",
+      "category": "cutouts",
+      "hash": "7d7ac77ff4e260b231f9cf2dba0855a1ec28949333ca3b6d5525d9860375d68a"
+    },
+    {
+      "file": "cutouts/img-02.webp",
+      "category": "cutouts",
+      "hash": "d7256b8903845305a03086ed08664e67daf30079ae55763a900ed9b5d43a6530"
+    },
+    {
+      "file": "cutouts/img-03.webp",
+      "category": "cutouts",
+      "hash": "d313e24f1817b226fc5bb83601661c86efbf31f4988325bed1893aeecf13de0f"
+    },
+    {
+      "file": "cutouts/img-04.webp",
+      "category": "cutouts",
+      "hash": "284e3a1b4d8daaad8fabe8438cec2a5d4cde5764257bb1bde281172d08442d6b"
+    },
+    {
+      "file": "cutouts/img-05.webp",
+      "category": "cutouts",
+      "hash": "fb057e0d069eea2aa0826d4ac8ee672793df7a2f5c01c394e04dc3bfdec894ce"
+    },
+    {
+      "file": "cutouts/img-06.webp",
+      "category": "cutouts",
+      "hash": "ad0cd2a0b4f4813e880cf6dd4476082c1ceef735ebb14a7d018281772d234ef1"
+    },
+    {
       "file": "cutouts/img-07.webp",
       "category": "cutouts",
-      "hash": "f5fcc1d1fc936bbc7998680a895b83bd1f6ac54400239a6b58b5fea40956e03a"
+      "hash": "d5e6cf5af771582c5dc22f7e2c5e836a7091be10477f118a50ba1469cde1a079"
+    },
+    {
+      "file": "cutouts/img-08.webp",
+      "category": "cutouts",
+      "hash": "5219932abb1049fe279960dcd12896e560cc779fb5ad9b45883ec2225b9a234c"
     },
     {
       "file": "cutouts/img-09.webp",
       "category": "cutouts",
-      "hash": "0454487128878bb80e90b92efa9a65960b0777e6dfa9e6d70661a3eef394c4b0"
+      "hash": "0ec47d0b4eb9d21bfd1ab77e9a94e87958ef117a7b8cd3514276ecfa4fddcf94"
+    },
+    {
+      "file": "cutouts/img-10.webp",
+      "category": "cutouts",
+      "hash": "9aff10786f73bf644f2c231045d4b2ab5de81b7e049d6dbecb5ccd9386234434"
+    },
+    {
+      "file": "cutouts/img-11.webp",
+      "category": "cutouts",
+      "hash": "3fd8c1de7c3e53f202f9459290af1b5d57e8e5bbc571ae00726f0c6da801651b"
+    },
+    {
+      "file": "cutouts/img-12.webp",
+      "category": "cutouts",
+      "hash": "26b1ca4194cc4ac46bee7a97c9655a9a4e23fa2e33cd844ffe9355ab66a2aa0b"
+    },
+    {
+      "file": "cutouts/img-13.webp",
+      "category": "cutouts",
+      "hash": "797c3a7233a75e8afe3ffc0c4d4cdbf0a15a342494d69544ca28d6d87ebb5526"
+    },
+    {
+      "file": "cutouts/img-14.webp",
+      "category": "cutouts",
+      "hash": "07269d0fc892652891ca642d781ed6da35e7280953a508b033dffec4897914f7"
+    },
+    {
+      "file": "cutouts/img-15.webp",
+      "category": "cutouts",
+      "hash": "adf7bfe5c81c4e1f27a84867865695de461f2a39cd22981f90ce15b380f216d2"
+    },
+    {
+      "file": "cutouts/img-16.webp",
+      "category": "cutouts",
+      "hash": "7577e06bf3ba54f16cf1dc99db6a0b6d07a688c1959f907606c275b45ea3c163"
+    },
+    {
+      "file": "cutouts/img-17.webp",
+      "category": "cutouts",
+      "hash": "5c11c2d2c08f459a9a7222dd2e7854d83b0acf8496efc97a248bbacfa0152958"
+    },
+    {
+      "file": "cutouts/img-18.webp",
+      "category": "cutouts",
+      "hash": "82055a4594c49606b968449e2a3885c8179332ad7ed2a360b88d487fd8fd33be"
+    },
+    {
+      "file": "cutouts/img-19.webp",
+      "category": "cutouts",
+      "hash": "6e23ba94d308b0ce11f303e432df835b056f8d080faa84fa908134f2133ee0c2"
+    },
+    {
+      "file": "cutouts/img-20.webp",
+      "category": "cutouts",
+      "hash": "34022889012de8ac50a4ca5a540b9da69804e08944ea264fd47e2f289bcc5972"
+    },
+    {
+      "file": "cutouts/img-21.webp",
+      "category": "cutouts",
+      "hash": "814db76fa791a426546e1e9367835af82c098f1ddb618e40670a2bce82b63550"
+    },
+    {
+      "file": "cutouts/img-22.webp",
+      "category": "cutouts",
+      "hash": "61807a65d31325cf45f368d86ec5109cfe4dd4c84b5cdd42a3c45fc2524b5814"
+    },
+    {
+      "file": "cutouts/img-23.webp",
+      "category": "cutouts",
+      "hash": "f27a3f0fea7e1f4ac5b9521a10b89436848ae01303d8a78ebc32bdcce277ebd8"
+    },
+    {
+      "file": "cutouts/img-24.webp",
+      "category": "cutouts",
+      "hash": "565e5918ab7783fed03c400cd1f004c494317369e65b1db86d539c941e04acaa"
+    },
+    {
+      "file": "cutouts/img-25.webp",
+      "category": "cutouts",
+      "hash": "1ebe2762f8d85c8cd8afa3796efd86760f3bcf2097c4f6fe15e56328fce555b1"
+    },
+    {
+      "file": "cutouts/img-26.webp",
+      "category": "cutouts",
+      "hash": "8a922eca02cee9ed72e134f5f1db706170ae8f5d7df592cf3ac90c4e4991d831"
+    },
+    {
+      "file": "cutouts/img-27.webp",
+      "category": "cutouts",
+      "hash": "ded30fcba9a40ae0a003f2446a9a6b934c5f88d8909d214c3164209b2d8cdf07"
+    },
+    {
+      "file": "cutouts/img-28.webp",
+      "category": "cutouts",
+      "hash": "990fc0c94b21522f4be07463a71716122d1c42ffc90be95c7f5034ae66a2c963"
+    },
+    {
+      "file": "cutouts/img-29.webp",
+      "category": "cutouts",
+      "hash": "90cbb73fefe2f24b2e578b210f06df8cc32fc82c4e0e5ae89df6950d93e4acf2"
+    },
+    {
+      "file": "cutouts/img-30.webp",
+      "category": "cutouts",
+      "hash": "2a4661e954ab11764d2d772e74d8abe10b5ea1b78ba3f8256e871f7041ca6de2"
+    },
+    {
+      "file": "cutouts/img-31.webp",
+      "category": "cutouts",
+      "hash": "36543bf2ac07bd8a61024f731b2dfb6e4fe5cd8864f248931dfbb49162e63168"
+    },
+    {
+      "file": "cutouts/img-32.webp",
+      "category": "cutouts",
+      "hash": "8ea2b88bb1cae1086acbf8fc82926f37d17608837e596c26afadf074a48a0748"
+    },
+    {
+      "file": "cutouts/img-33.webp",
+      "category": "cutouts",
+      "hash": "a68e4d8817a24d6fe32b546a43f00a96e1d7fe36652ae90caaa099c2986b78b3"
+    },
+    {
+      "file": "cutouts/img-34.webp",
+      "category": "cutouts",
+      "hash": "f0a3de8241a0b924b6be0e3e05c82c04d617ee3bce563dfd6a5068ddc661a20d"
+    },
+    {
+      "file": "cutouts/img-35.webp",
+      "category": "cutouts",
+      "hash": "5a3aae0c374acb18dee2d1bb05191cb74ae4226d2d41d09e1e074736c6d283aa"
+    },
+    {
+      "file": "cutouts/img-36.webp",
+      "category": "cutouts",
+      "hash": "17a003552bef9a10b432d7388c3a3bf69d0a72892272715decd63936f11c7a59"
+    },
+    {
+      "file": "cutouts/img-37.webp",
+      "category": "cutouts",
+      "hash": "6e0077711fa83d309dcf08c2398d28173fac0369dd4883379a79111736aa0b1a"
+    },
+    {
+      "file": "cutouts/img-38.webp",
+      "category": "cutouts",
+      "hash": "3ffb2c8a831bec3f56adc0a92b3ad7bd46125e385a7185f669a780734696bee6"
+    },
+    {
+      "file": "cutouts/img-39.webp",
+      "category": "cutouts",
+      "hash": "155cc97596c619412c9435894013374b0822e7567385ed4a2c0e7b415775c0b7"
+    },
+    {
+      "file": "cutouts/img-40.webp",
+      "category": "cutouts",
+      "hash": "77bdd1afbe7e765b40a496e806903f41bb35759e03e790e5d80f2abe7886f039"
+    },
+    {
+      "file": "cutouts/img-41.webp",
+      "category": "cutouts",
+      "hash": "f2e52061271f20d8ba2a1b361d7ac29a890b658b40d40c36f3044870e594615e"
+    },
+    {
+      "file": "cutouts/img-42.webp",
+      "category": "cutouts",
+      "hash": "624adc5975d8fa22d183beea59b8a177dc073b0dc9851c66a90d049e12928e90"
+    },
+    {
+      "file": "cutouts/img-43.webp",
+      "category": "cutouts",
+      "hash": "817208b169a50473b03484ee4adf3ab983a138e5457bb1d134a9ac9794fcaa15"
+    },
+    {
+      "file": "cutouts/img-44.webp",
+      "category": "cutouts",
+      "hash": "6ced08d2b260483b7f8a921ee6f0e7c3c51aa8c21ec3b5b06667e36fdb2664bc"
+    },
+    {
+      "file": "cutouts/img-45.webp",
+      "category": "cutouts",
+      "hash": "99d534878920c8022cb0bc01c1ad366ccb72f078b7018a2ee602ee55bd98929c"
+    },
+    {
+      "file": "cutouts/img-46.webp",
+      "category": "cutouts",
+      "hash": "0eb0d1dc259d635925e0b8b4302670d0959b4f227d7d97a7b9ed9add85820daf"
+    },
+    {
+      "file": "cutouts/img-47.webp",
+      "category": "cutouts",
+      "hash": "2ce9c2a12fb48187214260af86e365033e2dee8eb0329f91ce87717d205f1969"
+    },
+    {
+      "file": "cutouts/img-48.webp",
+      "category": "cutouts",
+      "hash": "ce0a243e97a573495183d8167a444d5157f75f6a67dd5f1ef70d56960f4b7413"
+    },
+    {
+      "file": "cutouts/img-49.webp",
+      "category": "cutouts",
+      "hash": "09a1722f3e398adabd6fd44805ded8f14cb8dc8f970b29b411873322885811bc"
+    },
+    {
+      "file": "cutouts/img-50.webp",
+      "category": "cutouts",
+      "hash": "0768b9272c4fac1a8b63660139318cf1b2a3845e6b627650039e0b912b463a4a"
+    },
+    {
+      "file": "cutouts/img-51.webp",
+      "category": "cutouts",
+      "hash": "ab40f95f228f188675f996206942259dfac4841a68f95198cd553202855ffb75"
+    },
+    {
+      "file": "cutouts/img-52.webp",
+      "category": "cutouts",
+      "hash": "8439b1a6a4e91c32fb2839bea4f6f52de328fb74ddf461b69477e9b3e7942c90"
+    },
+    {
+      "file": "cutouts/img-53.webp",
+      "category": "cutouts",
+      "hash": "5e6ab9a7106b8db11d95a5344b0019c7a3da42d680951997decc6fd056aeb7fb"
+    },
+    {
+      "file": "cutouts/img-54.webp",
+      "category": "cutouts",
+      "hash": "66b0546fec956ce3762cf0c3988c57c3440a251e0cfdd8ba64922052316172af"
+    },
+    {
+      "file": "cutouts/img-55.webp",
+      "category": "cutouts",
+      "hash": "54913e3ff586847f3d7a222e41f1656ab0722a7cafa137b4b0cd3891b85a0510"
+    },
+    {
+      "file": "cutouts/img-56.webp",
+      "category": "cutouts",
+      "hash": "c27e35e3eaa5c67ff5ea5b3d40d13ca01fe5274685a2393042b8f8eb8c37ad56"
+    },
+    {
+      "file": "cutouts/img-57.webp",
+      "category": "cutouts",
+      "hash": "c630010e3503950a85c9d85afc47bf07b5b169e73e65ea58f77866a91c9a9b03"
+    },
+    {
+      "file": "cutouts/img-58.webp",
+      "category": "cutouts",
+      "hash": "55d1199115fda9a511d6b41bf62e76969223bf665909c061157ea4796be382bb"
+    },
+    {
+      "file": "cutouts/img-59.webp",
+      "category": "cutouts",
+      "hash": "2abb4d88b523774c39db7bb02426490b5b7e3562642fe23465efc05a9561eb24"
+    },
+    {
+      "file": "cutouts/img-60.webp",
+      "category": "cutouts",
+      "hash": "f467123837fd355c5539c345703642aea70386ee972642a2121671f23af451e0"
+    },
+    {
+      "file": "cutouts/img-61.webp",
+      "category": "cutouts",
+      "hash": "21fe800157982bba634e735bdad3ba58d8ea2edf2e55c0745c44c522db2c3196"
+    },
+    {
+      "file": "cutouts/img-62.webp",
+      "category": "cutouts",
+      "hash": "cb246a1828d178b0873a9e3393b2784b5e2771c30782ca71723cf38176564446"
+    },
+    {
+      "file": "cutouts/img-63.webp",
+      "category": "cutouts",
+      "hash": "6a6e23be1f4b370664a645347a278b3939febb6fa306cda74b1823f9bf317700"
+    },
+    {
+      "file": "cutouts/img-64.webp",
+      "category": "cutouts",
+      "hash": "da47c93fc4df3ed286682ce915fe60e6ea5a0f5427f9e50c582795146a39c309"
     },
     {
       "file": "img-ref/img-01.webp",
@@ -10897,13 +12684,517 @@
       768,
       1024
     ],
+    "cutouts/fin-01.webp": [
+      510,
+      680
+    ],
+    "cutouts/fin-02.webp": [
+      1365,
+      2048
+    ],
+    "cutouts/fin-03.webp": [
+      2048,
+      1365
+    ],
+    "cutouts/fin-04.webp": [
+      2048,
+      1365
+    ],
+    "cutouts/fin-05.webp": [
+      2048,
+      1365
+    ],
+    "cutouts/fin-06.webp": [
+      1365,
+      2048
+    ],
+    "cutouts/fin-07.webp": [
+      1365,
+      2048
+    ],
+    "cutouts/fin-08.webp": [
+      1365,
+      2048
+    ],
+    "cutouts/fin-09.webp": [
+      2048,
+      1365
+    ],
+    "cutouts/fin-10.webp": [
+      1365,
+      2048
+    ],
+    "cutouts/fin-11.webp": [
+      1365,
+      2048
+    ],
+    "cutouts/fin-12.webp": [
+      887,
+      2048
+    ],
+    "cutouts/fin-13.webp": [
+      793,
+      1796
+    ],
+    "cutouts/fin-14.webp": [
+      1200,
+      628
+    ],
+    "cutouts/fin-15.webp": [
+      800,
+      952
+    ],
+    "cutouts/fin-16.webp": [
+      1280,
+      720
+    ],
+    "cutouts/fin-17.webp": [
+      1080,
+      1920
+    ],
+    "cutouts/fin-18.webp": [
+      256,
+      256
+    ],
+    "cutouts/fin-19.webp": [
+      960,
+      540
+    ],
+    "cutouts/fin-20.webp": [
+      1920,
+      1080
+    ],
+    "cutouts/fin-21.webp": [
+      800,
+      600
+    ],
+    "cutouts/fin-22.webp": [
+      300,
+      296
+    ],
+    "cutouts/fin-23.webp": [
+      419,
+      420
+    ],
+    "cutouts/fin-24.webp": [
+      1300,
+      776
+    ],
+    "cutouts/fin-25.webp": [
+      819,
+      1024
+    ],
+    "cutouts/fin-26.webp": [
+      383,
+      680
+    ],
+    "cutouts/fin-27.webp": [
+      383,
+      680
+    ],
+    "cutouts/fin-28.webp": [
+      510,
+      680
+    ],
+    "cutouts/fin-29.webp": [
+      510,
+      680
+    ],
+    "cutouts/fin-30.webp": [
+      382,
+      680
+    ],
+    "cutouts/fin-31.webp": [
+      343,
+      680
+    ],
+    "cutouts/fin-32.webp": [
+      383,
+      680
+    ],
+    "cutouts/fin-33.webp": [
+      553,
+      680
+    ],
+    "cutouts/fin-34.webp": [
+      270,
+      360
+    ],
+    "cutouts/fin-35.webp": [
+      204,
+      680
+    ],
+    "cutouts/fin-36.webp": [
+      680,
+      453
+    ],
+    "cutouts/fin-37.webp": [
+      587,
+      680
+    ],
+    "cutouts/fin-38.webp": [
+      608,
+      1020
+    ],
+    "cutouts/fin-39.webp": [
+      615,
+      1018
+    ],
+    "cutouts/fin-40.webp": [
+      510,
+      680
+    ],
+    "cutouts/fin-41.webp": [
+      680,
+      510
+    ],
+    "cutouts/fin-42.webp": [
+      680,
+      481
+    ],
+    "cutouts/fin-43.webp": [
+      680,
+      383
+    ],
+    "cutouts/fin-44.webp": [
+      608,
+      1023
+    ],
+    "cutouts/fin-45.webp": [
+      680,
+      680
+    ],
+    "cutouts/fin-46.webp": [
+      510,
+      680
+    ],
+    "cutouts/fin-47.webp": [
+      680,
+      323
+    ],
+    "cutouts/fin-48.webp": [
+      270,
+      360
+    ],
+    "cutouts/fin-49.webp": [
+      607,
+      1024
+    ],
+    "cutouts/fin-50.webp": [
+      607,
+      1024
+    ],
+    "cutouts/fin-51.webp": [
+      314,
+      680
+    ],
+    "cutouts/fin-52.webp": [
+      496,
+      680
+    ],
+    "cutouts/fin-53.webp": [
+      510,
+      680
+    ],
+    "cutouts/fin-54.webp": [
+      334,
+      680
+    ],
+    "cutouts/fin-55.webp": [
+      383,
+      680
+    ],
+    "cutouts/fin-56.webp": [
+      553,
+      680
+    ],
+    "cutouts/fin-57.webp": [
+      450,
+      680
+    ],
+    "cutouts/fin-58.webp": [
+      541,
+      680
+    ],
+    "cutouts/fin-59.webp": [
+      616,
+      1024
+    ],
+    "cutouts/fin-60.webp": [
+      383,
+      680
+    ],
+    "cutouts/fin-61.webp": [
+      680,
+      680
+    ],
+    "cutouts/fin-62.webp": [
+      354,
+      680
+    ],
+    "cutouts/fin-63.webp": [
+      304,
+      680
+    ],
+    "cutouts/fin-64.webp": [
+      383,
+      680
+    ],
+    "cutouts/img-01.webp": [
+      510,
+      680
+    ],
+    "cutouts/img-02.webp": [
+      1365,
+      2048
+    ],
+    "cutouts/img-03.webp": [
+      2048,
+      1365
+    ],
+    "cutouts/img-04.webp": [
+      2048,
+      1365
+    ],
+    "cutouts/img-05.webp": [
+      2048,
+      1365
+    ],
+    "cutouts/img-06.webp": [
+      1365,
+      2048
+    ],
     "cutouts/img-07.webp": [
-      853,
-      1280
+      1365,
+      2048
+    ],
+    "cutouts/img-08.webp": [
+      1365,
+      2048
     ],
     "cutouts/img-09.webp": [
-      1024,
+      2048,
+      1365
+    ],
+    "cutouts/img-10.webp": [
+      1365,
+      2048
+    ],
+    "cutouts/img-11.webp": [
+      1365,
+      2048
+    ],
+    "cutouts/img-12.webp": [
+      887,
+      2048
+    ],
+    "cutouts/img-13.webp": [
+      793,
+      1796
+    ],
+    "cutouts/img-14.webp": [
+      1200,
+      628
+    ],
+    "cutouts/img-15.webp": [
+      800,
+      952
+    ],
+    "cutouts/img-16.webp": [
+      1280,
+      720
+    ],
+    "cutouts/img-17.webp": [
+      1080,
+      1920
+    ],
+    "cutouts/img-18.webp": [
+      256,
+      256
+    ],
+    "cutouts/img-19.webp": [
+      960,
+      540
+    ],
+    "cutouts/img-20.webp": [
+      1920,
+      1080
+    ],
+    "cutouts/img-21.webp": [
+      800,
+      600
+    ],
+    "cutouts/img-22.webp": [
+      300,
+      296
+    ],
+    "cutouts/img-23.webp": [
+      419,
+      420
+    ],
+    "cutouts/img-24.webp": [
+      1300,
+      776
+    ],
+    "cutouts/img-25.webp": [
+      819,
       1024
+    ],
+    "cutouts/img-26.webp": [
+      383,
+      680
+    ],
+    "cutouts/img-27.webp": [
+      383,
+      680
+    ],
+    "cutouts/img-28.webp": [
+      510,
+      680
+    ],
+    "cutouts/img-29.webp": [
+      510,
+      680
+    ],
+    "cutouts/img-30.webp": [
+      382,
+      680
+    ],
+    "cutouts/img-31.webp": [
+      343,
+      680
+    ],
+    "cutouts/img-32.webp": [
+      383,
+      680
+    ],
+    "cutouts/img-33.webp": [
+      553,
+      680
+    ],
+    "cutouts/img-34.webp": [
+      270,
+      360
+    ],
+    "cutouts/img-35.webp": [
+      204,
+      680
+    ],
+    "cutouts/img-36.webp": [
+      680,
+      453
+    ],
+    "cutouts/img-37.webp": [
+      587,
+      680
+    ],
+    "cutouts/img-38.webp": [
+      608,
+      1020
+    ],
+    "cutouts/img-39.webp": [
+      615,
+      1018
+    ],
+    "cutouts/img-40.webp": [
+      510,
+      680
+    ],
+    "cutouts/img-41.webp": [
+      680,
+      510
+    ],
+    "cutouts/img-42.webp": [
+      680,
+      481
+    ],
+    "cutouts/img-43.webp": [
+      680,
+      383
+    ],
+    "cutouts/img-44.webp": [
+      608,
+      1023
+    ],
+    "cutouts/img-45.webp": [
+      680,
+      680
+    ],
+    "cutouts/img-46.webp": [
+      510,
+      680
+    ],
+    "cutouts/img-47.webp": [
+      680,
+      323
+    ],
+    "cutouts/img-48.webp": [
+      270,
+      360
+    ],
+    "cutouts/img-49.webp": [
+      607,
+      1024
+    ],
+    "cutouts/img-50.webp": [
+      607,
+      1024
+    ],
+    "cutouts/img-51.webp": [
+      314,
+      680
+    ],
+    "cutouts/img-52.webp": [
+      496,
+      680
+    ],
+    "cutouts/img-53.webp": [
+      510,
+      680
+    ],
+    "cutouts/img-54.webp": [
+      334,
+      680
+    ],
+    "cutouts/img-55.webp": [
+      383,
+      680
+    ],
+    "cutouts/img-56.webp": [
+      553,
+      680
+    ],
+    "cutouts/img-57.webp": [
+      450,
+      680
+    ],
+    "cutouts/img-58.webp": [
+      541,
+      680
+    ],
+    "cutouts/img-59.webp": [
+      616,
+      1024
+    ],
+    "cutouts/img-60.webp": [
+      383,
+      680
+    ],
+    "cutouts/img-61.webp": [
+      680,
+      680
+    ],
+    "cutouts/img-62.webp": [
+      354,
+      680
+    ],
+    "cutouts/img-63.webp": [
+      304,
+      680
+    ],
+    "cutouts/img-64.webp": [
+      383,
+      680
     ],
     "img-ref/img-01.webp": [
       510,

@@ -4,3 +4,4 @@ richard
 model
 img-ref
 hex
+cutout

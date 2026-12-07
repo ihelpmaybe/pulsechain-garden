@@ -1,12 +1,13 @@
-## Result
+﻿## Result
 
-Source Richard Heart plates used for the GPT remaster drop.
+Transparent remaster plates (rembg) from the GPT remaster drop. Corner peek is the full remaster frame before the cut.
 
 ## How to use
 
-1. Attach 1–3 as **img-ref** face/body locks before generating.
-2. Do not confuse these with Upscales (finished remasters).
+1. Download the plate for stickers / composites.
+2. Click the corner peek for the full remaster.
 
 ## Notes
 
-- 56 plates from browser-run/originals.
+- WebP with alpha, long edge capped at 2048.
+- Source drop kept under `_codex/rh-upscale/browser-run/` (local).
