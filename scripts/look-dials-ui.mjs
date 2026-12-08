@@ -205,7 +205,7 @@ function setEngineTab(tab) {
   const dial = document.getElementById("dial-holiday");
   const pill = document.getElementById("pill-holiday");
   const onHoliday = state.engineTab === "holiday";
-  if (title) title.textContent = onHoliday ? "Pulse Garden · Holiday engine" : "Pulse Garden · Look dials";
+  if (title) title.textContent = onHoliday ? "PulseChain Garden · Holiday engine" : "PulseChain Garden · Engine";
   if (tag) {
     tag.textContent = onHoliday
       ? "Holiday · dials auto-match the season pack"

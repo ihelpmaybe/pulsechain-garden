@@ -27,9 +27,10 @@ export function createAssetsViews(getEnv) {
   const upscalePacks = posts.filter((p) => hasTag(p, 'upscale'));
   const sourcePacks = posts.filter((p) => hasTag(p, 'upscale-source'));
   const publicAsset = (a) => a && a.category && !String(a.category).startsWith('_');
-  // Plates = cutout stacks only — not loose img-ref photos or other gallery junk.
+  // Plates = content cutout stacks only. data/cutouts is a second warehouse with
+  // zero hash overlap, so including it doubles the wall (~+64) — leave it off the public face.
   const pool = cutoutPage || platesPage
-    ? assets.filter((a) => publicAsset(a) && a.category === 'cutouts')
+    ? []
     : promoPage
       ? assets.filter((a) => publicAsset(a) && (a.category === 'propaganda' || a.category === 'logos'))
       : logoPage
@@ -324,7 +325,7 @@ export function createAssetsViews(getEnv) {
         <div class="count">${fileCount} file${fileCount === 1 ? '' : 's'}</div>
         ${tagButtons ? `<div class="list-actions">${tagButtons}</div>` : ''}
         ${catButtons ? `<div class="list-actions">${catButtons}</div>` : ''}
-        ${(mode === 'assets' || memePage) ? `<div class="sort-bar">
+        ${((mode === 'assets' || memePage) && /^(localhost|127\.0\.0\.1)$/i.test(location.hostname)) ? `<div class="sort-bar">
           <button class="btn btn-sm${e.selectMode ? ' active-filter' : ''}" data-select-toggle>${e.selectMode ? 'Done' : 'Select'}</button>
           ${e.selectMode ? `<span class="count">${picked.size} picked</span>
           <input class="input sort-tag" data-sort-tag placeholder="tag" value="${escapeHtml(e.sortTagDraft)}">

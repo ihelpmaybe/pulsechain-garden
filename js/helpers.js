@@ -34,7 +34,7 @@ export const ICONS = {
 
 /** Gallery thumb openable by keyboard (Enter/Space via app.js). */
 export const lightboxAttrs = (i) =>
-  `data-lightbox="${i}" tabindex="0" role="button"`;
+  `data-lightbox="${i}" tabindex="0" role="button" aria-label="Open image ${i + 1}"`;
 
 export const downloadIconBtn = (href, sm) =>
   `<a class="btn${sm ? ' btn-sm' : ''} btn-icon" href="${href}" download aria-label="Download image" title="Download">${ICONS.download}</a>`;

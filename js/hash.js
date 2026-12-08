@@ -15,7 +15,8 @@ export function readHash() {
     if (id === CLASS_POST_ID) return { view: 'class', id: CLASS_POST_ID };
     return { view: 'post', id };
   }
-  if (path === 'assets' || path === 'cutouts') return { view: 'assets' };
+  // Plates is the public name; assets/cutouts keep working as aliases.
+  if (path === 'plates' || path === 'assets' || path === 'cutouts') return { view: 'assets' };
   if (path === 'originals') return { view: 'originals' };
   if (path === 'upscales') return { view: 'upscales' };
   if (path === 'memes') return { view: 'memes' };

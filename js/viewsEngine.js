@@ -10,7 +10,7 @@ export function createEngineViews(getEnv) {
           <iframe
             class="look-dials-frame"
             title="Engine"
-            src="look-dials-mockup.html?v=20261204j"
+            src="look-dials-mockup.html?v=20261207h"
           ></iframe>
         </div>`);
       document.title = 'Engine — PULSECHAIN GARDEN';

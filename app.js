@@ -403,6 +403,7 @@ import { trackPageview } from './js/trackPageview.js';
       }
     }
     if (e.key === 'Enter') {
+      if (e.target.closest('button, a, input, select, textarea, [data-tag], [data-copy-img], [data-copy-prompt], [data-select-toggle], [data-sort-act], [data-zip]')) return;
       const card = e.target.closest('[data-post]');
       if (card) location.hash = `#/post/${encodeURIComponent(card.getAttribute('data-post'))}`;
       const style = e.target.closest('[data-style]');

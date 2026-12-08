@@ -48,7 +48,11 @@ export function createPostsViews(getEnv) {
     const layout = getLayout();
     const hasPrompt = (p) => /^(gpt|mj|gem)-/i.test(p.id)
       || p.tags.some((t) => /gemini|chatgpt|midjourney/i.test(t));
-    const filedElsewhere = (p) => (p.tags || []).includes('meme') || isIdentityTagged(p);
+    // Cutouts live on Plates; memes/identity packs have their own lanes — don't landfill Recipes.
+    const filedElsewhere = (p) =>
+      (p.tags || []).includes('meme')
+      || (p.tags || []).includes('cutout')
+      || isIdentityTagged(p);
     const browsing = !state.q && !state.tag;
     // Visual layouts need a plate — text-only recipes belong on Prompts, not empty "text-only" tiles.
     const shown = (layout === 'prompts'
@@ -212,7 +216,10 @@ export function createPostsViews(getEnv) {
       return;
     }
 
-    const gallery = p.images.map((img) => img);
+    const resultFiles = p.images.filter((f) => isFin(f) || isMult(f));
+    const resourceFiles = p.images.filter((f) => !isFin(f) && !isMult(f));
+    // Lightbox indices must match figure order (results → resources → refs), not raw images[].
+    const gallery = [...resultFiles, ...resourceFiles];
     const pairFor = (file) => {
       const hit = imagePairs().find((pair) =>
         (pair.cutout.post === p.id && pair.cutout.file === file)
@@ -225,16 +232,13 @@ export function createPostsViews(getEnv) {
     const figure = (file, alt, i, extra, badge, styleAttr, imgStyle, variant) => `
     <figure class="post-image-item${extra || ''}"${styleAttr || ''}>
       ${badge || ''}
-      <img loading="lazy" src="${variant ? thumbUrl(p, file) : imageUrl(p, file)}" alt="${escapeHtml(alt)}" ${lightboxAttrs(i)}${variant === 'thumb' ? ' width="320" height="320"' : dimAttrs(p.dims, file)}${imgStyle || ''}>
+      <img loading="lazy" src="${variant === 'thumb' ? thumbUrl(p, file) : imageUrl(p, file)}" alt="${escapeHtml(alt)}" ${lightboxAttrs(i)}${variant === 'thumb' ? ' width="320" height="320"' : dimAttrs(p.dims, file)}${imgStyle || ''}>
       <div class="img-actions">
         ${pairFor(file)}
         ${downloadIconBtn(imageUrl(p, file), true)}
         ${copyIconBtn(imageUrl(p, file), true)}
       </div>
     </figure>`;
-
-    const resultFiles = p.images.filter((f) => isFin(f) || isMult(f));
-    const resourceFiles = p.images.filter((f) => !isFin(f) && !isMult(f));
 
     const resultRow = resultFiles.length
       ? `<div class="ref-label result-label">Result</div>
@@ -264,7 +268,7 @@ export function createPostsViews(getEnv) {
       </section>`;
     }
 
-    const zipFiles = [...resourceFiles, ...gallery.slice(p.images.length)];
+    const zipFiles = [...resourceFiles, ...gallery.slice(resultFiles.length + resourceFiles.length)];
     e.zipTargets = zipFiles.map((img) => ({ path: imageUrl(p, img), name: img }));
     e.zipName = `${p.id}.zip`;
 

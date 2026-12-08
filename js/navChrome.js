@@ -2,8 +2,8 @@
 
 export function syncNav(state) {
   const navFor = state.view === 'class' ? 'class'
-    : (state.view === 'assets' || state.view === 'memes' || state.view === 'cutouts'
-      || state.view === 'propaganda' || state.view === 'logos'
+    : state.view === 'assets' ? 'plates'
+    : (state.view === 'memes' || state.view === 'propaganda'
       || state.view === 'originals' || state.view === 'upscales') ? state.view
     : (state.view === 'styles' || state.view === 'style') ? 'styles'
     : state.view === 'links' ? 'links'

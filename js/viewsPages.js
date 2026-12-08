@@ -158,8 +158,8 @@ export function createPagesViews(getEnv) {
         <h2>Analytics</h2>
         <p>Garden itself sets no cookies and has no accounts. On the public hub
         host (<code>ihelpmaybe.github.io</code>), a first-party visit counter from
-        the same org may load so the operator can see roughly how many people
-        open the site. No ad networks. No third-party trackers.</p>
+        the same org may load so site traffic can be counted.
+        No ad networks. No third-party trackers.</p>
         <h2>Downloads and clipboard</h2>
         <p>Image downloads, zip bundling, and copy-to-clipboard all happen
         entirely in your browser. Nothing is uploaded anywhere.</p>

@@ -15,21 +15,37 @@ export function createPostCards({
     const seen = new Set();
     const isCutoutPost = (p) =>
       (p.tags || []).includes('cutout') || /cutout/i.test(p.id || '');
+    const stemNum = (file) => {
+      const m = String(file).match(/^(?:fin|img)-(\d+)\./i);
+      return m ? m[1] : null;
+    };
     for (const p of posts) {
       if ((p.tags || []).includes('meme')) continue;
       if ((p.tags || []).includes('upscale') || (p.tags || []).includes('upscale-source')) continue;
       const files = (p.images || []).filter((f) => !f.includes('/'));
-      const fin = files.find(isFin);
-      // Original must be a non-fin plate mate — never another fin (that made fake stacks).
-      const other = files.find((f) => f !== fin && !isFin(f) && !isMult(f));
       const cutoutPost = isCutoutPost(p);
-      if (fin && other && cutoutPost) {
-        pairs.push({
-          cutout: { post: p.id, file: fin, title: p.title },
-          asset: { post: p.id, file: other, title: p.title },
-        });
-        seen.add(p.id);
-      } else if (p.pair && !seen.has(p.id)) {
+      // One stack per fin-N ↔ img-N (never first-fin + first-img — that under-counted multi-fin packs).
+      if (cutoutPost) {
+        const fins = files.filter(isFin);
+        let paired = false;
+        for (const fin of fins) {
+          const n = stemNum(fin);
+          const other = n
+            ? files.find((f) => !isFin(f) && !isMult(f) && stemNum(f) === n)
+            : null;
+          if (!other) continue;
+          pairs.push({
+            cutout: { post: p.id, file: fin, title: p.title },
+            asset: { post: p.id, file: other, title: p.title },
+          });
+          paired = true;
+        }
+        if (paired) {
+          seen.add(p.id);
+          continue;
+        }
+      }
+      if (p.pair && !seen.has(p.id)) {
         const o = posts.find((x) => x.id === p.pair);
         if (!o || seen.has(o.id)) continue;
         const cPost = cutoutPost ? p : (isCutoutPost(o) ? o : null);
