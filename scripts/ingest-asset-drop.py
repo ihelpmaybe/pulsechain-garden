@@ -7,8 +7,10 @@ from pathlib import Path
 
 from PIL import Image
 
+import os
+
 GARDEN = Path(__file__).resolve().parents[1]
-ASSETS = Path(r"C:\Users\user\.cursor\projects\c-Users-user-Desktop-windows-clone\assets")
+ASSETS = Path(os.environ.get("GARDEN_ASSETS", GARDEN / "data" / "assets-drop"))
 CONTENT = GARDEN / "content"
 BULK = GARDEN / "data" / "bulk"
 DATE = "2026-11-25"

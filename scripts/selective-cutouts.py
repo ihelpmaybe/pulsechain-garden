@@ -14,9 +14,11 @@ import numpy as np
 from PIL import Image
 from rembg import remove
 
+import os
+
 GARDEN = Path(__file__).resolve().parents[1]
-TG = Path(r"c:\Users\user\Downloads\Telegram Desktop\New folder")
-ASSETS = Path(r"C:\Users\user\.cursor\projects\c-Users-user-Desktop-windows-clone\assets")
+TG = Path(os.environ.get("GARDEN_TG_DROP", GARDEN / "data" / "tg-drop"))
+ASSETS = Path(os.environ.get("GARDEN_ASSETS", GARDEN / "data" / "assets-drop"))
 CONTENT = GARDEN / "content"
 CUTOUTS = GARDEN / "data" / "cutouts"
 DATE = "2026-11-25"

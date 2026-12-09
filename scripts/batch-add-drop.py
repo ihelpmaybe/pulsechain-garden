@@ -6,8 +6,10 @@ from pathlib import Path
 from PIL import Image
 from rembg import remove
 
+import os
+
 GARDEN = Path(__file__).resolve().parents[1]
-ASSETS = Path(r"C:\Users\user\.cursor\projects\c-Users-user-Desktop-windows-clone\assets")
+ASSETS = Path(os.environ.get("GARDEN_ASSETS", GARDEN / "data" / "assets-drop"))
 
 BATCH = [
     ("custom-sv-groyper-room-1", "photo_2_2026-11-25_20-30-13-2532a350-3083-4c09-94cd-5526d957a4fc.jpg",
