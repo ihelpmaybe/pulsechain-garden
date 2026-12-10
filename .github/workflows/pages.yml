@@ -12,8 +12,8 @@ permissions:
 
 concurrency:
   # Bump group when a zombie Pages run wedges the old lock (GitHub queue limbo).
-  group: pages-v2
-  cancel-in-progress: true
+  group: pages-v3
+  cancel-in-progress: false
 
 jobs:
   deploy:
@@ -44,7 +44,7 @@ jobs:
 
       - uses: actions/configure-pages@v5
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
 
