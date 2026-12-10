@@ -11,15 +11,11 @@ permissions:
   id-token: write
 
 concurrency:
-  # Bump group when a zombie Pages run wedges the old lock (GitHub queue limbo).
-  group: pages-v3
+  group: pages-v4
   cancel-in-progress: false
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -36,7 +32,6 @@ jobs:
           mkdir -p _site/scripts
           cp scripts/look-dials-engine.mjs scripts/look-dials-ui.mjs scripts/look-dials-holiday-engine.mjs _site/scripts/
           cp -r scripts/look-dials _site/scripts/
-          # keep README/NOTES for humans browsing the artifact; skip node_modules/tmp
           test -f README.md && cp README.md _site/ || true
           test -f NOTES.md && cp NOTES.md _site/ || true
           test -f SECURITY.md && cp SECURITY.md _site/ || true
@@ -44,9 +39,16 @@ jobs:
 
       - uses: actions/configure-pages@v5
 
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
 
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v4
