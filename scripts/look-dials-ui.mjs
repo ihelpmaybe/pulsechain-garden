@@ -496,57 +496,73 @@ function redeal(key) {
   render();
 }
 
-document.querySelectorAll("[data-redeal]").forEach((btn) => {
-  btn.addEventListener("click", () => redeal(btn.getAttribute("data-redeal")));
-});
-document.querySelectorAll("[data-engine-tab]").forEach((btn) => {
-  btn.addEventListener("click", () => setEngineTab(btn.getAttribute("data-engine-tab")));
-});
-document.getElementById("year-select").addEventListener("change", (e) => {
-  state.year = e.target.value;
-  render();
-});
-document.getElementById("logo-copy").addEventListener("click", () => {
-  copyLogoToClipboard();
-});
-document.getElementById("build-prompt").addEventListener("click", () => {
-  state.layout = (state.layout + 1) % LAYOUTS.length;
-  render();
-  flashToast("Shape: " + LAYOUTS[state.layout].label);
-});
-document.getElementById("subject-mode").addEventListener("click", () => {
-  state.reimagine = !state.reimagine;
-  render();
-  flashToast(state.reimagine ? "Subject: Reimagine" : "Subject: Plate lock");
-});
-document.getElementById("dual-mode").addEventListener("click", () => {
-  state.duals = !state.duals;
-  render();
-  const bridge = state.duals ? bestBridge(state, picksFromState(state), loadLearn()) : null;
-  flashToast(
-    state.duals ? (bridge ? "Duals: " + bridgePhrase(bridge) : "Dual words on") : "Dual words off",
-    1600
-  );
-});
-document.getElementById("hd-mode").addEventListener("click", () => {
-  state.hd = !state.hd;
-  render();
-  flashToast(state.hd ? "HD realism on" : "HD realism off");
-});
-document.getElementById("copy").addEventListener("click", async () => {
-  const text = document.getElementById("prompt").value;
-  try {
-    await navigator.clipboard.writeText(text);
-  } catch {
-    document.getElementById("prompt").select();
-    document.execCommand("copy");
-  }
-  if (state.duals) recordCopyLearn();
-  flashToast("Copied", 1200);
-});
+let liveAbort = null;
 
-redealHand("style");
-redealHand("color");
-redealHand("mood");
-redealHand("location");
-render();
+/** Mount dials UI into the current document (SPA or standalone mockup). Remount-safe. */
+export function mountLookDials() {
+  if (liveAbort) liveAbort.abort();
+  liveAbort = new AbortController();
+  const { signal } = liveAbort;
+
+  document.querySelectorAll("[data-redeal]").forEach((btn) => {
+    btn.addEventListener("click", () => redeal(btn.getAttribute("data-redeal")), { signal });
+  });
+  document.querySelectorAll("[data-engine-tab]").forEach((btn) => {
+    btn.addEventListener("click", () => setEngineTab(btn.getAttribute("data-engine-tab")), { signal });
+  });
+  document.getElementById("year-select").addEventListener("change", (e) => {
+    state.year = e.target.value;
+    render();
+  }, { signal });
+  document.getElementById("logo-copy").addEventListener("click", () => {
+    copyLogoToClipboard();
+  }, { signal });
+  document.getElementById("build-prompt").addEventListener("click", () => {
+    state.layout = (state.layout + 1) % LAYOUTS.length;
+    render();
+    flashToast("Shape: " + LAYOUTS[state.layout].label);
+  }, { signal });
+  document.getElementById("subject-mode").addEventListener("click", () => {
+    state.reimagine = !state.reimagine;
+    render();
+    flashToast(state.reimagine ? "Subject: Reimagine" : "Subject: Plate lock");
+  }, { signal });
+  document.getElementById("dual-mode").addEventListener("click", () => {
+    state.duals = !state.duals;
+    render();
+    const bridge = state.duals ? bestBridge(state, picksFromState(state), loadLearn()) : null;
+    flashToast(
+      state.duals ? (bridge ? "Duals: " + bridgePhrase(bridge) : "Dual words on") : "Dual words off",
+      1600
+    );
+  }, { signal });
+  document.getElementById("hd-mode").addEventListener("click", () => {
+    state.hd = !state.hd;
+    render();
+    flashToast(state.hd ? "HD realism on" : "HD realism off");
+  }, { signal });
+  document.getElementById("copy").addEventListener("click", async () => {
+    const text = document.getElementById("prompt").value;
+    try {
+      await navigator.clipboard.writeText(text);
+    } catch {
+      document.getElementById("prompt").select();
+      document.execCommand("copy");
+    }
+    if (state.duals) recordCopyLearn();
+    flashToast("Copied", 1200);
+  }, { signal });
+
+  redealHand("style");
+  redealHand("color");
+  redealHand("mood");
+  redealHand("location");
+  render();
+
+  return () => {
+    if (liveAbort) {
+      liveAbort.abort();
+      liveAbort = null;
+    }
+  };
+}

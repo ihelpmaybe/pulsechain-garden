@@ -1,20 +1,28 @@
-/** Look dials engine view — #/engine (iframe hosts the dials shell). */
+/** Look dials engine view — #/engine (in-page markup, no iframe). */
+import { ENGINE_DIALS_HTML } from "./engineDialsHtml.js";
+
+let unmountEngine = null;
 
 export function createEngineViews(getEnv) {
   return {
-    renderEngine() {
-      const e = typeof getEnv === 'function' ? getEnv() : getEnv;
+    async renderEngine() {
+      const e = typeof getEnv === "function" ? getEnv() : getEnv;
       const { app, setHTML } = e;
-      setHTML(app, `
-        <div class="look-dials-page" style="background:#000;min-height:100%">
-          <iframe
-            class="look-dials-frame"
-            title="Engine"
-            style="background:#000;color-scheme:dark"
-            src="look-dials-mockup.html?v=20261210w"
-          ></iframe>
-        </div>`);
-      document.title = 'Engine — PULSECHAIN GARDEN';
+      if (typeof unmountEngine === "function") {
+        try {
+          unmountEngine();
+        } catch {
+          /* ignore */
+        }
+        unmountEngine = null;
+      }
+      setHTML(
+        app,
+        `<div class="engine-dials look-dials-page">${ENGINE_DIALS_HTML}</div>`
+      );
+      document.title = "Engine — PULSECHAIN GARDEN";
+      const { mountLookDials } = await import("../scripts/look-dials-ui.mjs");
+      unmountEngine = mountLookDials();
     }
   };
 }

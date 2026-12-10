@@ -679,22 +679,14 @@
   margin-top: var(--sp-3);
 }
 
-/* Look dials engine (#/engine) — full-bleed iframe under site chrome */
+/* Look dials engine (#/engine) — in-page under site chrome (no iframe) */
 .look-dials-page {
   margin: 0;
   min-height: calc(100vh - 140px);
-}
-
-.look-dials-frame {
-  display: block;
-  width: 100%;
-  min-height: calc(100vh - 140px);
-  height: calc(100vh - 120px);
-  border: 0;
   background: #000;
 }
 
-/* Engine: lock parent scroll so only the iframe scrolls; hide site + hub footers.
+/* Engine: #app scrolls the dials; hide site + hub footers.
    engine-page class is cleared on leave (navChrome), so this does not trap the SPA.
    Always paint black — Paper/Iris theme must not flash a cream/white Engine shell. */
 html.engine-page,
@@ -717,24 +709,18 @@ body.engine-page #app {
   margin: 0;
   padding: 0;
   height: calc(100vh - var(--topbar-h, 56px));
-  overflow: hidden;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
   background: #000 !important;
+  -webkit-overflow-scrolling: touch;
 }
 
-body.engine-page .look-dials-page {
+body.engine-page .look-dials-page,
+body.engine-page .engine-dials {
   margin: 0;
-  height: 100%;
-  min-height: 0;
-  background: #000;
-}
-
-body.engine-page .look-dials-frame {
-  width: 100%;
-  height: 100%;
   min-height: 100%;
-  background: #000 !important;
-  color-scheme: dark;
-  overscroll-behavior: none;
+  background: #000;
 }
 
 body.engine-page .footer,
