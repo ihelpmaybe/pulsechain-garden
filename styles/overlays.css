@@ -314,11 +314,15 @@
   font-size: var(--fs-xs);
 }
 
-/* Hub DonateFoot sits under the site footer; keep a clear seam. */
-#ihmb-footer {
+/* Hub tip footer under site chrome — align width only; leave hub footer.css padding/flex alone. */
+#ihmb-footer.ihmb-footer {
   max-width: var(--app-mwidth);
-  margin: 0 auto;
-  padding: 0 var(--sp-6) var(--sp-6);
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: var(--sp-6);
+  padding-left: var(--sp-6);
+  padding-right: var(--sp-6);
+  box-sizing: border-box;
 }
 
 /* --------------------------------------------------------------------- 404 */
