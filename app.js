@@ -15,7 +15,7 @@ import { createPostCards } from './js/postCards.js?v=20261210g';
 import { filteredPosts as filterPosts, isIdentityTagged } from './js/filters.js';
 import { CLASS_POST_ID } from './js/routes.js';
 import { wireThemeControls } from './js/theme.js';
-import { getLayout, dimAttrs } from './js/layout.js?v=20261210q';
+import { getLayout, dimAttrs } from './js/layout.js?v=20261210r';
 import { setupPager as createPager } from './js/pager.js';
 import { downloadAllZip as zipAll, copyImage as copyImg } from './js/mediaActions.js';
 import {

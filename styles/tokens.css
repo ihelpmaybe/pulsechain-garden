@@ -22,12 +22,12 @@
   --topbar-h: 52px;
   /* --topbar-h: 61px; */
   --hero-thumb: 50%;
-  --post-height: 280px;
-  --list-post-height: 300px;
-  --post-height-short: 200px;
+  --post-height: 320px;
+  --list-post-height: 340px;
+  --post-height-short: 220px;
   --rail-w: 64px;
-  --rail-thumb: 50px;
-  --card-thumb: 56px;
+  --rail-thumb: 58px;
+  --card-thumb: 64px;
   /* 4px spacing scale (half-steps kept for the existing 6/10px rhythm) */
   --sp-1: 4px;
   --sp-1-5: 6px;
