@@ -54,11 +54,15 @@ export function createPostsViews(getEnv) {
       || (p.tags || []).includes('cutout')
       || isIdentityTagged(p);
     const browsing = !state.q && !state.tag;
-    // Visual layouts need a plate — text-only recipes belong on Prompts, not empty "text-only" tiles.
-    const shown = (layout === 'prompts'
+    // Recipes feed = prompt recipes + any leftover plate posts not filed to Plates/Memes.
+    // Pure cutout/meme/identity stacks stay on those lanes when browsing unfiltered.
+    const shown = layout === 'prompts'
       ? list.filter(hasPrompt)
-      : list.filter((p) => (p.images || []).some((f) => !String(f).includes('/'))))
-      .filter((p) => !(browsing && filedElsewhere(p)));
+      : list.filter((p) => {
+        if (hasPrompt(p)) return true;
+        if (browsing && filedElsewhere(p)) return false;
+        return (p.images || []).length > 0;
+      });
 
     parts.push(`
     <div class="home-sticky">
@@ -93,18 +97,13 @@ export function createPostsViews(getEnv) {
 
     if (shown.length === 0) {
       const filtered = !!(state.q || state.tag);
-      const promptCount = list.filter(hasPrompt).length;
-      const visualEmpty = !filtered && layout !== 'prompts' && promptCount > 0;
       parts.push(`
       <div class="empty-state" role="status">
-        <p class="empty-title">${filtered ? 'Nothing matches' : (visualEmpty ? 'No plate recipes here' : 'No recipes yet')}</p>
+        <p class="empty-title">${filtered ? 'Nothing matches' : 'No recipes yet'}</p>
         <p class="empty-blurb">${filtered
           ? 'Clear search or pick another tag to see the full garden.'
-          : (visualEmpty
-            ? 'Cutouts and identity packs live under Plates / Memes. Open Prompts for text recipes.'
-            : 'Drop markdown under content/ and run the build.')}</p>
+          : 'Drop markdown under content/ and run the build.'}</p>
         ${filtered ? '<a class="btn" href="#/">Clear filters</a>' : ''}
-        ${visualEmpty ? '<button type="button" class="btn" data-layout="prompts">Open Prompts</button>' : ''}
       </div>`);
     } else if (layout === 'prompts') {
       const buildRow = (p) => {
