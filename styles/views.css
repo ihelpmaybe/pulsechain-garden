@@ -686,14 +686,11 @@
   background: #000;
 }
 
-/* Engine: #app scrolls the dials; hide site + hub footers.
-   engine-page class is cleared on leave (navChrome), so this does not trap the SPA.
+/* Engine: normal page scroll — dials in #app, site + tip footers under them.
+   engine-page class is cleared on leave (navChrome).
    Always paint black — Paper/Iris theme must not flash a cream/white Engine shell. */
 html.engine-page,
 body.engine-page {
-  height: 100%;
-  overflow: hidden;
-  overscroll-behavior: none;
   background: #000 !important;
   color-scheme: dark;
 }
@@ -708,23 +705,16 @@ body.engine-page #app {
   width: 100%;
   margin: 0;
   padding: 0;
-  height: calc(100vh - var(--topbar-h, 56px));
-  overflow-x: hidden;
-  overflow-y: auto;
-  overscroll-behavior: contain;
+  min-height: 0;
+  height: auto;
+  overflow: visible;
   background: #000 !important;
-  -webkit-overflow-scrolling: touch;
 }
 
 body.engine-page .look-dials-page,
 body.engine-page .engine-dials {
   margin: 0;
-  min-height: 100%;
+  min-height: 0;
   background: #000;
-}
-
-body.engine-page .footer,
-body.engine-page #ihmb-footer {
-  display: none !important;
 }
 
