@@ -21,7 +21,29 @@ export function createPostCards({
     };
     for (const p of posts) {
       if ((p.tags || []).includes('meme')) continue;
-      if ((p.tags || []).includes('upscale') || (p.tags || []).includes('upscale-source')) continue;
+      // Parked odd Twitter / non-plate formats — not Plates, not Memes yet.
+      if ((p.tags || []).includes('odd')) continue;
+      // Source-photo packs stay on Originals — not Plates.
+      if ((p.tags || []).includes('upscale-source')) continue;
+      // Remaster cutouts (fin) belong on Plates; peek = same-pack remaster frame (img-ref).
+      if ((p.tags || []).includes('upscale')) {
+        const fins = (p.images || []).filter((f) => isFin(f) && !f.includes('/'));
+        const refNames = new Set(((p.refs && p.refs['img-ref']) || []).map(String));
+        let paired = false;
+        for (const fin of fins) {
+          const n = stemNum(fin);
+          if (!n) continue;
+          const refName = `ref-${n}.webp`;
+          if (!refNames.has(refName)) continue;
+          pairs.push({
+            cutout: { post: p.id, file: fin, title: p.title },
+            asset: { post: p.id, file: `img-ref/${refName}`, title: p.title },
+          });
+          paired = true;
+        }
+        if (paired) seen.add(p.id);
+        continue;
+      }
       const files = (p.images || []).filter((f) => !f.includes('/'));
       const cutoutPost = isCutoutPost(p);
       // One stack per fin-N ↔ img-N (never first-fin + first-img — that under-counted multi-fin packs).

@@ -1,4 +1,0 @@
-custom
-hex
-racing
-cutout

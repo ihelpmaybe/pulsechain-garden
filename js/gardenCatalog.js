@@ -6,12 +6,13 @@ export const ASSET_TAG_SKIP = new Set([
 ]);
 
 const ASSET_CAT_ORDER = [
-  'assets', 'memes', 'propaganda', 'logos', 'img-ref', 'hex', 'cutouts', 'bulk', 'batch', 'misc',
+  'assets', 'memes', 'wallpapers', 'propaganda', 'logos', 'img-ref', 'hex', 'cutouts', 'bulk', 'batch', 'misc',
 ];
 
 export const ASSET_CAT_LABEL = {
   assets: 'Assets',
   memes: 'Memes',
+  wallpapers: 'Wallpapers',
   propaganda: 'Propaganda',
   logos: 'Logos',
   'img-ref': 'Img refs',

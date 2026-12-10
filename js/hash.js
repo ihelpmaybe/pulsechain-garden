@@ -20,6 +20,9 @@ export function readHash() {
   if (path === 'originals') return { view: 'originals' };
   if (path === 'upscales') return { view: 'upscales' };
   if (path === 'memes') return { view: 'memes' };
+  if (path === 'wallpapers' || path === 'wallpapers/') return { view: 'wallpapers', device: '' };
+  if (path === 'wallpapers/phone') return { view: 'wallpapers', device: 'phone' };
+  if (path === 'wallpapers/desktop') return { view: 'wallpapers', device: 'desktop' };
   if (path === 'propaganda' || path === 'logos') return { view: 'propaganda' };
   if (path === 'styles') return { view: 'styles' };
   if (path.startsWith('style/')) {

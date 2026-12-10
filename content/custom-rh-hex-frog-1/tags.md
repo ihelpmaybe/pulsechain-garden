@@ -1,4 +1,4 @@
-﻿custom
+custom
 richard-heart
 hex
 mascot

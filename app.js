@@ -9,9 +9,9 @@ import {
 import { renderMarkdown } from './js/markdown.js';
 import { setHTML, appendHTML, flashButton as flashButtonDom } from './js/dom.js';
 import { createViews } from './js/views.js';
-import { syncNav } from './js/navChrome.js';
-import { readHash, listHashFromControls } from './js/hash.js';
-import { createPostCards } from './js/postCards.js';
+import { syncNav } from './js/navChrome.js?v=20261210i';
+import { readHash, listHashFromControls } from './js/hash.js?v=20261210e';
+import { createPostCards } from './js/postCards.js?v=20261210g';
 import { filteredPosts as filterPosts, isIdentityTagged } from './js/filters.js';
 import { CLASS_POST_ID } from './js/routes.js';
 import { wireThemeControls } from './js/theme.js';
@@ -166,11 +166,14 @@ import { trackPageview } from './js/trackPageview.js';
       renderPost(CLASS_POST_ID, { lesson: true });
     } else if (state.view === 'post') {
       renderPost(state.id);
-    } else if (state.view === 'assets' || state.view === 'memes' || state.view === 'cutouts' || state.view === 'propaganda' || state.view === 'logos' || state.view === 'originals' || state.view === 'upscales') {
+    } else if (state.view === 'assets' || state.view === 'memes' || state.view === 'cutouts' || state.view === 'propaganda' || state.view === 'logos' || state.view === 'originals' || state.view === 'upscales' || state.view === 'wallpapers') {
       if (state.view !== galleryMode) {
         galleryMode = state.view;
         assetCategoryFilter = '';
         assetTagFilter = '';
+      }
+      if (state.view === 'wallpapers') {
+        assetCategoryFilter = state.device === 'phone' || state.device === 'desktop' ? state.device : '';
       }
       renderAssets(state.view);
     } else if (state.view === 'styles') {
