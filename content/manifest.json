@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T12:23:48.715Z",
+  "generated": "2026-12-10T13:23:18.751Z",
   "posts": [
     {
       "id": "burberry-check-cap",
@@ -11962,6 +11962,11 @@
       "hash": "fdb968da4752130502b6fda44d79a01cb56b4dc63710ae61a4112ff7f8845f0d"
     },
     {
+      "file": "wallpapers/desktop/wp-desk-06.webp",
+      "category": "wallpapers",
+      "hash": "f46e2e13e25cce29ca30e382507d0ae0875dda406572d0330d763b0e1d7bacfc"
+    },
+    {
       "file": "wallpapers/phone/wp-phone-01.webp",
       "category": "wallpapers",
       "hash": "77a2f1293191bffa70170aacdbb3fde6cd0091266977bc51987204100abed8d4"
@@ -12953,6 +12958,10 @@
     "wallpapers/desktop/wp-desk-05.webp": [
       1920,
       1080
+    ],
+    "wallpapers/desktop/wp-desk-06.webp": [
+      900,
+      507
     ],
     "wallpapers/phone/wp-phone-01.webp": [
       1080,
