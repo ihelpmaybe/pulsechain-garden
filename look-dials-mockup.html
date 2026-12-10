@@ -61,7 +61,14 @@
       font-weight: 650;
       letter-spacing: -0.02em;
     }
-    header.brand .tag { color: var(--muted); font-size: 0.85rem; white-space: nowrap; }
+    header.brand .tag {
+      color: var(--muted);
+      font-size: 0.85rem;
+      white-space: nowrap;
+      flex: 0 1 auto;
+      min-width: 0;
+      text-align: right;
+    }
     .engine-tabs {
       display: flex;
       flex-wrap: wrap;
@@ -399,6 +406,40 @@
       z-index: 20;
     }
     .toast.show { opacity: 1; }
+
+    /* Phone / narrow iframe: stack header so title + tag do not collide. */
+    @media (max-width: 720px) {
+      .wrap { padding: 12px 12px 36px; gap: 10px; }
+      header.brand {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+      }
+      header.brand h1 { font-size: 1.08rem; }
+      header.brand .tag {
+        white-space: normal;
+        text-align: left;
+        line-height: 1.35;
+      }
+      .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .grid.logos {
+        grid-template-columns: repeat(auto-fill, minmax(72px, 1fr));
+      }
+      .grid.locations,
+      .grid.aspects {
+        grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+      }
+      .out-head {
+        flex-wrap: wrap;
+        align-items: flex-start;
+      }
+      .out .actions {
+        flex-wrap: wrap;
+      }
+      textarea.prompt { min-height: 180px; font-size: 0.74rem; }
+    }
   </style>
 </head>
 <body>
@@ -561,7 +602,7 @@
       </div>
       <p class="pack-line" id="pack-line">Logo cue: <strong id="pack-count">off</strong> · Dual bridge: <strong id="dual-bridge">—</strong></p>
       <textarea class="prompt" id="prompt" readonly spellcheck="false"></textarea>
-      <p class="note">Positive only; <strong>Avoid</strong> = hands/anatomy/render packs. <strong>HD realism</strong> = skin + hands + light-response + focus (style-aware) — never 8k spam. Duals + Harmony. Serve via npm run serve.</p>
+      <p class="note">Positive only; <strong>Avoid</strong> = hands/anatomy/render packs. <strong>HD realism</strong> = skin + hands + light-response + focus (style-aware) — never 8k spam. Duals + Harmony.</p>
     </div>
   </div>
 
