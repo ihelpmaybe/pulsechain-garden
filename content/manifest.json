@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T12:09:47.872Z",
+  "generated": "2026-12-10T12:23:48.715Z",
   "posts": [
     {
       "id": "burberry-check-cap",
@@ -11932,11 +11932,6 @@
       "hash": "636ec287d7c1ead3b1181f446a6f6f77acd0e4eab9f99c09900847f9f3d85720"
     },
     {
-      "file": "memes/img-02.webp",
-      "category": "memes",
-      "hash": "5d7b6827eaa49d5e9ad5708117087ff98e7dd8fd9b8ec34d6e7a88caccb02a80"
-    },
-    {
       "file": "propaganda/img-01.webp",
       "category": "propaganda",
       "hash": "5d7b6827eaa49d5e9ad5708117087ff98e7dd8fd9b8ec34d6e7a88caccb02a80"
@@ -12934,10 +12929,6 @@
     "logos/pulsex.webp": [
       144,
       144
-    ],
-    "memes/img-02.webp": [
-      1200,
-      628
     ],
     "propaganda/img-01.webp": [
       1200,
