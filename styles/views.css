@@ -694,19 +694,22 @@
   background: #000;
 }
 
-/* Lock document scroll on Engine so iframe overscroll cannot reveal the footer. */
-html.engine-page,
-body.engine-page {
-  height: 100%;
-  overflow: hidden;
-  overscroll-behavior: none;
-}
-
+/* Engine: full-bleed iframe. Hide site + hub footers so overscroll cannot peek them.
+   Do NOT lock html/body overflow — that traps the whole SPA after leave-Engine. */
 body.engine-page #app {
   max-width: none;
   padding-left: 0;
   padding-right: 0;
-  height: 100%;
-  overflow: hidden;
+}
+
+body.engine-page .footer,
+body.engine-page #ihmb-footer {
+  display: none !important;
+}
+
+body.engine-page .look-dials-frame {
+  height: calc(100vh - var(--topbar-h, 56px));
+  min-height: calc(100vh - var(--topbar-h, 56px));
+  overscroll-behavior: none;
 }
 

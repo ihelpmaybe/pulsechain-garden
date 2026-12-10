@@ -9,7 +9,7 @@ import {
 import { renderMarkdown } from './js/markdown.js';
 import { setHTML, appendHTML, flashButton as flashButtonDom } from './js/dom.js';
 import { createViews } from './js/views.js';
-import { syncNav } from './js/navChrome.js?v=20261210i';
+import { syncNav } from './js/navChrome.js?v=20261210k';
 import { readHash, listHashFromControls } from './js/hash.js?v=20261210e';
 import { createPostCards } from './js/postCards.js?v=20261210g';
 import { filteredPosts as filterPosts, isIdentityTagged } from './js/filters.js';
