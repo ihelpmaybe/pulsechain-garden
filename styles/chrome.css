@@ -40,16 +40,14 @@
 
 .site-nav {
   display: flex;
+  flex-wrap: wrap;
+  align-items: center;
   gap: var(--sp-1);
   flex: 1 1 auto;
   min-width: 0;
   max-width: 100%;
-  overflow-x: auto;
-  scrollbar-width: none;
-  -ms-overflow-style: none;
-}
-.site-nav::-webkit-scrollbar {
-  display: none;
+  /* Wrap — do not hide links behind a mystery horizontal scroll on phones. */
+  overflow: visible;
 }
 
 .nav-link {

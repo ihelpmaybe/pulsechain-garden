@@ -365,6 +365,11 @@
 /* ------------------------------------------------------------------ mobile */
 
 @media (max-width: 840px) {
+  :root {
+    /* Brand row + wrapped site-nav (sticky offsets / Engine height). */
+    --topbar-h: 96px;
+  }
+
   #app {
     padding: var(--sp-1);
     overflow-x: clip;
@@ -375,6 +380,13 @@
   .topbar-row {
     padding: var(--sp-2-5) var(--sp-4);
     gap: var(--sp-2);
+  }
+
+  .site-nav {
+    flex: 1 1 100%;
+    width: 100%;
+    order: 3;
+    row-gap: 2px;
   }
 
   .search {
@@ -538,13 +550,12 @@
 }
 
 @media (max-width: 400px) {
-  .brand {
-    display:none;
+  :root {
+    --topbar-h: 84px;
   }
 
-  .site-nav {
-    flex: 1 1 100%;
-    width: 100%;
+  .brand {
+    display: none;
   }
 
   .list-tools {
