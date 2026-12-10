@@ -3,9 +3,10 @@
 export const getLayout = () => {
   try {
     const v = localStorage.getItem('garden-layout');
-    return ['grid', 'masonry', 'prompts', 'list'].includes(v) ? v : 'grid';
+    // Default Prompts: plate stacks live on Plates; Recipes' text prompts are the home feed.
+    return ['grid', 'masonry', 'prompts', 'list'].includes(v) ? v : 'prompts';
   } catch {
-    return 'grid';
+    return 'prompts';
   }
 };
 

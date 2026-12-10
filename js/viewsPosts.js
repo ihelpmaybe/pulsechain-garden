@@ -93,13 +93,18 @@ export function createPostsViews(getEnv) {
 
     if (shown.length === 0) {
       const filtered = !!(state.q || state.tag);
+      const promptCount = list.filter(hasPrompt).length;
+      const visualEmpty = !filtered && layout !== 'prompts' && promptCount > 0;
       parts.push(`
       <div class="empty-state" role="status">
-        <p class="empty-title">${filtered ? 'Nothing matches' : 'No recipes yet'}</p>
+        <p class="empty-title">${filtered ? 'Nothing matches' : (visualEmpty ? 'No plate recipes here' : 'No recipes yet')}</p>
         <p class="empty-blurb">${filtered
           ? 'Clear search or pick another tag to see the full garden.'
-          : 'Drop markdown under content/ and run the build.'}</p>
+          : (visualEmpty
+            ? 'Cutouts and identity packs live under Plates / Memes. Open Prompts for text recipes.'
+            : 'Drop markdown under content/ and run the build.')}</p>
         ${filtered ? '<a class="btn" href="#/">Clear filters</a>' : ''}
+        ${visualEmpty ? '<button type="button" class="btn" data-layout="prompts">Open Prompts</button>' : ''}
       </div>`);
     } else if (layout === 'prompts') {
       const buildRow = (p) => {

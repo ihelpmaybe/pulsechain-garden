@@ -1,9 +1,9 @@
 /** Aggregate garden view factories. */
 
-import { createPostsViews } from './viewsPosts.js';
-import { createAssetsViews } from './viewsAssets.js?v=20261210h';
-import { createPagesViews } from './viewsPages.js';
-import { createEngineViews } from './viewsEngine.js';
+import { createPostsViews } from './viewsPosts.js?v=20261210q';
+import { createAssetsViews } from './viewsAssets.js?v=20261210q';
+import { createPagesViews } from './viewsPages.js?v=20261210q';
+import { createEngineViews } from './viewsEngine.js?v=20261210q';
 
 export function createViews(getEnv) {
   return {
