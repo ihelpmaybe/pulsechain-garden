@@ -6,11 +6,12 @@ export function createEngineViews(getEnv) {
       const e = typeof getEnv === 'function' ? getEnv() : getEnv;
       const { app, setHTML } = e;
       setHTML(app, `
-        <div class="look-dials-page">
+        <div class="look-dials-page" style="background:#000;min-height:100%">
           <iframe
             class="look-dials-frame"
             title="Engine"
-            src="look-dials-mockup.html?v=20261210v"
+            style="background:#000;color-scheme:dark"
+            src="look-dials-mockup.html?v=20261210w"
           ></iframe>
         </div>`);
       document.title = 'Engine — PULSECHAIN GARDEN';
