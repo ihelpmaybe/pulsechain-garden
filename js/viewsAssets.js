@@ -12,7 +12,7 @@ export function createAssetsViews(getEnv) {
   function renderAssets(mode) {
     const e = use();
     const {
-      app, posts, assets, setHTML, escapeHtml, imageUrl, isFin,
+      app, posts, assets, setHTML, escapeHtml, imageUrl, thumbUrl, isFin,
       downloadIconBtn, copyIconBtn, lightboxAttrs, MARK_NAMES, brandOf, dimAttrs,
       imagePairs, assetUrl, assetCatLabel, sortAssetCats, picked,
     } = e;
@@ -206,24 +206,25 @@ export function createAssetsViews(getEnv) {
     : e.assetTagFilter === 'untagged' ? memePosts.filter((p) => !personTags(p).length)
     : e.assetTagFilter ? memePosts.filter((p) => (p.tags || []).includes(e.assetTagFilter))
     : memePosts;
-  const postPlateCard = (p, file, cap, peek) => {
-    const src = imageUrl(p, file);
+  const postPlateCard = (p, file, cap, peek, { wallThumb = false } = {}) => {
+    const full = imageUrl(p, file);
+    const wall = wallThumb ? thumbUrl(p, file) : full;
     const i = pairEnds.length;
-    pairEnds.push(src);
+    pairEnds.push(full);
     let peekHtml = '';
     if (peek && peek.post && peek.file) {
-      const peekSrc = imageUrl(peek.post, peek.file);
-      pairEnds.push(peekSrc);
-      peekHtml = `<img class="orig-peek" loading="lazy" src="${peekSrc}" alt="${escapeHtml(cap)} original" ${lightboxAttrs(i + 1)}${dimAttrs(peek.post.dims, peek.file)}>`;
+      const peekFull = imageUrl(peek.post, peek.file);
+      pairEnds.push(peekFull);
+      peekHtml = `<img class="orig-peek" loading="lazy" src="${peekFull}" alt="${escapeHtml(cap)} original" ${lightboxAttrs(i + 1)}${dimAttrs(peek.post.dims, peek.file)}>`;
     }
     return `
     <figure class="masonry-item pair-stack${isFin(file.split('/').pop()) ? ' fin' : ''}" data-pick="post:${escapeHtml(p.id)}">
-      <img loading="lazy" src="${src}" alt="${escapeHtml(cap)}" ${lightboxAttrs(i)}${dimAttrs(p.dims, file)}>
+      <img loading="lazy" src="${wall}" alt="${escapeHtml(cap)}" ${lightboxAttrs(i)}${dimAttrs(p.dims, file)}>
       ${peekHtml}
       <figcaption class="asset-cap">${escapeHtml(cap)}</figcaption>
       <div class="img-actions">
-        ${downloadIconBtn(src, true)}
-        ${copyIconBtn(src, true)}
+        ${downloadIconBtn(full, true)}
+        ${copyIconBtn(full, true)}
       </div>
     </figure>`;
   };
@@ -242,9 +243,9 @@ export function createAssetsViews(getEnv) {
     </figure>`;
   }).join('');
   const upscaleCards = upscaleFrames.map(({ post, file }) =>
-    postPlateCard(post, file, post.title, null)).join('');
+    postPlateCard(post, file, post.title, null, { wallThumb: true })).join('');
   const originalCards = originalPlates.map(({ post, file }) =>
-    postPlateCard(post, file, post.title, null)).join('');
+    postPlateCard(post, file, post.title, null, { wallThumb: true })).join('');
   const zip = [];
   const pushZip = (path, name) => { if (path) zip.push({ path, name }); };
   for (const r of shownPairs) {
@@ -374,9 +375,9 @@ export function createAssetsViews(getEnv) {
           : wallpaperPage
             ? 'Phone lock screens and desktop backgrounds. Download and set on your device.'
             : originalPage
-              ? 'Source photos for the remaster drop — attach these as img-ref locks.'
+              ? 'Full-quality source masters. Download is the real file — not a compressed preview. Do not re-encode these for the gallery.'
               : upscalePage
-                ? 'Full remaster frames. Transparent cutouts from these live on Plates.'
+                ? 'Full-quality remaster frames. Download is the real file. Transparent cutouts from these live on Plates.'
                 : 'Cutout plates only. Corner peek is the original or remaster frame.';
 
   setHTML(app, `

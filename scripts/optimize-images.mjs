@@ -14,6 +14,11 @@
  *    featured finals and always display first on the site)
  *  - deletes the originals after successful conversion
  *
+ * Quality lock (hard): posts tagged `upscale-source` or `preserve-quality`
+ * never have masters recompressed — thumbs only. Posts tagged `upscale`
+ * keep `img-ref/` masters untouched the same way. Garden is an image product;
+ * Originals / remaster frames stay full quality.
+ *
  * The data/ assets gallery gets the same treatment: loose files directly in
  * data/ are the "misc" category; each subfolder of data/ is its own category
  * (named after the folder) shown as a filter pill on the Assets page.
@@ -221,14 +226,41 @@ async function generateThumbs(dir, label, isRefDir) {
   }
 }
 
+async function readPostTags(folder) {
+  try {
+    const raw = await readFile(path.join(CONTENT_DIR, folder, 'tags.md'), 'utf8');
+    return raw.split(/\r?\n/).map((l) => l.trim().toLowerCase()).filter(Boolean);
+  } catch {
+    return [];
+  }
+}
+
 async function processFolder(folder) {
   const dir = path.join(CONTENT_DIR, folder);
+  const tags = await readPostTags(folder);
+  const preserveAll = tags.includes('upscale-source') || tags.includes('preserve-quality');
+  const preserveImgRef = preserveAll || tags.includes('upscale');
+
+  if (preserveAll) {
+    console.log(`  = ${folder}: quality lock — masters untouched, thumbs only`);
+    await generateThumbs(dir, folder, false);
+    for (const ref of REF_DIRS) {
+      await generateThumbs(path.join(dir, ref), `${folder}/${ref}`, true);
+    }
+    return;
+  }
+
   const rootCount = await processDir(dir, folder, false);
   if (rootCount > MAX_IMAGES) {
     console.warn(`  ! ${folder}: ${rootCount} images found — the site shows a max of ${MAX_IMAGES} per post`);
   }
   await generateThumbs(dir, folder, false);
   for (const ref of REF_DIRS) {
+    if (preserveImgRef && ref === 'img-ref') {
+      console.log(`  = ${folder}/img-ref: quality lock — masters untouched, thumbs only`);
+      await generateThumbs(path.join(dir, ref), `${folder}/${ref}`, true);
+      continue;
+    }
     await processDir(path.join(dir, ref), `${folder}/${ref}`, true);
     await generateThumbs(path.join(dir, ref), `${folder}/${ref}`, true);
   }

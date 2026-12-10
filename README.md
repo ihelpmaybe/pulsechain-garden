@@ -38,6 +38,14 @@ Or create `content/<slug>/` with `title.md`, `tags.md`, `content.md` (optional `
 | `teach/` | Course, speech, slides path |
 | `LICENSE` | MIT |
 
+## Image quality (hard)
+
+Garden is an image product. **Originals** and remaster **img-ref** frames stay full-quality masters.
+
+- Do **not** run `npm run images` / `optimize-images.mjs` in a way that re-encodes those masters to lossy WebP.
+- Tags `upscale-source`, `preserve-quality`, and `upscale` (`img-ref/` only) are a quality lock: optimize builds thumbs only and leaves masters alone.
+- Gallery walls may use small thumbs; **download / lightbox = the real file**.
+
 ## Brand
 
 - Public name: **PulseChain Garden** (wordmark may render as `PULSECHAIN GARDEN`)

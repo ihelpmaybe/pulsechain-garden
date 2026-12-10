@@ -1,7 +1,72 @@
 {
-  "generated": "2026-12-07T18:07:00.000Z",
-  "matched": 0,
-  "skipped": 47,
-  "pairs": {},
-  "note": "Auto visual matches were wrong for GPT remasters. Peeks cleared until real source pairing exists."
+  "generated": "2026-12-10T21:11:45.505Z",
+  "matched": 13,
+  "skipped": 34,
+  "pairs": {
+    "custom-rh-upscale-1/fin-01.webp": {
+      "sourcePost": "custom-rh-upscale-sources-1",
+      "sourceFile": "img-ref/ref-47.jpg",
+      "score": 2837
+    },
+    "custom-rh-upscale-1/fin-04.webp": {
+      "sourcePost": "custom-rh-upscale-sources-1",
+      "sourceFile": "img-ref/ref-10.jpg",
+      "score": 3644
+    },
+    "custom-rh-upscale-1/fin-05.webp": {
+      "sourcePost": "custom-rh-upscale-sources-1",
+      "sourceFile": "img-ref/ref-14.jpg",
+      "score": 3837
+    },
+    "custom-rh-upscale-1/fin-06.webp": {
+      "sourcePost": "custom-rh-upscale-sources-1",
+      "sourceFile": "img-ref/ref-42.webp",
+      "score": 3024
+    },
+    "custom-rh-upscale-1/fin-07.webp": {
+      "sourcePost": "custom-rh-upscale-sources-1",
+      "sourceFile": "img-ref/ref-01.jpg",
+      "score": 4132
+    },
+    "custom-rh-upscale-2/fin-01.webp": {
+      "sourcePost": "custom-rh-upscale-sources-1",
+      "sourceFile": "img-ref/ref-35.png",
+      "score": 1352
+    },
+    "custom-rh-upscale-2/fin-04.webp": {
+      "sourcePost": "custom-rh-upscale-sources-1",
+      "sourceFile": "img-ref/ref-03.jpg",
+      "score": 4160
+    },
+    "custom-rh-upscale-2/fin-06.webp": {
+      "sourcePost": "custom-rh-upscale-sources-1",
+      "sourceFile": "img-ref/ref-02.jpg",
+      "score": 4413
+    },
+    "custom-rh-upscale-3/fin-01.webp": {
+      "sourcePost": "custom-rh-upscale-sources-1",
+      "sourceFile": "img-ref/ref-52.jpg",
+      "score": 3276
+    },
+    "custom-rh-upscale-3/fin-03.webp": {
+      "sourcePost": "custom-rh-upscale-sources-1",
+      "sourceFile": "img-ref/ref-26.jpg",
+      "score": 3921
+    },
+    "custom-rh-upscale-3/fin-05.webp": {
+      "sourcePost": "custom-rh-upscale-sources-1",
+      "sourceFile": "img-ref/ref-30.jpg",
+      "score": 4409
+    },
+    "custom-rh-upscale-3/fin-06.webp": {
+      "sourcePost": "custom-rh-upscale-sources-1",
+      "sourceFile": "img-ref/ref-09.jpg",
+      "score": 4333
+    },
+    "custom-rh-upscale-6/fin-01.webp": {
+      "sourcePost": "custom-rh-upscale-sources-1",
+      "sourceFile": "img-ref/ref-34.png",
+      "score": 2903
+    }
+  }
 }

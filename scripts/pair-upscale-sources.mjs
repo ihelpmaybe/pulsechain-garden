@@ -38,7 +38,7 @@ const upDirs = entries.filter((e) => e.isDirectory() && /^custom-rh-upscale-\d+$
 const sourceDir = path.join(CONTENT, 'custom-rh-upscale-sources-1', 'img-ref');
 
 const sources = [];
-for (const name of (await readdir(sourceDir)).filter((f) => /\.webp$/i.test(f) && !f.startsWith('.'))) {
+for (const name of (await readdir(sourceDir)).filter((f) => /\.(jpe?g|png|webp)$/i.test(f) && !f.startsWith('.'))) {
   const full = path.join(sourceDir, name);
   if (!(await stat(full)).isFile()) continue;
   sources.push({
