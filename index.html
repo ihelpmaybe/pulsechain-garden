@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#000">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-fUijDZEA6rj3wasBn5Vi4sNbZNNYKV7XLah/DA8s4h8=' https://ihelpmaybe.github.io; style-src 'self' 'unsafe-inline' https://ihelpmaybe.github.io; img-src 'self' data: https://ihelpmaybe.github.io; connect-src 'self' https://ihelpmaybe.github.io; frame-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; frame-ancestors 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-fUijDZEA6rj3wasBn5Vi4sNbZNNYKV7XLah/DA8s4h8=' https://ihelpmaybe.github.io; style-src 'self' 'unsafe-inline' https://ihelpmaybe.github.io; img-src 'self' data: https://ihelpmaybe.github.io https://script.google.com https://script.googleusercontent.com; connect-src 'self' https://ihelpmaybe.github.io; frame-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; frame-ancestors 'none'">
   <script>
     (function () {
       try {
@@ -60,7 +60,7 @@
   <link rel="modulepreload" href="js/routes.js?v=20261206a">
   <link rel="modulepreload" href="js/theme.js?v=20261206a">
 </head>
-<body>
+<body data-ihmb-site="garden">
   <a class="skip-link" href="#app">Skip to content</a>
   <header class="topbar" id="topbar">
     <div class="topbar-row">
@@ -146,7 +146,8 @@
   </aside>
 
   <div id="ihmb-footer" data-ihmb-site="garden"></div>
-  <script src="https://ihelpmaybe.github.io/footer.js?v=4" defer></script>
+  <link rel="stylesheet" href="https://ihelpmaybe.github.io/footer.css?v=7" />
+  <script src="https://ihelpmaybe.github.io/footer.js?v=7" defer></script>
 
   <button class="btn btn-icon back-top" id="back-top" hidden aria-label="Back to top" title="Back to top">
     <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13V3m0 0L4 7m4-4l4 4"/></svg>

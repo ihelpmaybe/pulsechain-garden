@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T21:12:38.716Z",
+  "generated": "2026-12-11T09:08:39.735Z",
   "posts": [
     {
       "id": "burberry-check-cap",
@@ -7947,6 +7947,35 @@
         "img-01.webp": "9c991de8e857b3a0e3ed03e6d9d29a12f86ee6bc49213a52e82ec0701c6f261a"
       },
       "content": "## Result\n\nHEX frog on the podcast throne — SM7B boom mic, HEX tee + mug, green candles, dark leather study.\n\n## Prompt (recreate / variants)\n\n```\nphotoreal 3D anthropomorphic green frog with smug smirk seated in a dark tufted leather executive chair, muscular arms on the armrests, black HEX logo t-shirt with orange-pink-purple gradient hexagon, silver chains with hexagonal pendants, professional black podcast microphone on boom arm in foreground, white mug with HEX logo to the side, ornate golden candelabra with lit green candles left, glowing purple trophy cabinet background right, dark wood paneling, cinematic lighting\n```\n\n## Notes\n\n- Strong talking-head / interview plate for RH-mascot content.\n- Keep HEX hex gradient readable on shirt and mug.\n- Pair with the luxury-bomber frog for a mascot set."
+    },
+    {
+      "id": "custom-rh-hexcom1-roma-1",
+      "title": "HEX.COM1 — Ferrari Roma",
+      "tags": [
+        "custom",
+        "richard-heart",
+        "richard",
+        "upscale-source",
+        "preserve-quality",
+        "img-ref",
+        "car",
+        "hex"
+      ],
+      "date": "2026-12-11",
+      "images": [],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "ref-001.jpg"
+        ]
+      },
+      "dims": {
+        "img-ref/ref-001.jpg": [
+          680,
+          599
+        ]
+      },
+      "content": "## Result\n\nNight street photo — white Ferrari Roma with HEX.COM1 plate and HEX marks, crowd filming.\n\n## Notes\n\n- Full-quality master (JPEG). Not recompressed to WebP.\n- Originals tab source photo."
     },
     {
       "id": "custom-rh-lv-suit-1",
