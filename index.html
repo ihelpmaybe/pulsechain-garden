@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#000">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-fUijDZEA6rj3wasBn5Vi4sNbZNNYKV7XLah/DA8s4h8=' https://ihelpmaybe.github.io; style-src 'self' 'unsafe-inline' https://ihelpmaybe.github.io; img-src 'self' data: https://ihelpmaybe.github.io https://script.google.com https://script.googleusercontent.com; connect-src 'self' https://ihelpmaybe.github.io; frame-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; frame-ancestors 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-fUijDZEA6rj3wasBn5Vi4sNbZNNYKV7XLah/DA8s4h8=' https://ihelpmaybe.github.io; style-src 'self' 'unsafe-inline' https://ihelpmaybe.github.io; img-src 'self' data: https://ihelpmaybe.github.io https://script.google.com https://script.googleusercontent.com; connect-src 'self' https://ihelpmaybe.github.io https://api.dexscreener.com; frame-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; frame-ancestors 'none'">
   <script>
     (function () {
       try {
@@ -48,19 +48,36 @@
   <link rel="stylesheet" href="styles/engine-dials.css?v=20261210x">
   <link rel="stylesheet" href="styles/overlays.css?v=20261210u">
   <link rel="stylesheet" href="styles/ihmb-tip-rail.css?v=20261210s">
-  <link rel="modulepreload" href="app.js?v=20261210y">
+  <link rel="modulepreload" href="app.js?v=20261211a">
   <link rel="modulepreload" href="js/layout.js?v=20261210r">
-  <link rel="modulepreload" href="js/views.js?v=20261210y">
+  <link rel="modulepreload" href="js/views.js?v=20261211a">
   <link rel="modulepreload" href="js/helpers.js?v=20261206a">
   <link rel="modulepreload" href="js/dom.js?v=20261206a">
-  <link rel="modulepreload" href="js/hash.js?v=20261210e">
+  <link rel="modulepreload" href="js/hash.js?v=20261211a">
   <link rel="modulepreload" href="js/postCards.js?v=20261206a">
   <link rel="modulepreload" href="js/filters.js?v=20261206a">
-  <link rel="modulepreload" href="js/navChrome.js?v=20261210k">
+  <link rel="modulepreload" href="js/navChrome.js?v=20261211a">
   <link rel="modulepreload" href="js/routes.js?v=20261206a">
   <link rel="modulepreload" href="js/theme.js?v=20261206a">
+  <link rel="stylesheet" href="https://ihelpmaybe.github.io/kit/guide-bars.css?v=2" />
 </head>
 <body data-ihmb-site="garden">
+  <header class="board-chrome" id="lt-guide-bars" aria-label="Live prices and news">
+    <div class="ticker" id="lt-live-bar" hidden>
+      <div class="ticker-track" id="lt-live-track"></div>
+    </div>
+    <div class="price-ticker">
+      <div class="price-crawl" aria-label="PulseChain prices">
+        <div class="ticker-track" id="lt-price-track"></div>
+      </div>
+    </div>
+    <div class="news-ticker" id="lt-news-ticker">
+      <div class="news-crawl" aria-label="News">
+        <div class="ticker-track" id="lt-news-track" aria-live="polite"></div>
+      </div>
+    </div>
+  </header>
+
   <a class="skip-link" href="#app">Skip to content</a>
   <header class="topbar" id="topbar">
     <div class="topbar-row">
@@ -79,6 +96,7 @@
         <a class="nav-link" href="#/originals" data-nav="originals">Originals</a>
         <a class="nav-link" href="#/upscales" data-nav="upscales">Upscales</a>
       <a class="nav-link" href="#/memes" data-nav="memes">Memes</a>
+      <a class="nav-link" href="#/holiday" data-nav="holiday">Holiday</a>
       <a class="nav-link" href="#/propaganda" data-nav="propaganda">Propaganda</a>
       <a class="nav-link" href="#/wallpapers" data-nav="wallpapers">Wallpapers</a>
         <a class="nav-link" href="#/engine" data-nav="engine">Engine</a>
@@ -127,6 +145,7 @@
       <a class="footer-link" href="#/originals">Originals</a>
       <a class="footer-link" href="#/upscales">Upscales</a>
       <a class="footer-link" href="#/memes">Memes</a>
+      <a class="footer-link" href="#/holiday">Holiday</a>
       <a class="footer-link" href="#/wallpapers">Wallpapers</a>
       <a class="footer-link" href="#/styles">Styles</a>
       <a class="footer-link" href="#/propaganda">Propaganda</a>
@@ -182,6 +201,7 @@
   </div>
 
   <!-- Visit counts ride the universal footer pixel (data-ihmb-site=garden). Do not also load visit-pixel.js. -->
-  <script type="module" src="app.js?v=20261210y"></script>
+  <script type="module" src="app.js?v=20261211a"></script>
+  <script src="https://ihelpmaybe.github.io/kit/guide-bars.js?v=2" defer></script>
 </body>
 </html>
