@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T09:08:39.735Z",
+  "generated": "2026-12-12T16:00:16.134Z",
   "posts": [
     {
       "id": "burberry-check-cap",
@@ -11892,6 +11892,34 @@
         "img-01.webp": "7cda02f4923a97391614e14da951ae50a79808cf45e9a094f048c89fe9397650"
       },
       "content": "## Result\n\nSubject cut out from the sheep-field selfie (transparent PNG via rembg). Original kept as resource.\n\n## Notes\n\n- Transparent PNG — drop over Pulse/HEX plates.\n- Hair edges may need a light manual cleanup in Photopea if you go hero-size.\n- Pair as omni/img ref for cosplay + Pulse scene comps."
+    },
+    {
+      "id": "custom-seasons-greetings-1",
+      "title": "Season's Greetings — yeti original",
+      "tags": [
+        "custom",
+        "upscale-source",
+        "preserve-quality",
+        "img-ref",
+        "holiday",
+        "meme",
+        "surreal"
+      ],
+      "date": "2026-12-12",
+      "images": [],
+      "hero": "50% 50%",
+      "refs": {
+        "img-ref": [
+          "ref-01.jpg"
+        ]
+      },
+      "dims": {
+        "img-ref/ref-01.jpg": [
+          859,
+          1024
+        ]
+      },
+      "content": "## Result\n\nSeason's Greetings card — white yeti with the monkey overlay (rice hat). Originals master source.\n\n## Notes\n\n- Full-quality master (JPEG). Not recompressed to WebP."
     },
     {
       "id": "custom-sv-ambulance-rpg-1",
